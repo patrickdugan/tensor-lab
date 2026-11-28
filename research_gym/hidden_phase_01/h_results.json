@@ -1,0 +1,85 @@
+{
+  "schema": "HP-01H-extension.v1",
+  "seed": "0x48201128",
+  "pair": [
+    {
+      "N": 4,
+      "checks": 1024,
+      "maxFidelityResidual": 2.220446049250313e-16,
+      "maxMassResidual": 4.440892098500626e-16,
+      "maxClassicalSimulationResidual": 6.938893903907228e-18,
+      "maxScoreOver2L": 1
+    },
+    {
+      "N": 8,
+      "checks": 4096,
+      "maxFidelityResidual": 4.440892098500626e-16,
+      "maxMassResidual": 5.551115123125783e-16,
+      "maxClassicalSimulationResidual": 1.734723475976807e-18,
+      "maxScoreOver2L": 1
+    },
+    {
+      "N": 16,
+      "checks": 16384,
+      "maxFidelityResidual": 3.3306690738754696e-16,
+      "maxMassResidual": 2.886579864025407e-15,
+      "maxClassicalSimulationResidual": 8.673617379884035e-19,
+      "maxScoreOver2L": 1
+    },
+    {
+      "N": 32,
+      "checks": 65536,
+      "maxFidelityResidual": 1.5543122344752192e-15,
+      "maxMassResidual": 2.6645352591003757e-15,
+      "maxClassicalSimulationResidual": 2.168404344971009e-19,
+      "maxScoreOver2L": 1
+    }
+  ],
+  "candidate": [
+    {
+      "n": 4,
+      "keys": 16,
+      "gaugeChecks": 480,
+      "minGaugeFidelity": 1,
+      "meanPeakL": 4.078125,
+      "maxPeakL": 6.25,
+      "randomPairCount": 120,
+      "maxRandomPairFidelity": 0.390625,
+      "meanRandomPairFidelity": 0.058268229166666664
+    },
+    {
+      "n": 6,
+      "keys": 16,
+      "gaugeChecks": 2016,
+      "minGaugeFidelity": 1,
+      "meanPeakL": 6.2421875,
+      "maxPeakL": 10.5625,
+      "randomPairCount": 120,
+      "maxRandomPairFidelity": 0.13482666015625,
+      "meanRandomPairFidelity": 0.015589269002278645
+    },
+    {
+      "n": 8,
+      "keys": 16,
+      "gaugeChecks": 288,
+      "minGaugeFidelity": 1,
+      "meanPeakL": 8.45703125,
+      "maxPeakL": 12.25,
+      "randomPairCount": 120,
+      "maxRandomPairFidelity": 0.0308990478515625,
+      "meanRandomPairFidelity": 0.003972466786702474
+    },
+    {
+      "n": 10,
+      "keys": 16,
+      "gaugeChecks": 352,
+      "minGaugeFidelity": 1,
+      "meanPeakL": 13.3212890625,
+      "maxPeakL": 25,
+      "randomPairCount": 120,
+      "maxRandomPairFidelity": 0.0095367431640625,
+      "meanRandomPairFidelity": 0.0009653801719347636
+    }
+  ],
+  "scope": "Toy fidelity and gauge identities; no efficient certification sampler for alternating cubic layers asserted."
+}
