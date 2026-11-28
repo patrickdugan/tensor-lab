@@ -8,6 +8,7 @@ on:
       - 'experiments/hadamard_qft/qft08/**'
       - 'experiments/hadamard_qft/qft09/**'
       - 'experiments/hadamard_qft/qft10/**'
+      - 'experiments/hadamard_qft/qft11/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -49,4 +50,7 @@ jobs:
         run: node replay.mjs
       - name: Replay reversible sibling coalescence
         working-directory: experiments/hadamard_qft/qft10
+        run: node replay.mjs
+      - name: Replay predictive packet representation planning
+        working-directory: experiments/hadamard_qft/qft11
         run: node replay.mjs
