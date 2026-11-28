@@ -1,0 +1,70 @@
+{
+  "scope": "EXPLORATORY_FIXED_RESOLUTION_STEADY_STATE_CPU_TIMINGS",
+  "clock": "Date.now",
+  "setup_excluded": true,
+  "rows": [
+    {
+      "n": 10,
+      "N": 1024,
+      "d": 36,
+      "tree_nodes": 71,
+      "full_tree_nodes": 2047,
+      "error_after_12": 1.1678489622945775e-14,
+      "compact": {
+        "median_ms": 0.06,
+        "min_ms": 0.046,
+        "max_ms": 0.068,
+        "iterations": 500
+      },
+      "full": {
+        "median_ms": 0.92,
+        "min_ms": 0.885,
+        "max_ms": 0.92,
+        "iterations": 200
+      },
+      "speedup": 15.333333333333334
+    },
+    {
+      "n": 14,
+      "N": 16384,
+      "d": 52,
+      "tree_nodes": 103,
+      "full_tree_nodes": 32767,
+      "error_after_12": 1.9409134212070958e-14,
+      "compact": {
+        "median_ms": 0.076,
+        "min_ms": 0.068,
+        "max_ms": 0.078,
+        "iterations": 500
+      },
+      "full": {
+        "median_ms": 13.983333333333333,
+        "min_ms": 13.166666666666666,
+        "max_ms": 14.283333333333333,
+        "iterations": 60
+      },
+      "speedup": 183.99122807017542
+    },
+    {
+      "n": 18,
+      "N": 262144,
+      "d": 68,
+      "tree_nodes": 135,
+      "full_tree_nodes": 524287,
+      "error_after_12": 2.2897215073809968e-14,
+      "compact": {
+        "median_ms": 0.09,
+        "min_ms": 0.078,
+        "max_ms": 0.094,
+        "iterations": 500
+      },
+      "full": {
+        "median_ms": 207.5,
+        "min_ms": 192.83333333333334,
+        "max_ms": 216.83333333333334,
+        "iterations": 12
+      },
+      "speedup": 2305.5555555555557
+    }
+  ]
+}
