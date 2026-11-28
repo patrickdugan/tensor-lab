@@ -1,0 +1,2347 @@
+{
+  "scope": "LAZY_NESTED_PROJECTOR_TAIL_BOUNDS",
+  "small": [
+    {
+      "p": 2,
+      "n": 5,
+      "K": 8,
+      "tail_cap": 0.01,
+      "error": 0.022421571671126485,
+      "atoms": 11,
+      "peak": 12,
+      "generated": 160,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04786189813780366,
+      "certificate": 0.04786189813780366,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "cutoff": 5,
+          "generated": 5,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 22,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.019574550351795804
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.010634159477218009
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.011300099585182537
+        },
+        {
+          "step": 4,
+          "atoms": 10,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004208633145443384
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 5,
+          "generated": 34,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.0021444555781639217
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "K": 32,
+      "tail_cap": 0.01,
+      "error": 1.5600874662532875e-15,
+      "atoms": 13,
+      "peak": 13,
+      "generated": 173,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "cutoff": 5,
+          "generated": 5,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "cutoff": 5,
+          "generated": 22,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 35,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "K": 8,
+      "tail_cap": 0.1,
+      "error": 0.022421571671126485,
+      "atoms": 11,
+      "peak": 12,
+      "generated": 160,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04786189813780366,
+      "certificate": 0.04786189813780366,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "cutoff": 5,
+          "generated": 5,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 22,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.019574550351795804
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.010634159477218009
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.011300099585182537
+        },
+        {
+          "step": 4,
+          "atoms": 10,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004208633145443384
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 5,
+          "generated": 34,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.0021444555781639217
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "K": 32,
+      "tail_cap": 0.1,
+      "error": 1.5600874662532875e-15,
+      "atoms": 13,
+      "peak": 13,
+      "generated": 173,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "cutoff": 5,
+          "generated": 5,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "cutoff": 5,
+          "generated": 22,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 35,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "K": 8,
+      "tail_cap": 0.5,
+      "error": 0.022421571671126485,
+      "atoms": 11,
+      "peak": 12,
+      "generated": 160,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04786189813780366,
+      "certificate": 0.04786189813780366,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "cutoff": 5,
+          "generated": 5,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 22,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.019574550351795804
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.010634159477218009
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.011300099585182537
+        },
+        {
+          "step": 4,
+          "atoms": 10,
+          "cutoff": 5,
+          "generated": 33,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004208633145443384
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 5,
+          "generated": 34,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.0021444555781639217
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "K": 32,
+      "tail_cap": 0.5,
+      "error": 1.5600874662532875e-15,
+      "atoms": 13,
+      "peak": 13,
+      "generated": 173,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "cutoff": 5,
+          "generated": 5,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "cutoff": 5,
+          "generated": 22,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 35,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "cutoff": 5,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "K": 8,
+      "tail_cap": 0.01,
+      "error": 0.022197276748226087,
+      "atoms": 11,
+      "peak": 13,
+      "generated": 251,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04609101167250253,
+      "certificate": 0.04609101167250253,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 8,
+          "cutoff": 7,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.0201222441556954
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 36,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.008702748890400618
+        },
+        {
+          "step": 2,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004633120657988712
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004670176592574331
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.006159612020418101
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.001803109355425374
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "K": 32,
+      "tail_cap": 0.01,
+      "error": 2.4989299665239792e-15,
+      "atoms": 15,
+      "peak": 15,
+      "generated": 266,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 9,
+          "cutoff": 7,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 13,
+          "cutoff": 7,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 54,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "K": 8,
+      "tail_cap": 0.1,
+      "error": 0.022197276748226087,
+      "atoms": 11,
+      "peak": 13,
+      "generated": 251,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04609101167250253,
+      "certificate": 0.04609101167250253,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 8,
+          "cutoff": 7,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.0201222441556954
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 36,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.008702748890400618
+        },
+        {
+          "step": 2,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004633120657988712
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004670176592574331
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.006159612020418101
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.001803109355425374
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "K": 32,
+      "tail_cap": 0.1,
+      "error": 2.4989299665239792e-15,
+      "atoms": 15,
+      "peak": 15,
+      "generated": 266,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 9,
+          "cutoff": 7,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 13,
+          "cutoff": 7,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 54,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "K": 8,
+      "tail_cap": 0.5,
+      "error": 0.022197276748226087,
+      "atoms": 11,
+      "peak": 13,
+      "generated": 251,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04609101167250253,
+      "certificate": 0.04609101167250253,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 8,
+          "cutoff": 7,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.0201222441556954
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 36,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.008702748890400618
+        },
+        {
+          "step": 2,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004633120657988712
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.004670176592574331
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.006159612020418101
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 52,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.001803109355425374
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "K": 32,
+      "tail_cap": 0.5,
+      "error": 2.4989299665239792e-15,
+      "atoms": 15,
+      "peak": 15,
+      "generated": 266,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 9,
+          "cutoff": 7,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 13,
+          "cutoff": 7,
+          "generated": 37,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 54,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 15,
+          "cutoff": 7,
+          "generated": 56,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "K": 8,
+      "tail_cap": 0.01,
+      "error": 0.025802680861652837,
+      "atoms": 9,
+      "peak": 10,
+      "generated": 108,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.036254352231180696,
+      "certificate": 0.036254352231180696,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "cutoff": 3,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "cutoff": 3,
+          "generated": 11,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.01722620166836208
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.007351853856058999
+        },
+        {
+          "step": 4,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.011676296706759614
+        },
+        {
+          "step": 5,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "K": 32,
+      "tail_cap": 0.01,
+      "error": 1.779211587626406e-15,
+      "atoms": 11,
+      "peak": 11,
+      "generated": 113,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "cutoff": 3,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "cutoff": 3,
+          "generated": 11,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "cutoff": 3,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 26,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 27,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 27,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "K": 8,
+      "tail_cap": 0.1,
+      "error": 0.025802680861652837,
+      "atoms": 9,
+      "peak": 10,
+      "generated": 108,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.036254352231180696,
+      "certificate": 0.036254352231180696,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "cutoff": 3,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "cutoff": 3,
+          "generated": 11,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.01722620166836208
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.007351853856058999
+        },
+        {
+          "step": 4,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.011676296706759614
+        },
+        {
+          "step": 5,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "K": 32,
+      "tail_cap": 0.1,
+      "error": 1.779211587626406e-15,
+      "atoms": 11,
+      "peak": 11,
+      "generated": 113,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "cutoff": 3,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "cutoff": 3,
+          "generated": 11,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "cutoff": 3,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 26,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 27,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 27,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "K": 8,
+      "tail_cap": 0.5,
+      "error": 0.025802680861652837,
+      "atoms": 9,
+      "peak": 10,
+      "generated": 108,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.036254352231180696,
+      "certificate": 0.036254352231180696,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "cutoff": 3,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "cutoff": 3,
+          "generated": 11,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.01722620166836208
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.007351853856058999
+        },
+        {
+          "step": 4,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.011676296706759614
+        },
+        {
+          "step": 5,
+          "atoms": 9,
+          "cutoff": 3,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "K": 32,
+      "tail_cap": 0.5,
+      "error": 1.779211587626406e-15,
+      "atoms": 11,
+      "peak": 11,
+      "generated": 113,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "cutoff": 3,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "cutoff": 3,
+          "generated": 11,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "cutoff": 3,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 26,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 27,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "cutoff": 3,
+          "generated": 27,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "K": 8,
+      "tail_cap": 0.01,
+      "error": 0.024072312799890448,
+      "atoms": 13,
+      "peak": 14,
+      "generated": 91,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04204207689717031,
+      "certificate": 0.04204207689717031,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "cutoff": 2,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "cutoff": 2,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 8,
+          "cutoff": 2,
+          "generated": 13,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.03167929656474342
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 2,
+          "generated": 17,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 23,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 28,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.010362780332426888
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "K": 32,
+      "tail_cap": 0.01,
+      "error": 2.536827873838967e-15,
+      "atoms": 16,
+      "peak": 16,
+      "generated": 97,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "cutoff": 2,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "cutoff": 2,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "cutoff": 2,
+          "generated": 13,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "cutoff": 2,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 16,
+          "cutoff": 2,
+          "generated": 30,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "K": 8,
+      "tail_cap": 0.1,
+      "error": 0.024072312799890448,
+      "atoms": 13,
+      "peak": 14,
+      "generated": 91,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04204207689717031,
+      "certificate": 0.04204207689717031,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "cutoff": 2,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "cutoff": 2,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 8,
+          "cutoff": 2,
+          "generated": 13,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.03167929656474342
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 2,
+          "generated": 17,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 23,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 28,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.010362780332426888
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "K": 32,
+      "tail_cap": 0.1,
+      "error": 2.536827873838967e-15,
+      "atoms": 16,
+      "peak": 16,
+      "generated": 97,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "cutoff": 2,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "cutoff": 2,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "cutoff": 2,
+          "generated": 13,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "cutoff": 2,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 16,
+          "cutoff": 2,
+          "generated": 30,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "K": 8,
+      "tail_cap": 0.5,
+      "error": 0.024072312799890448,
+      "atoms": 13,
+      "peak": 14,
+      "generated": 91,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0.04204207689717031,
+      "certificate": 0.04204207689717031,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "cutoff": 2,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "cutoff": 2,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 8,
+          "cutoff": 2,
+          "generated": 13,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.03167929656474342
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "cutoff": 2,
+          "generated": 17,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 23,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 28,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0.010362780332426888
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "K": 32,
+      "tail_cap": 0.5,
+      "error": 2.536827873838967e-15,
+      "atoms": 16,
+      "peak": 16,
+      "generated": 97,
+      "omitted": 0,
+      "tail": 0,
+      "pruning": 0,
+      "certificate": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "cutoff": 2,
+          "generated": 3,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "cutoff": 2,
+          "generated": 7,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "cutoff": 2,
+          "generated": 13,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "cutoff": 2,
+          "generated": 19,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "cutoff": 2,
+          "generated": 25,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        },
+        {
+          "step": 5,
+          "atoms": 16,
+          "cutoff": 2,
+          "generated": 30,
+          "omitted": 0,
+          "tail_bound": 0,
+          "pruning_bound": 0
+        }
+      ]
+    }
+  ],
+  "large": [
+    {
+      "p": 2,
+      "n": 127,
+      "tail_cap": 0.000001,
+      "baseline_generated": 18707,
+      "baseline_peak": 133,
+      "baseline_certificate": 2.068152141563456e-9,
+      "relative_to_baseline_gram_error": 4.011040509911416e-8,
+      "generated_ratio": 2.2522273055622444,
+      "atoms": 64,
+      "peak": 116,
+      "generated": 8306,
+      "omitted": 9222,
+      "tail": 8.420167997234703e-7,
+      "pruning": 1.7945303445403171e-9,
+      "certificate": 8.438113300680106e-7,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 48,
+          "cutoff": 44,
+          "generated": 46,
+          "omitted": 81,
+          "tail_bound": 2.0230487285229064e-7,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 64,
+          "cutoff": 46,
+          "generated": 2210,
+          "omitted": 2726,
+          "tail_bound": 1.9338930317235326e-7,
+          "pruning_bound": 2.932055548980558e-10
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 47,
+          "generated": 3025,
+          "omitted": 3206,
+          "tail_bound": 1.9767719865548233e-7,
+          "pruning_bound": 8.927050609060124e-10
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 47,
+          "generated": 3025,
+          "omitted": 3209,
+          "tail_bound": 2.486454250433441e-7,
+          "pruning_bound": 6.086197287362489e-10
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "tail_cap": 0.001,
+      "baseline_generated": 18707,
+      "baseline_peak": 133,
+      "baseline_certificate": 2.068152141563456e-9,
+      "relative_to_baseline_gram_error": 0.000057838501291641116,
+      "generated_ratio": 4.532832566028592,
+      "atoms": 64,
+      "peak": 94,
+      "generated": 4127,
+      "omitted": 11004,
+      "tail": 0.0007876375109557,
+      "pruning": 2.629143958667063e-9,
+      "certificate": 0.0007876401400996587,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 28,
+          "cutoff": 24,
+          "generated": 26,
+          "omitted": 101,
+          "tail_bound": 0.00020716018980074594,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 58,
+          "cutoff": 26,
+          "generated": 730,
+          "omitted": 2376,
+          "tail_bound": 0.0001980190749982881,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 27,
+          "generated": 1543,
+          "omitted": 4121,
+          "tail_bound": 0.00020241812237153988,
+          "pruning_bound": 1.0714132241695007e-9
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 28,
+          "generated": 1828,
+          "omitted": 4406,
+          "tail_bound": 0.00018004012378512618,
+          "pruning_bound": 1.5577307344975627e-9
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "tail_cap": 0.01,
+      "baseline_generated": 18707,
+      "baseline_peak": 133,
+      "baseline_certificate": 2.068152141563456e-9,
+      "relative_to_baseline_gram_error": 0.0004488034694611175,
+      "generated_ratio": 7.115633320654241,
+      "atoms": 64,
+      "peak": 86,
+      "generated": 2629,
+      "omitted": 10477,
+      "tail": 0.0089087077612545,
+      "pruning": 7.177631452742215e-10,
+      "certificate": 0.008908708479017646,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 21,
+          "cutoff": 17,
+          "generated": 19,
+          "omitted": 108,
+          "tail_bound": 0.0023437499999999964,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 44,
+          "cutoff": 19,
+          "generated": 401,
+          "omitted": 1970,
+          "tail_bound": 0.0022389784698781615,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 20,
+          "generated": 864,
+          "omitted": 3645,
+          "tail_bound": 0.002289637443174032,
+          "pruning_bound": 1.8385421991719165e-39
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 21,
+          "generated": 1345,
+          "omitted": 4754,
+          "tail_bound": 0.00203634184820231,
+          "pruning_bound": 7.177631452742215e-10
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 511,
+      "tail_cap": 0.000001,
+      "baseline_generated": 91667,
+      "baseline_peak": 517,
+      "baseline_certificate": 2.0681521417199196e-9,
+      "relative_to_baseline_gram_error": 4.011040509911382e-8,
+      "generated_ratio": 11.036238863472189,
+      "atoms": 64,
+      "peak": 116,
+      "generated": 8306,
+      "omitted": 76038,
+      "tail": 8.420167997234735e-7,
+      "pruning": 1.7945303445266614e-9,
+      "certificate": 8.438113300680001e-7,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 48,
+          "cutoff": 44,
+          "generated": 46,
+          "omitted": 465,
+          "tail_bound": 2.0230487285229064e-7,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 64,
+          "cutoff": 46,
+          "generated": 2210,
+          "omitted": 20774,
+          "tail_bound": 1.9338930317235381e-7,
+          "pruning_bound": 2.932055548913956e-10
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 47,
+          "generated": 3025,
+          "omitted": 27398,
+          "tail_bound": 1.976771986554834e-7,
+          "pruning_bound": 8.927050609025765e-10
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 47,
+          "generated": 3025,
+          "omitted": 27401,
+          "tail_bound": 2.486454250433456e-7,
+          "pruning_bound": 6.086197287326892e-10
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 511,
+      "tail_cap": 0.001,
+      "baseline_generated": 91667,
+      "baseline_peak": 517,
+      "baseline_certificate": 2.0681521417199196e-9,
+      "relative_to_baseline_gram_error": 0.00005783850129164114,
+      "generated_ratio": 22.21153380179307,
+      "atoms": 64,
+      "peak": 94,
+      "generated": 4127,
+      "omitted": 67068,
+      "tail": 0.0007876375109557028,
+      "pruning": 2.629143958653426e-9,
+      "certificate": 0.0007876401400996614,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 28,
+          "cutoff": 24,
+          "generated": 26,
+          "omitted": 485,
+          "tail_bound": 0.00020716018980074594,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 58,
+          "cutoff": 26,
+          "generated": 730,
+          "omitted": 12744,
+          "tail_bound": 0.00019801907499828868,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 27,
+          "generated": 1543,
+          "omitted": 25241,
+          "tail_bound": 0.0002024181223715409,
+          "pruning_bound": 1.0714132241594099e-9
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 28,
+          "generated": 1828,
+          "omitted": 28598,
+          "tail_bound": 0.00018004012378512727,
+          "pruning_bound": 1.557730734494016e-9
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 511,
+      "tail_cap": 0.01,
+      "baseline_generated": 91667,
+      "baseline_peak": 517,
+      "baseline_certificate": 2.0681521417199196e-9,
+      "relative_to_baseline_gram_error": 0.00044880346946112216,
+      "generated_ratio": 34.86763027767212,
+      "atoms": 64,
+      "peak": 86,
+      "generated": 2629,
+      "omitted": 57709,
+      "tail": 0.00890870776125453,
+      "pruning": 7.177631452640755e-10,
+      "certificate": 0.008908708479017676,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 21,
+          "cutoff": 17,
+          "generated": 19,
+          "omitted": 492,
+          "tail_bound": 0.0023437499999999964,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 44,
+          "cutoff": 19,
+          "generated": 401,
+          "omitted": 9650,
+          "tail_bound": 0.002238978469878169,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 20,
+          "generated": 864,
+          "omitted": 19389,
+          "tail_bound": 0.0022896374431740432,
+          "pruning_bound": 4.666113166948438e-155
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 21,
+          "generated": 1345,
+          "omitted": 28178,
+          "tail_bound": 0.0020363418482023223,
+          "pruning_bound": 7.177631452640755e-10
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "tail_cap": 0.000001,
+      "baseline_generated": 18825,
+      "baseline_peak": 135,
+      "baseline_certificate": 2.895903712831078e-14,
+      "relative_to_baseline_gram_error": 6.822176303580112e-8,
+      "generated_ratio": 4.044907606360121,
+      "atoms": 64,
+      "peak": 97,
+      "generated": 4654,
+      "omitted": 11428,
+      "tail": 7.966492622030107e-7,
+      "pruning": 1.194402064710892e-14,
+      "certificate": 7.966492741470314e-7,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 32,
+          "cutoff": 28,
+          "generated": 30,
+          "omitted": 97,
+          "tail_bound": 1.4485151859181022e-7,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 64,
+          "cutoff": 28,
+          "generated": 900,
+          "omitted": 2604,
+          "tail_bound": 2.3392446099143907e-7,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 29,
+          "generated": 1833,
+          "omitted": 4266,
+          "tail_bound": 1.8564824702963016e-7,
+          "pruning_bound": 4.013309388063267e-15
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 29,
+          "generated": 1891,
+          "omitted": 4461,
+          "tail_bound": 2.3222503559013132e-7,
+          "pruning_bound": 7.930711259045654e-15
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "tail_cap": 0.001,
+      "baseline_generated": 18825,
+      "baseline_peak": 135,
+      "baseline_certificate": 2.895903712831078e-14,
+      "relative_to_baseline_gram_error": 0.000025429167510263537,
+      "generated_ratio": 9.825156576200417,
+      "atoms": 64,
+      "peak": 78,
+      "generated": 1916,
+      "omitted": 10102,
+      "tail": 0.0007571183162295176,
+      "pruning": 3.961961958332936e-15,
+      "certificate": 0.0007571183162334796,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 19,
+          "cutoff": 15,
+          "generated": 17,
+          "omitted": 110,
+          "tail_bound": 0.00018289894833104726,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 39,
+          "cutoff": 16,
+          "generated": 307,
+          "omitted": 1845,
+          "tail_bound": 0.00017052371346081723,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 59,
+          "cutoff": 16,
+          "generated": 615,
+          "omitted": 3434,
+          "tail_bound": 0.00023440774523943018,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 17,
+          "generated": 977,
+          "omitted": 4713,
+          "tail_bound": 0.00016928790919822296,
+          "pruning_bound": 3.961961958332936e-15
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "tail_cap": 0.01,
+      "baseline_generated": 18825,
+      "baseline_peak": 135,
+      "baseline_certificate": 2.895903712831078e-14,
+      "relative_to_baseline_gram_error": 0.00021752723630996397,
+      "generated_ratio": 16.284602076124568,
+      "atoms": 62,
+      "peak": 62,
+      "generated": 1156,
+      "omitted": 8610,
+      "tail": 0.0068129290094295315,
+      "pruning": 0,
+      "certificate": 0.0068129290094295315,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 15,
+          "cutoff": 11,
+          "generated": 13,
+          "omitted": 114,
+          "tail_bound": 0.001646090534979425,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 31,
+          "cutoff": 12,
+          "generated": 183,
+          "omitted": 1519,
+          "tail_bound": 0.0015341934138888306,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 47,
+          "cutoff": 12,
+          "generated": 367,
+          "omitted": 2894,
+          "tail_bound": 0.0021092184463670856,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 62,
+          "cutoff": 13,
+          "generated": 593,
+          "omitted": 4083,
+          "tail_bound": 0.001523426614194191,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 127,
+      "tail_cap": 0.000001,
+      "baseline_generated": 18825,
+      "baseline_peak": 137,
+      "baseline_certificate": 5.426891144360799e-20,
+      "relative_to_baseline_gram_error": 1.2245083086418465e-8,
+      "generated_ratio": 7.106455266138165,
+      "atoms": 64,
+      "peak": 88,
+      "generated": 2649,
+      "omitted": 11102,
+      "tail": 6.460691090271729e-7,
+      "pruning": 1.156950421817158e-20,
+      "certificate": 6.460691090271845e-7,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 23,
+          "cutoff": 19,
+          "generated": 21,
+          "omitted": 106,
+          "tail_bound": 1.2287999999999992e-7,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 46,
+          "cutoff": 19,
+          "generated": 441,
+          "omitted": 2145,
+          "tail_bound": 1.7366990604490145e-7,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "cutoff": 19,
+          "generated": 863,
+          "omitted": 3823,
+          "tail_bound": 2.2576029131508403e-7,
+          "pruning_bound": 5.969878796765607e-23
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "cutoff": 20,
+          "generated": 1324,
+          "omitted": 5028,
+          "tail_bound": 1.237589116671876e-7,
+          "pruning_bound": 1.1509805430203925e-20
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 127,
+      "tail_cap": 0.001,
+      "baseline_generated": 18825,
+      "baseline_peak": 137,
+      "baseline_certificate": 5.426891144360799e-20,
+      "relative_to_baseline_gram_error": 0.00002298690570543782,
+      "generated_ratio": 20.46195652173913,
+      "atoms": 58,
+      "peak": 58,
+      "generated": 920,
+      "omitted": 8049,
+      "tail": 0.0007284858732437311,
+      "pruning": 0,
+      "certificate": 0.0007284858732437311,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 14,
+          "cutoff": 10,
+          "generated": 12,
+          "omitted": 115,
+          "tail_bound": 0.0001717300206719838,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 28,
+          "cutoff": 10,
+          "generated": 144,
+          "omitted": 1443,
+          "tail_bound": 0.00024270264406297168,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 43,
+          "cutoff": 11,
+          "generated": 303,
+          "omitted": 2646,
+          "tail_bound": 0.00014109756386463046,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 58,
+          "cutoff": 11,
+          "generated": 461,
+          "omitted": 3845,
+          "tail_bound": 0.00017295564464414522,
+          "pruning_bound": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 127,
+      "tail_cap": 0.01,
+      "baseline_generated": 18825,
+      "baseline_peak": 137,
+      "baseline_certificate": 5.426891144360799e-20,
+      "relative_to_baseline_gram_error": 0.00017792198678565093,
+      "generated_ratio": 33.736559139784944,
+      "atoms": 47,
+      "peak": 47,
+      "generated": 558,
+      "omitted": 6732,
+      "tail": 0.0066434654746051515,
+      "pruning": 0,
+      "certificate": 0.0066434654746051515,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 11,
+          "cutoff": 7,
+          "generated": 9,
+          "omitted": 118,
+          "tail_bound": 0.0019199999999999994,
+          "pruning_bound": 0
+        },
+        {
+          "step": 1,
+          "atoms": 23,
+          "cutoff": 8,
+          "generated": 91,
+          "omitted": 1145,
+          "tail_bound": 0.0012130840282413094,
+          "pruning_bound": 0
+        },
+        {
+          "step": 2,
+          "atoms": 35,
+          "cutoff": 8,
+          "generated": 183,
+          "omitted": 2226,
+          "tail_bound": 0.0015770533813300573,
+          "pruning_bound": 0
+        },
+        {
+          "step": 3,
+          "atoms": 47,
+          "cutoff": 8,
+          "generated": 275,
+          "omitted": 3243,
+          "tail_bound": 0.0019333280650337856,
+          "pruning_bound": 0
+        }
+      ]
+    }
+  ]
+}
