@@ -5,6 +5,7 @@ on:
       - 'experiments/hadamard_qft/qft05/**'
       - 'experiments/hadamard_qft/qft06/**'
       - 'experiments/hadamard_qft/qft07/**'
+      - 'experiments/hadamard_qft/qft08/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -37,4 +38,7 @@ jobs:
         run: node replay.mjs
       - name: Replay sparse dual-domain coset campaign
         working-directory: experiments/hadamard_qft/qft07
+        run: node replay.mjs
+      - name: Replay long-horizon orthogonal recompression campaign
+        working-directory: experiments/hadamard_qft/qft08
         run: node replay.mjs
