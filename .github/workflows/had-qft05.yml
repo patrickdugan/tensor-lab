@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'experiments/hadamard_qft/qft05/**'
+      - 'experiments/hadamard_qft/qft06/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -30,3 +31,6 @@ jobs:
         run: node replay.mjs
       - name: Regenerate and score frozen QPU04 incumbent
         run: python score_qpu04.py --self-test
+      - name: Replay compact residue-trie campaign
+        working-directory: experiments/hadamard_qft/qft06
+        run: node replay.mjs
