@@ -4,6 +4,7 @@ on:
     paths:
       - 'experiments/hadamard_qft/qft05/**'
       - 'experiments/hadamard_qft/qft06/**'
+      - 'experiments/hadamard_qft/qft07/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -33,4 +34,7 @@ jobs:
         run: python score_qpu04.py --self-test
       - name: Replay compact residue-trie campaign
         working-directory: experiments/hadamard_qft/qft06
+        run: node replay.mjs
+      - name: Replay sparse dual-domain coset campaign
+        working-directory: experiments/hadamard_qft/qft07
         run: node replay.mjs
