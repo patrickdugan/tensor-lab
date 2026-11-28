@@ -6,6 +6,7 @@ on:
       - 'experiments/hadamard_qft/qft06/**'
       - 'experiments/hadamard_qft/qft07/**'
       - 'experiments/hadamard_qft/qft08/**'
+      - 'experiments/hadamard_qft/qft09/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -41,4 +42,7 @@ jobs:
         run: node replay.mjs
       - name: Replay long-horizon orthogonal recompression campaign
         working-directory: experiments/hadamard_qft/qft08
+        run: node replay.mjs
+      - name: Replay frequency-aware recompression and capacity rescue
+        working-directory: experiments/hadamard_qft/qft09
         run: node replay.mjs
