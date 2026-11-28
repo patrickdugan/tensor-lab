@@ -7,6 +7,7 @@ on:
       - 'experiments/hadamard_qft/qft07/**'
       - 'experiments/hadamard_qft/qft08/**'
       - 'experiments/hadamard_qft/qft09/**'
+      - 'experiments/hadamard_qft/qft10/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -45,4 +46,7 @@ jobs:
         run: node replay.mjs
       - name: Replay frequency-aware recompression and capacity rescue
         working-directory: experiments/hadamard_qft/qft09
+        run: node replay.mjs
+      - name: Replay reversible sibling coalescence
+        working-directory: experiments/hadamard_qft/qft10
         run: node replay.mjs
