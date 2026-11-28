@@ -1,0 +1,3309 @@
+{
+  "scope": "FREQUENCY_AWARE_GATE_LONG_HORIZON",
+  "rows": [
+    {
+      "p": 2,
+      "n": 6,
+      "seed": 200017,
+      "family": "mixed",
+      "T": 128,
+      "K": 24,
+      "hard": 96,
+      "mode": "l1",
+      "completed": 30,
+      "stop": "hard_dictionary_limit",
+      "atoms": 91,
+      "peak": 100,
+      "mean_atoms": 54.233333333333334,
+      "peak_coefficient_mass": 13.58664959866677,
+      "final_coefficient_mass": 12.476612324162428,
+      "generated": 4124,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0.000345606302663933,
+      "bound": 0.000345606302663933,
+      "gram_norm": 1.0000221734485502,
+      "max_dense_error": 0.00034560630266352373,
+      "max_dense_excess": 7.857160802311336e-15,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 9,
+          "bound": 0,
+          "coefficient_mass": 2.132756154723999
+        },
+        {
+          "step": 16,
+          "atoms": 62,
+          "bound": 0,
+          "coefficient_mass": 9.636080386601487
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 6,
+      "seed": 200017,
+      "family": "mixed",
+      "T": 128,
+      "K": 24,
+      "hard": 96,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 48,
+      "peak": 95,
+      "mean_atoms": 45.0234375,
+      "peak_coefficient_mass": 9.220951711104885,
+      "final_coefficient_mass": 5.677299823543308,
+      "generated": 22122,
+      "orth_work": 33387,
+      "orth_wins": 117,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999976,
+      "max_dense_error": 3.017665216822472e-14,
+      "max_dense_excess": 3.017665216822472e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 9,
+          "bound": 0,
+          "coefficient_mass": 2.132756154723999
+        },
+        {
+          "step": 16,
+          "atoms": 41,
+          "bound": 0,
+          "coefficient_mass": 4.946073368687175
+        },
+        {
+          "step": 32,
+          "atoms": 43,
+          "bound": 0,
+          "coefficient_mass": 5.381250288028184
+        },
+        {
+          "step": 48,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 5.694185090654811
+        },
+        {
+          "step": 64,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 5.511247467449828
+        },
+        {
+          "step": 80,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 5.578580938726709
+        },
+        {
+          "step": 96,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 5.713975983598029
+        },
+        {
+          "step": 112,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 5.613177011685866
+        },
+        {
+          "step": 128,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 5.677299823543308
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 6,
+      "seed": 200017,
+      "family": "mixed",
+      "T": 128,
+      "K": 24,
+      "hard": 96,
+      "mode": "freqscan",
+      "completed": 30,
+      "stop": "hard_dictionary_limit",
+      "atoms": 91,
+      "peak": 100,
+      "mean_atoms": 54.233333333333334,
+      "peak_coefficient_mass": 13.58664959866677,
+      "final_coefficient_mass": 12.476612324162428,
+      "generated": 4124,
+      "orth_work": 19994,
+      "orth_wins": 0,
+      "orth_fallbacks": 26,
+      "tail_bound": 0,
+      "pruning_bound": 0.000345606302663933,
+      "bound": 0.000345606302663933,
+      "gram_norm": 1.0000221734485502,
+      "max_dense_error": 0.00034560630266352373,
+      "max_dense_excess": 7.857160802311336e-15,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 9,
+          "bound": 0,
+          "coefficient_mass": 2.132756154723999
+        },
+        {
+          "step": 16,
+          "atoms": 62,
+          "bound": 0,
+          "coefficient_mass": 9.636080386601487
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 6,
+      "seed": 200017,
+      "family": "mixed",
+      "T": 128,
+      "K": 24,
+      "hard": 96,
+      "mode": "freqindex",
+      "completed": 30,
+      "stop": "hard_dictionary_limit",
+      "atoms": 91,
+      "peak": 100,
+      "mean_atoms": 54.233333333333334,
+      "peak_coefficient_mass": 13.58664959866677,
+      "final_coefficient_mass": 12.476612324162428,
+      "generated": 4124,
+      "orth_work": 19989,
+      "orth_wins": 0,
+      "orth_fallbacks": 26,
+      "tail_bound": 0,
+      "pruning_bound": 0.000345606302663933,
+      "bound": 0.000345606302663933,
+      "gram_norm": 1.0000221734485502,
+      "max_dense_error": 0.00034560630266352373,
+      "max_dense_excess": 7.857160802311336e-15,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 9,
+          "bound": 0,
+          "coefficient_mass": 2.132756154723999
+        },
+        {
+          "step": 16,
+          "atoms": 62,
+          "bound": 0,
+          "coefficient_mass": 9.636080386601487
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "seed": 200023,
+      "family": "mixed",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "l1",
+      "completed": 95,
+      "stop": "hard_dictionary_limit",
+      "atoms": 96,
+      "peak": 97,
+      "mean_atoms": 74.98947368421052,
+      "peak_coefficient_mass": 27.03483394727616,
+      "final_coefficient_mass": 26.970002620440134,
+      "generated": 14091,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999952,
+      "max_dense_error": 2.804005455669258e-14,
+      "max_dense_excess": 2.804005455669258e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.7512089803350719
+        },
+        {
+          "step": 16,
+          "atoms": 56,
+          "bound": 0,
+          "coefficient_mass": 7.818722059741527
+        },
+        {
+          "step": 32,
+          "atoms": 66,
+          "bound": 0,
+          "coefficient_mass": 11.311173807009821
+        },
+        {
+          "step": 48,
+          "atoms": 87,
+          "bound": 0,
+          "coefficient_mass": 15.930667184434556
+        },
+        {
+          "step": 64,
+          "atoms": 93,
+          "bound": 0,
+          "coefficient_mass": 20.811808637016775
+        },
+        {
+          "step": 80,
+          "atoms": 94,
+          "bound": 0,
+          "coefficient_mass": 24.13384309366756
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "seed": 200023,
+      "family": "mixed",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 27,
+      "peak": 49,
+      "mean_atoms": 26.5078125,
+      "peak_coefficient_mass": 7.973694492428274,
+      "final_coefficient_mass": 4.857111975796559,
+      "generated": 12890,
+      "orth_work": 22365,
+      "orth_wins": 121,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 1.0000000000000042,
+      "max_dense_error": 1.1286229753038923e-14,
+      "max_dense_excess": 1.1286229753038923e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.7512089803350719
+        },
+        {
+          "step": 16,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.0893985588199815
+        },
+        {
+          "step": 32,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.5043484802363745
+        },
+        {
+          "step": 48,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.388671214831524
+        },
+        {
+          "step": 64,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.646039899726338
+        },
+        {
+          "step": 80,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.714841141638668
+        },
+        {
+          "step": 96,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.6438174539583725
+        },
+        {
+          "step": 112,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.787929771717624
+        },
+        {
+          "step": 128,
+          "atoms": 27,
+          "bound": 0,
+          "coefficient_mass": 4.857111975796559
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "seed": 200023,
+      "family": "mixed",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "freqscan",
+      "completed": 95,
+      "stop": "hard_dictionary_limit",
+      "atoms": 96,
+      "peak": 97,
+      "mean_atoms": 74.98947368421052,
+      "peak_coefficient_mass": 27.03483394727616,
+      "final_coefficient_mass": 26.970002620440134,
+      "generated": 14091,
+      "orth_work": 47196,
+      "orth_wins": 0,
+      "orth_fallbacks": 92,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999952,
+      "max_dense_error": 2.804005455669258e-14,
+      "max_dense_excess": 2.804005455669258e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.7512089803350719
+        },
+        {
+          "step": 16,
+          "atoms": 56,
+          "bound": 0,
+          "coefficient_mass": 7.818722059741527
+        },
+        {
+          "step": 32,
+          "atoms": 66,
+          "bound": 0,
+          "coefficient_mass": 11.311173807009821
+        },
+        {
+          "step": 48,
+          "atoms": 87,
+          "bound": 0,
+          "coefficient_mass": 15.930667184434556
+        },
+        {
+          "step": 64,
+          "atoms": 93,
+          "bound": 0,
+          "coefficient_mass": 20.811808637016775
+        },
+        {
+          "step": 80,
+          "atoms": 94,
+          "bound": 0,
+          "coefficient_mass": 24.13384309366756
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "seed": 200023,
+      "family": "mixed",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "freqindex",
+      "completed": 95,
+      "stop": "hard_dictionary_limit",
+      "atoms": 96,
+      "peak": 97,
+      "mean_atoms": 74.98947368421052,
+      "peak_coefficient_mass": 27.03483394727616,
+      "final_coefficient_mass": 26.970002620440134,
+      "generated": 14091,
+      "orth_work": 47172,
+      "orth_wins": 0,
+      "orth_fallbacks": 92,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999952,
+      "max_dense_error": 2.804005455669258e-14,
+      "max_dense_excess": 2.804005455669258e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.7512089803350719
+        },
+        {
+          "step": 16,
+          "atoms": 56,
+          "bound": 0,
+          "coefficient_mass": 7.818722059741527
+        },
+        {
+          "step": 32,
+          "atoms": 66,
+          "bound": 0,
+          "coefficient_mass": 11.311173807009821
+        },
+        {
+          "step": 48,
+          "atoms": 87,
+          "bound": 0,
+          "coefficient_mass": 15.930667184434556
+        },
+        {
+          "step": 64,
+          "atoms": 93,
+          "bound": 0,
+          "coefficient_mass": 20.811808637016775
+        },
+        {
+          "step": 80,
+          "atoms": 94,
+          "bound": 0,
+          "coefficient_mass": 24.13384309366756
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "seed": 200029,
+      "family": "broad",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 51,
+      "peak": 51,
+      "mean_atoms": 42.5,
+      "peak_coefficient_mass": 18.424424943122315,
+      "final_coefficient_mass": 18.36678075814013,
+      "generated": 11066,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999961,
+      "max_dense_error": 3.170308291520265e-14,
+      "max_dense_excess": 3.170308291520265e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.5768971603058528
+        },
+        {
+          "step": 16,
+          "atoms": 26,
+          "bound": 0,
+          "coefficient_mass": 4.010969551926682
+        },
+        {
+          "step": 32,
+          "atoms": 38,
+          "bound": 0,
+          "coefficient_mass": 7.96020511854556
+        },
+        {
+          "step": 48,
+          "atoms": 46,
+          "bound": 0,
+          "coefficient_mass": 8.258670240279875
+        },
+        {
+          "step": 64,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 9.648120348754597
+        },
+        {
+          "step": 80,
+          "atoms": 49,
+          "bound": 0,
+          "coefficient_mass": 10.962487191634878
+        },
+        {
+          "step": 96,
+          "atoms": 51,
+          "bound": 0,
+          "coefficient_mass": 13.37858718424522
+        },
+        {
+          "step": 112,
+          "atoms": 51,
+          "bound": 0,
+          "coefficient_mass": 15.971101577648454
+        },
+        {
+          "step": 128,
+          "atoms": 51,
+          "bound": 0,
+          "coefficient_mass": 18.36678075814013
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "seed": 200029,
+      "family": "broad",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 25,
+      "peak": 36,
+      "mean_atoms": 25.3125,
+      "peak_coefficient_mass": 7.581266928866078,
+      "final_coefficient_mass": 4.211778650609191,
+      "generated": 9089,
+      "orth_work": 17972,
+      "orth_wins": 86,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.999999999999999,
+      "max_dense_error": 1.8001899861510297e-14,
+      "max_dense_excess": 1.8001899861510297e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.5768971603058528
+        },
+        {
+          "step": 16,
+          "atoms": 26,
+          "bound": 0,
+          "coefficient_mass": 4.010969551926682
+        },
+        {
+          "step": 32,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.118334423134957
+        },
+        {
+          "step": 48,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 3.699010078415897
+        },
+        {
+          "step": 64,
+          "atoms": 31,
+          "bound": 0,
+          "coefficient_mass": 5.816378208704991
+        },
+        {
+          "step": 80,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 3.8733527813465907
+        },
+        {
+          "step": 96,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.2372446540340745
+        },
+        {
+          "step": 112,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.347366980763893
+        },
+        {
+          "step": 128,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.211778650609191
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "seed": 200029,
+      "family": "broad",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 51,
+      "peak": 51,
+      "mean_atoms": 42.5,
+      "peak_coefficient_mass": 18.424424943122315,
+      "final_coefficient_mass": 18.36678075814013,
+      "generated": 11066,
+      "orth_work": 63099,
+      "orth_wins": 0,
+      "orth_fallbacks": 123,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999961,
+      "max_dense_error": 3.170308291520265e-14,
+      "max_dense_excess": 3.170308291520265e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.5768971603058528
+        },
+        {
+          "step": 16,
+          "atoms": 26,
+          "bound": 0,
+          "coefficient_mass": 4.010969551926682
+        },
+        {
+          "step": 32,
+          "atoms": 38,
+          "bound": 0,
+          "coefficient_mass": 7.96020511854556
+        },
+        {
+          "step": 48,
+          "atoms": 46,
+          "bound": 0,
+          "coefficient_mass": 8.258670240279875
+        },
+        {
+          "step": 64,
+          "atoms": 48,
+          "bound": 0,
+          "coefficient_mass": 9.648120348754597
+        },
+        {
+          "step": 80,
+          "atoms": 49,
+          "bound": 0,
+          "coefficient_mass": 10.962487191634878
+        },
+        {
+          "step": 96,
+          "atoms": 51,
+          "bound": 0,
+          "coefficient_mass": 13.37858718424522
+        },
+        {
+          "step": 112,
+          "atoms": 51,
+          "bound": 0,
+          "coefficient_mass": 15.971101577648454
+        },
+        {
+          "step": 128,
+          "atoms": 51,
+          "bound": 0,
+          "coefficient_mass": 18.36678075814013
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "seed": 200029,
+      "family": "broad",
+      "T": 128,
+      "K": 16,
+      "hard": 96,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 25,
+      "peak": 36,
+      "mean_atoms": 25.3125,
+      "peak_coefficient_mass": 7.581266928866078,
+      "final_coefficient_mass": 4.211778650609189,
+      "generated": 9089,
+      "orth_work": 44833,
+      "orth_wins": 86,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.999999999999999,
+      "max_dense_error": 1.8416612595388795e-14,
+      "max_dense_excess": 1.8416612595388795e-14,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 5,
+          "bound": 0,
+          "coefficient_mass": 1.5768971603058528
+        },
+        {
+          "step": 16,
+          "atoms": 26,
+          "bound": 0,
+          "coefficient_mass": 4.010969551926682
+        },
+        {
+          "step": 32,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.118334423134957
+        },
+        {
+          "step": 48,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 3.699010078415898
+        },
+        {
+          "step": 64,
+          "atoms": 31,
+          "bound": 0,
+          "coefficient_mass": 5.816378208704994
+        },
+        {
+          "step": 80,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 3.8733527813465902
+        },
+        {
+          "step": 96,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.237244654034076
+        },
+        {
+          "step": 112,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.347366980763893
+        },
+        {
+          "step": 128,
+          "atoms": 25,
+          "bound": 0,
+          "coefficient_mass": 4.211778650609189
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200037,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 259,
+      "mean_atoms": 63.5,
+      "peak_coefficient_mass": 4.298303272376924,
+      "final_coefficient_mass": 3.9938096946542925,
+      "generated": 71394,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007203813969940409,
+      "pruning_bound": 0.007401993106381973,
+      "bound": 0.014605807076322381,
+      "gram_norm": 1.0000000094899104,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.0826760950400964
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.001137667706962329,
+          "coefficient_mass": 3.650405662343291
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00190214572041628,
+          "coefficient_mass": 1.8165514335097857
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.003846961351608352,
+          "coefficient_mass": 4.290530291722241
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006180683278798203,
+          "coefficient_mass": 3.4082342762083337
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.008493735645716734,
+          "coefficient_mass": 2.4376978346701668
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.010328004726115402,
+          "coefficient_mass": 2.645945758235143
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01267264884006784,
+          "coefficient_mass": 3.8394043878242314
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.014605807076322381,
+          "coefficient_mass": 3.9938096946542925
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200037,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 259,
+      "mean_atoms": 63.5,
+      "peak_coefficient_mass": 4.298303272376924,
+      "final_coefficient_mass": 3.9938096946542925,
+      "generated": 71394,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007203813969940409,
+      "pruning_bound": 0.007401993106381973,
+      "bound": 0.014605807076322381,
+      "gram_norm": 1.0000000094899104,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.0826760950400964
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.001137667706962329,
+          "coefficient_mass": 3.650405662343291
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00190214572041628,
+          "coefficient_mass": 1.8165514335097857
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.003846961351608352,
+          "coefficient_mass": 4.290530291722241
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006180683278798203,
+          "coefficient_mass": 3.4082342762083337
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.008493735645716734,
+          "coefficient_mass": 2.4376978346701668
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.010328004726115402,
+          "coefficient_mass": 2.645945758235143
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01267264884006784,
+          "coefficient_mass": 3.8394043878242314
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.014605807076322381,
+          "coefficient_mass": 3.9938096946542925
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200037,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 259,
+      "mean_atoms": 63.5,
+      "peak_coefficient_mass": 4.298303272376924,
+      "final_coefficient_mass": 3.9938096946542925,
+      "generated": 71394,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007203813969940409,
+      "pruning_bound": 0.007401993106381973,
+      "bound": 0.014605807076322381,
+      "gram_norm": 1.0000000094899104,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.0826760950400964
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.001137667706962329,
+          "coefficient_mass": 3.650405662343291
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00190214572041628,
+          "coefficient_mass": 1.8165514335097857
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.003846961351608352,
+          "coefficient_mass": 4.290530291722241
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006180683278798203,
+          "coefficient_mass": 3.4082342762083337
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.008493735645716734,
+          "coefficient_mass": 2.4376978346701668
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.010328004726115402,
+          "coefficient_mass": 2.645945758235143
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01267264884006784,
+          "coefficient_mass": 3.8394043878242314
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.014605807076322381,
+          "coefficient_mass": 3.9938096946542925
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200037,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 259,
+      "mean_atoms": 63.5,
+      "peak_coefficient_mass": 4.298303272376924,
+      "final_coefficient_mass": 3.9938096946542925,
+      "generated": 71394,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007203813969940409,
+      "pruning_bound": 0.007401993106381973,
+      "bound": 0.014605807076322381,
+      "gram_norm": 1.0000000094899104,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.0826760950400964
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.001137667706962329,
+          "coefficient_mass": 3.650405662343291
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00190214572041628,
+          "coefficient_mass": 1.8165514335097857
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.003846961351608352,
+          "coefficient_mass": 4.290530291722241
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006180683278798203,
+          "coefficient_mass": 3.4082342762083337
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.008493735645716734,
+          "coefficient_mass": 2.4376978346701668
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.010328004726115402,
+          "coefficient_mass": 2.645945758235143
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01267264884006784,
+          "coefficient_mass": 3.8394043878242314
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.014605807076322381,
+          "coefficient_mass": 3.9938096946542925
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 200039,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 99,
+      "mean_atoms": 63.6484375,
+      "peak_coefficient_mass": 4.2963925959152425,
+      "final_coefficient_mass": 3.043565184274228,
+      "generated": 229502,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025380702210333794,
+      "pruning_bound": 8.434322395357661e-7,
+      "bound": 0.02538154564257333,
+      "gram_norm": 1.0000000114302552,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.1526294313672434
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0032438524552342355,
+          "coefficient_mass": 2.3345192735241023
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00637309946200636,
+          "coefficient_mass": 3.194659541869914
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.009625693093724245,
+          "coefficient_mass": 3.867206127691928
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.012693509139597638,
+          "coefficient_mass": 4.245276004774495
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.015796579710442543,
+          "coefficient_mass": 4.249576128638887
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.018971265084054112,
+          "coefficient_mass": 4.105385484905811
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.022189223376097224,
+          "coefficient_mass": 3.8528301438374335
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.02538154564257333,
+          "coefficient_mass": 3.043565184274228
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 200039,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 99,
+      "mean_atoms": 63.6484375,
+      "peak_coefficient_mass": 4.2963925959152425,
+      "final_coefficient_mass": 3.043565184274228,
+      "generated": 229502,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025380702210333794,
+      "pruning_bound": 8.434322395357661e-7,
+      "bound": 0.02538154564257333,
+      "gram_norm": 1.0000000114302552,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.1526294313672434
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0032438524552342355,
+          "coefficient_mass": 2.3345192735241023
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00637309946200636,
+          "coefficient_mass": 3.194659541869914
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.009625693093724245,
+          "coefficient_mass": 3.867206127691928
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.012693509139597638,
+          "coefficient_mass": 4.245276004774495
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.015796579710442543,
+          "coefficient_mass": 4.249576128638887
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.018971265084054112,
+          "coefficient_mass": 4.105385484905811
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.022189223376097224,
+          "coefficient_mass": 3.8528301438374335
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.02538154564257333,
+          "coefficient_mass": 3.043565184274228
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 200039,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 99,
+      "mean_atoms": 63.6484375,
+      "peak_coefficient_mass": 4.2963925959152425,
+      "final_coefficient_mass": 3.043565184274228,
+      "generated": 229502,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025380702210333794,
+      "pruning_bound": 8.434322395357661e-7,
+      "bound": 0.02538154564257333,
+      "gram_norm": 1.0000000114302552,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.1526294313672434
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0032438524552342355,
+          "coefficient_mass": 2.3345192735241023
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00637309946200636,
+          "coefficient_mass": 3.194659541869914
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.009625693093724245,
+          "coefficient_mass": 3.867206127691928
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.012693509139597638,
+          "coefficient_mass": 4.245276004774495
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.015796579710442543,
+          "coefficient_mass": 4.249576128638887
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.018971265084054112,
+          "coefficient_mass": 4.105385484905811
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.022189223376097224,
+          "coefficient_mass": 3.8528301438374335
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.02538154564257333,
+          "coefficient_mass": 3.043565184274228
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 200039,
+      "family": "localized",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 99,
+      "mean_atoms": 63.6484375,
+      "peak_coefficient_mass": 4.2963925959152425,
+      "final_coefficient_mass": 3.043565184274228,
+      "generated": 229502,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025380702210333794,
+      "pruning_bound": 8.434322395357661e-7,
+      "bound": 0.02538154564257333,
+      "gram_norm": 1.0000000114302552,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.1526294313672434
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0032438524552342355,
+          "coefficient_mass": 2.3345192735241023
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.00637309946200636,
+          "coefficient_mass": 3.194659541869914
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.009625693093724245,
+          "coefficient_mass": 3.867206127691928
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.012693509139597638,
+          "coefficient_mass": 4.245276004774495
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.015796579710442543,
+          "coefficient_mass": 4.249576128638887
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.018971265084054112,
+          "coefficient_mass": 4.105385484905811
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.022189223376097224,
+          "coefficient_mass": 3.8528301438374335
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.02538154564257333,
+          "coefficient_mass": 3.043565184274228
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200041,
+      "family": "mixed",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 73,
+      "mean_atoms": 62.9296875,
+      "peak_coefficient_mass": 14.512110902114442,
+      "final_coefficient_mass": 14.51203417643117,
+      "generated": 65737,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007224804277267492,
+      "pruning_bound": 0.01077650043849699,
+      "bound": 0.01800130471576448,
+      "gram_norm": 1.0000000005579512,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.8412052868043403
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0008807742870213564,
+          "coefficient_mass": 4.382033491575764
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.0022561837192205886,
+          "coefficient_mass": 5.419333219153308
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.0046362243917086095,
+          "coefficient_mass": 7.891157634031871
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006892776744034622,
+          "coefficient_mass": 7.707508290000884
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.00954245140314941,
+          "coefficient_mass": 12.338822870912518
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.012386707090139486,
+          "coefficient_mass": 13.262348429717012
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01538098640946859,
+          "coefficient_mass": 14.46444249588203
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.01800130471576448,
+          "coefficient_mass": 14.51203417643117
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200041,
+      "family": "mixed",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 73,
+      "mean_atoms": 62.9296875,
+      "peak_coefficient_mass": 14.512110902114442,
+      "final_coefficient_mass": 14.51203417643117,
+      "generated": 65737,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007224804277267492,
+      "pruning_bound": 0.01077650043849699,
+      "bound": 0.01800130471576448,
+      "gram_norm": 1.0000000005579512,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.8412052868043403
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0008807742870213564,
+          "coefficient_mass": 4.382033491575764
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.0022561837192205886,
+          "coefficient_mass": 5.419333219153308
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.0046362243917086095,
+          "coefficient_mass": 7.891157634031871
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006892776744034622,
+          "coefficient_mass": 7.707508290000884
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.00954245140314941,
+          "coefficient_mass": 12.338822870912518
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.012386707090139486,
+          "coefficient_mass": 13.262348429717012
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01538098640946859,
+          "coefficient_mass": 14.46444249588203
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.01800130471576448,
+          "coefficient_mass": 14.51203417643117
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200041,
+      "family": "mixed",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 73,
+      "mean_atoms": 62.9296875,
+      "peak_coefficient_mass": 14.512110902114442,
+      "final_coefficient_mass": 14.51203417643117,
+      "generated": 65737,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007224804277267492,
+      "pruning_bound": 0.01077650043849699,
+      "bound": 0.01800130471576448,
+      "gram_norm": 1.0000000005579512,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.8412052868043403
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0008807742870213564,
+          "coefficient_mass": 4.382033491575764
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.0022561837192205886,
+          "coefficient_mass": 5.419333219153308
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.0046362243917086095,
+          "coefficient_mass": 7.891157634031871
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006892776744034622,
+          "coefficient_mass": 7.707508290000884
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.00954245140314941,
+          "coefficient_mass": 12.338822870912518
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.012386707090139486,
+          "coefficient_mass": 13.262348429717012
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01538098640946859,
+          "coefficient_mass": 14.46444249588203
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.01800130471576448,
+          "coefficient_mass": 14.51203417643117
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200041,
+      "family": "mixed",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 64,
+      "peak": 73,
+      "mean_atoms": 62.9296875,
+      "peak_coefficient_mass": 14.512110902114442,
+      "final_coefficient_mass": 14.51203417643117,
+      "generated": 65737,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.007224804277267492,
+      "pruning_bound": 0.01077650043849699,
+      "bound": 0.01800130471576448,
+      "gram_norm": 1.0000000005579512,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 2.8412052868043403
+        },
+        {
+          "step": 16,
+          "atoms": 64,
+          "bound": 0.0008807742870213564,
+          "coefficient_mass": 4.382033491575764
+        },
+        {
+          "step": 32,
+          "atoms": 64,
+          "bound": 0.0022561837192205886,
+          "coefficient_mass": 5.419333219153308
+        },
+        {
+          "step": 48,
+          "atoms": 64,
+          "bound": 0.0046362243917086095,
+          "coefficient_mass": 7.891157634031871
+        },
+        {
+          "step": 64,
+          "atoms": 64,
+          "bound": 0.006892776744034622,
+          "coefficient_mass": 7.707508290000884
+        },
+        {
+          "step": 80,
+          "atoms": 64,
+          "bound": 0.00954245140314941,
+          "coefficient_mass": 12.338822870912518
+        },
+        {
+          "step": 96,
+          "atoms": 64,
+          "bound": 0.012386707090139486,
+          "coefficient_mass": 13.262348429717012
+        },
+        {
+          "step": 112,
+          "atoms": 64,
+          "bound": 0.01538098640946859,
+          "coefficient_mass": 14.46444249588203
+        },
+        {
+          "step": 128,
+          "atoms": 64,
+          "bound": 0.01800130471576448,
+          "coefficient_mass": 14.51203417643117
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 200047,
+      "family": "broad",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 44,
+      "peak": 44,
+      "mean_atoms": 43.3515625,
+      "peak_coefficient_mass": 5.564671094745844,
+      "final_coefficient_mass": 3.3863732676998053,
+      "generated": 52321,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025093907007273056,
+      "pruning_bound": 0,
+      "bound": 0.025093907007273056,
+      "gram_norm": 1.0000000169519099,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 18,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 2.3412293937656448
+        },
+        {
+          "step": 16,
+          "atoms": 44,
+          "bound": 0.0031631984329715855,
+          "coefficient_mass": 4.079562068131127
+        },
+        {
+          "step": 32,
+          "atoms": 44,
+          "bound": 0.006336872398063283,
+          "coefficient_mass": 4.278074055024757
+        },
+        {
+          "step": 48,
+          "atoms": 44,
+          "bound": 0.009507776665895662,
+          "coefficient_mass": 3.7045246838456625
+        },
+        {
+          "step": 64,
+          "atoms": 44,
+          "bound": 0.012598276378902101,
+          "coefficient_mass": 4.52975045841834
+        },
+        {
+          "step": 80,
+          "atoms": 44,
+          "bound": 0.015607527348434683,
+          "coefficient_mass": 4.227714269148354
+        },
+        {
+          "step": 96,
+          "atoms": 44,
+          "bound": 0.018751040670682582,
+          "coefficient_mass": 5.120792217413469
+        },
+        {
+          "step": 112,
+          "atoms": 44,
+          "bound": 0.021903547775593567,
+          "coefficient_mass": 4.378839419729673
+        },
+        {
+          "step": 128,
+          "atoms": 44,
+          "bound": 0.025093907007273056,
+          "coefficient_mass": 3.3863732676998053
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 200047,
+      "family": "broad",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 44,
+      "peak": 44,
+      "mean_atoms": 43.3515625,
+      "peak_coefficient_mass": 5.564671094745844,
+      "final_coefficient_mass": 3.3863732676998053,
+      "generated": 52321,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025093907007273056,
+      "pruning_bound": 0,
+      "bound": 0.025093907007273056,
+      "gram_norm": 1.0000000169519099,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 18,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 2.3412293937656448
+        },
+        {
+          "step": 16,
+          "atoms": 44,
+          "bound": 0.0031631984329715855,
+          "coefficient_mass": 4.079562068131127
+        },
+        {
+          "step": 32,
+          "atoms": 44,
+          "bound": 0.006336872398063283,
+          "coefficient_mass": 4.278074055024757
+        },
+        {
+          "step": 48,
+          "atoms": 44,
+          "bound": 0.009507776665895662,
+          "coefficient_mass": 3.7045246838456625
+        },
+        {
+          "step": 64,
+          "atoms": 44,
+          "bound": 0.012598276378902101,
+          "coefficient_mass": 4.52975045841834
+        },
+        {
+          "step": 80,
+          "atoms": 44,
+          "bound": 0.015607527348434683,
+          "coefficient_mass": 4.227714269148354
+        },
+        {
+          "step": 96,
+          "atoms": 44,
+          "bound": 0.018751040670682582,
+          "coefficient_mass": 5.120792217413469
+        },
+        {
+          "step": 112,
+          "atoms": 44,
+          "bound": 0.021903547775593567,
+          "coefficient_mass": 4.378839419729673
+        },
+        {
+          "step": 128,
+          "atoms": 44,
+          "bound": 0.025093907007273056,
+          "coefficient_mass": 3.3863732676998053
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 200047,
+      "family": "broad",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 44,
+      "peak": 44,
+      "mean_atoms": 43.3515625,
+      "peak_coefficient_mass": 5.564671094745844,
+      "final_coefficient_mass": 3.3863732676998053,
+      "generated": 52321,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025093907007273056,
+      "pruning_bound": 0,
+      "bound": 0.025093907007273056,
+      "gram_norm": 1.0000000169519099,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 18,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 2.3412293937656448
+        },
+        {
+          "step": 16,
+          "atoms": 44,
+          "bound": 0.0031631984329715855,
+          "coefficient_mass": 4.079562068131127
+        },
+        {
+          "step": 32,
+          "atoms": 44,
+          "bound": 0.006336872398063283,
+          "coefficient_mass": 4.278074055024757
+        },
+        {
+          "step": 48,
+          "atoms": 44,
+          "bound": 0.009507776665895662,
+          "coefficient_mass": 3.7045246838456625
+        },
+        {
+          "step": 64,
+          "atoms": 44,
+          "bound": 0.012598276378902101,
+          "coefficient_mass": 4.52975045841834
+        },
+        {
+          "step": 80,
+          "atoms": 44,
+          "bound": 0.015607527348434683,
+          "coefficient_mass": 4.227714269148354
+        },
+        {
+          "step": 96,
+          "atoms": 44,
+          "bound": 0.018751040670682582,
+          "coefficient_mass": 5.120792217413469
+        },
+        {
+          "step": 112,
+          "atoms": 44,
+          "bound": 0.021903547775593567,
+          "coefficient_mass": 4.378839419729673
+        },
+        {
+          "step": 128,
+          "atoms": 44,
+          "bound": 0.025093907007273056,
+          "coefficient_mass": 3.3863732676998053
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 200047,
+      "family": "broad",
+      "T": 128,
+      "K": 64,
+      "hard": 256,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 44,
+      "peak": 44,
+      "mean_atoms": 43.3515625,
+      "peak_coefficient_mass": 5.564671094745844,
+      "final_coefficient_mass": 3.3863732676998053,
+      "generated": 52321,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025093907007273056,
+      "pruning_bound": 0,
+      "bound": 0.025093907007273056,
+      "gram_norm": 1.0000000169519099,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 18,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 2.3412293937656448
+        },
+        {
+          "step": 16,
+          "atoms": 44,
+          "bound": 0.0031631984329715855,
+          "coefficient_mass": 4.079562068131127
+        },
+        {
+          "step": 32,
+          "atoms": 44,
+          "bound": 0.006336872398063283,
+          "coefficient_mass": 4.278074055024757
+        },
+        {
+          "step": 48,
+          "atoms": 44,
+          "bound": 0.009507776665895662,
+          "coefficient_mass": 3.7045246838456625
+        },
+        {
+          "step": 64,
+          "atoms": 44,
+          "bound": 0.012598276378902101,
+          "coefficient_mass": 4.52975045841834
+        },
+        {
+          "step": 80,
+          "atoms": 44,
+          "bound": 0.015607527348434683,
+          "coefficient_mass": 4.227714269148354
+        },
+        {
+          "step": 96,
+          "atoms": 44,
+          "bound": 0.018751040670682582,
+          "coefficient_mass": 5.120792217413469
+        },
+        {
+          "step": 112,
+          "atoms": 44,
+          "bound": 0.021903547775593567,
+          "coefficient_mass": 4.378839419729673
+        },
+        {
+          "step": 128,
+          "atoms": 44,
+          "bound": 0.025093907007273056,
+          "coefficient_mass": 3.3863732676998053
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "seed": 39119,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 24,
+      "hard": 128,
+      "mode": "l1",
+      "completed": 17,
+      "stop": "hard_dictionary_limit",
+      "atoms": 125,
+      "peak": 131,
+      "mean_atoms": 64.76470588235294,
+      "peak_coefficient_mass": 8.793484697001738,
+      "final_coefficient_mass": 8.793484697001738,
+      "generated": 3459,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999999,
+      "max_dense_error": 6.204980754861621e-15,
+      "max_dense_excess": 6.204980754861621e-15,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 10,
+          "bound": 0,
+          "coefficient_mass": 2.468318049152659
+        },
+        {
+          "step": 16,
+          "atoms": 110,
+          "bound": 0,
+          "coefficient_mass": 8.474855531301834
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "seed": 39119,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 24,
+      "hard": 128,
+      "mode": "gated",
+      "completed": 17,
+      "stop": "hard_dictionary_limit",
+      "atoms": 125,
+      "peak": 131,
+      "mean_atoms": 64.76470588235294,
+      "peak_coefficient_mass": 8.793484697001738,
+      "final_coefficient_mass": 8.793484697001738,
+      "generated": 3459,
+      "orth_work": 7397,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999999,
+      "max_dense_error": 6.204980754861621e-15,
+      "max_dense_excess": 6.204980754861621e-15,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 10,
+          "bound": 0,
+          "coefficient_mass": 2.468318049152659
+        },
+        {
+          "step": 16,
+          "atoms": 110,
+          "bound": 0,
+          "coefficient_mass": 8.474855531301834
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "seed": 39119,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 24,
+      "hard": 128,
+      "mode": "freqscan",
+      "completed": 17,
+      "stop": "hard_dictionary_limit",
+      "atoms": 125,
+      "peak": 131,
+      "mean_atoms": 64.76470588235294,
+      "peak_coefficient_mass": 8.793484697001738,
+      "final_coefficient_mass": 8.793484697001738,
+      "generated": 3459,
+      "orth_work": 12304,
+      "orth_wins": 0,
+      "orth_fallbacks": 16,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999999,
+      "max_dense_error": 6.204980754861621e-15,
+      "max_dense_excess": 6.204980754861621e-15,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 10,
+          "bound": 0,
+          "coefficient_mass": 2.468318049152659
+        },
+        {
+          "step": 16,
+          "atoms": 110,
+          "bound": 0,
+          "coefficient_mass": 8.474855531301834
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "seed": 39119,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 24,
+      "hard": 128,
+      "mode": "freqindex",
+      "completed": 17,
+      "stop": "hard_dictionary_limit",
+      "atoms": 125,
+      "peak": 131,
+      "mean_atoms": 64.76470588235294,
+      "peak_coefficient_mass": 8.793484697001738,
+      "final_coefficient_mass": 8.793484697001738,
+      "generated": 3459,
+      "orth_work": 12302,
+      "orth_wins": 0,
+      "orth_fallbacks": 16,
+      "tail_bound": 0,
+      "pruning_bound": 0,
+      "bound": 0,
+      "gram_norm": 0.9999999999999999,
+      "max_dense_error": 6.204980754861621e-15,
+      "max_dense_excess": 6.204980754861621e-15,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 10,
+          "bound": 0,
+          "coefficient_mass": 2.468318049152659
+        },
+        {
+          "step": 16,
+          "atoms": 110,
+          "bound": 0,
+          "coefficient_mass": 8.474855531301834
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 39133,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 72,
+      "peak": 91,
+      "mean_atoms": 49.4765625,
+      "peak_coefficient_mass": 4.5279656757539275,
+      "final_coefficient_mass": 1.7057475705566916,
+      "generated": 58161,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.00735270223478209,
+      "pruning_bound": 0.03808617175294572,
+      "bound": 0.045438873987727814,
+      "gram_norm": 0.999999928087431,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.7485286771793513
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0019878576945342044,
+          "coefficient_mass": 1.9980118595679541
+        },
+        {
+          "step": 32,
+          "atoms": 34,
+          "bound": 0.006148670746844996,
+          "coefficient_mass": 3.253781359692348
+        },
+        {
+          "step": 48,
+          "atoms": 42,
+          "bound": 0.012947203214730307,
+          "coefficient_mass": 3.612231829329246
+        },
+        {
+          "step": 64,
+          "atoms": 48,
+          "bound": 0.018797662142257685,
+          "coefficient_mass": 4.403941739117357
+        },
+        {
+          "step": 80,
+          "atoms": 55,
+          "bound": 0.024300392676419952,
+          "coefficient_mass": 4.462791876132461
+        },
+        {
+          "step": 96,
+          "atoms": 63,
+          "bound": 0.03083603582422497,
+          "coefficient_mass": 3.687255891065697
+        },
+        {
+          "step": 112,
+          "atoms": 69,
+          "bound": 0.03824225194449772,
+          "coefficient_mass": 3.979369759864992
+        },
+        {
+          "step": 128,
+          "atoms": 72,
+          "bound": 0.045438873987727814,
+          "coefficient_mass": 1.7057475705566916
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 39133,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 72,
+      "peak": 91,
+      "mean_atoms": 49.4765625,
+      "peak_coefficient_mass": 4.5279656757539275,
+      "final_coefficient_mass": 1.7057475705566916,
+      "generated": 58161,
+      "orth_work": 102500,
+      "orth_wins": 0,
+      "orth_fallbacks": 100,
+      "tail_bound": 0.00735270223478209,
+      "pruning_bound": 0.03808617175294572,
+      "bound": 0.045438873987727814,
+      "gram_norm": 0.999999928087431,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.7485286771793513
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0019878576945342044,
+          "coefficient_mass": 1.9980118595679541
+        },
+        {
+          "step": 32,
+          "atoms": 34,
+          "bound": 0.006148670746844996,
+          "coefficient_mass": 3.253781359692348
+        },
+        {
+          "step": 48,
+          "atoms": 42,
+          "bound": 0.012947203214730307,
+          "coefficient_mass": 3.612231829329246
+        },
+        {
+          "step": 64,
+          "atoms": 48,
+          "bound": 0.018797662142257685,
+          "coefficient_mass": 4.403941739117357
+        },
+        {
+          "step": 80,
+          "atoms": 55,
+          "bound": 0.024300392676419952,
+          "coefficient_mass": 4.462791876132461
+        },
+        {
+          "step": 96,
+          "atoms": 63,
+          "bound": 0.03083603582422497,
+          "coefficient_mass": 3.687255891065697
+        },
+        {
+          "step": 112,
+          "atoms": 69,
+          "bound": 0.03824225194449772,
+          "coefficient_mass": 3.979369759864992
+        },
+        {
+          "step": 128,
+          "atoms": 72,
+          "bound": 0.045438873987727814,
+          "coefficient_mass": 1.7057475705566916
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 39133,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 72,
+      "peak": 91,
+      "mean_atoms": 49.4765625,
+      "peak_coefficient_mass": 4.5279656757539275,
+      "final_coefficient_mass": 1.7057475705566916,
+      "generated": 58161,
+      "orth_work": 102500,
+      "orth_wins": 0,
+      "orth_fallbacks": 100,
+      "tail_bound": 0.00735270223478209,
+      "pruning_bound": 0.03808617175294572,
+      "bound": 0.045438873987727814,
+      "gram_norm": 0.999999928087431,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.7485286771793513
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0019878576945342044,
+          "coefficient_mass": 1.9980118595679541
+        },
+        {
+          "step": 32,
+          "atoms": 34,
+          "bound": 0.006148670746844996,
+          "coefficient_mass": 3.253781359692348
+        },
+        {
+          "step": 48,
+          "atoms": 42,
+          "bound": 0.012947203214730307,
+          "coefficient_mass": 3.612231829329246
+        },
+        {
+          "step": 64,
+          "atoms": 48,
+          "bound": 0.018797662142257685,
+          "coefficient_mass": 4.403941739117357
+        },
+        {
+          "step": 80,
+          "atoms": 55,
+          "bound": 0.024300392676419952,
+          "coefficient_mass": 4.462791876132461
+        },
+        {
+          "step": 96,
+          "atoms": 63,
+          "bound": 0.03083603582422497,
+          "coefficient_mass": 3.687255891065697
+        },
+        {
+          "step": 112,
+          "atoms": 69,
+          "bound": 0.03824225194449772,
+          "coefficient_mass": 3.979369759864992
+        },
+        {
+          "step": 128,
+          "atoms": 72,
+          "bound": 0.045438873987727814,
+          "coefficient_mass": 1.7057475705566916
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 39133,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 72,
+      "peak": 91,
+      "mean_atoms": 49.4765625,
+      "peak_coefficient_mass": 4.5279656757539275,
+      "final_coefficient_mass": 1.7057475705566916,
+      "generated": 58161,
+      "orth_work": 102498,
+      "orth_wins": 0,
+      "orth_fallbacks": 100,
+      "tail_bound": 0.00735270223478209,
+      "pruning_bound": 0.03808617175294572,
+      "bound": 0.045438873987727814,
+      "gram_norm": 0.999999928087431,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 27,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.7485286771793513
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0019878576945342044,
+          "coefficient_mass": 1.9980118595679541
+        },
+        {
+          "step": 32,
+          "atoms": 34,
+          "bound": 0.006148670746844996,
+          "coefficient_mass": 3.253781359692348
+        },
+        {
+          "step": 48,
+          "atoms": 42,
+          "bound": 0.012947203214730307,
+          "coefficient_mass": 3.612231829329246
+        },
+        {
+          "step": 64,
+          "atoms": 48,
+          "bound": 0.018797662142257685,
+          "coefficient_mass": 4.403941739117357
+        },
+        {
+          "step": 80,
+          "atoms": 55,
+          "bound": 0.024300392676419952,
+          "coefficient_mass": 4.462791876132461
+        },
+        {
+          "step": 96,
+          "atoms": 63,
+          "bound": 0.03083603582422497,
+          "coefficient_mass": 3.687255891065697
+        },
+        {
+          "step": 112,
+          "atoms": 69,
+          "bound": 0.03824225194449772,
+          "coefficient_mass": 3.979369759864992
+        },
+        {
+          "step": 128,
+          "atoms": 72,
+          "bound": 0.045438873987727814,
+          "coefficient_mass": 1.7057475705566916
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 39139,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 32,
+      "peak": 66,
+      "mean_atoms": 31.953125,
+      "peak_coefficient_mass": 4.297840006816745,
+      "final_coefficient_mass": 2.8366496576012032,
+      "generated": 113426,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025897095637540328,
+      "pruning_bound": 0.012526105878917046,
+      "bound": 0.038423201516457374,
+      "gram_norm": 1.0000000979255657,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 26,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.6810195644966222
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.003742165498622831,
+          "coefficient_mass": 2.4038576639555673
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.007807929569638656,
+          "coefficient_mass": 3.7689239479155168
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.01235789424677473,
+          "coefficient_mass": 3.854700952367377
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.01740056433230148,
+          "coefficient_mass": 4.202472443407943
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02239320818654766,
+          "coefficient_mass": 4.284318509360541
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.02797672247967377,
+          "coefficient_mass": 3.945641151726292
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.03302051160927489,
+          "coefficient_mass": 3.0851241669293548
+        },
+        {
+          "step": 128,
+          "atoms": 32,
+          "bound": 0.038423201516457374,
+          "coefficient_mass": 2.8366496576012032
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 39139,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 32,
+      "peak": 66,
+      "mean_atoms": 31.953125,
+      "peak_coefficient_mass": 4.297840006816745,
+      "final_coefficient_mass": 2.8366496576012032,
+      "generated": 113426,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025897095637540328,
+      "pruning_bound": 0.012526105878917046,
+      "bound": 0.038423201516457374,
+      "gram_norm": 1.0000000979255657,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 26,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.6810195644966222
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.003742165498622831,
+          "coefficient_mass": 2.4038576639555673
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.007807929569638656,
+          "coefficient_mass": 3.7689239479155168
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.01235789424677473,
+          "coefficient_mass": 3.854700952367377
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.01740056433230148,
+          "coefficient_mass": 4.202472443407943
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02239320818654766,
+          "coefficient_mass": 4.284318509360541
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.02797672247967377,
+          "coefficient_mass": 3.945641151726292
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.03302051160927489,
+          "coefficient_mass": 3.0851241669293548
+        },
+        {
+          "step": 128,
+          "atoms": 32,
+          "bound": 0.038423201516457374,
+          "coefficient_mass": 2.8366496576012032
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 39139,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 32,
+      "peak": 66,
+      "mean_atoms": 31.953125,
+      "peak_coefficient_mass": 4.297840006816745,
+      "final_coefficient_mass": 2.8366496576012032,
+      "generated": 113426,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025897095637540328,
+      "pruning_bound": 0.012526105878917046,
+      "bound": 0.038423201516457374,
+      "gram_norm": 1.0000000979255657,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 26,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.6810195644966222
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.003742165498622831,
+          "coefficient_mass": 2.4038576639555673
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.007807929569638656,
+          "coefficient_mass": 3.7689239479155168
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.01235789424677473,
+          "coefficient_mass": 3.854700952367377
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.01740056433230148,
+          "coefficient_mass": 4.202472443407943
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02239320818654766,
+          "coefficient_mass": 4.284318509360541
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.02797672247967377,
+          "coefficient_mass": 3.945641151726292
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.03302051160927489,
+          "coefficient_mass": 3.0851241669293548
+        },
+        {
+          "step": 128,
+          "atoms": 32,
+          "bound": 0.038423201516457374,
+          "coefficient_mass": 2.8366496576012032
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 39139,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 32,
+      "peak": 66,
+      "mean_atoms": 31.953125,
+      "peak_coefficient_mass": 4.297840006816745,
+      "final_coefficient_mass": 2.8366496576012032,
+      "generated": 113426,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.025897095637540328,
+      "pruning_bound": 0.012526105878917046,
+      "bound": 0.038423201516457374,
+      "gram_norm": 1.0000000979255657,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 26,
+          "bound": 0.00020716018980074594,
+          "coefficient_mass": 1.6810195644966222
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.003742165498622831,
+          "coefficient_mass": 2.4038576639555673
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.007807929569638656,
+          "coefficient_mass": 3.7689239479155168
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.01235789424677473,
+          "coefficient_mass": 3.854700952367377
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.01740056433230148,
+          "coefficient_mass": 4.202472443407943
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02239320818654766,
+          "coefficient_mass": 4.284318509360541
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.02797672247967377,
+          "coefficient_mass": 3.945641151726292
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.03302051160927489,
+          "coefficient_mass": 3.0851241669293548
+        },
+        {
+          "step": 128,
+          "atoms": 32,
+          "bound": 0.038423201516457374,
+          "coefficient_mass": 2.8366496576012032
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 39157,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "l1",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 34,
+      "peak": 54,
+      "mean_atoms": 31.90625,
+      "peak_coefficient_mass": 3.042123237946985,
+      "final_coefficient_mass": 2.632547934746546,
+      "generated": 39196,
+      "orth_work": 0,
+      "orth_wins": 0,
+      "orth_fallbacks": 0,
+      "tail_bound": 0.024791972332004475,
+      "pruning_bound": 0.015888624064588103,
+      "bound": 0.04068059639659258,
+      "gram_norm": 0.9999999961284586,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 17,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 1.8410375764062648
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0030182788014301784,
+          "coefficient_mass": 2.0871345454334502
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.006403169084453124,
+          "coefficient_mass": 2.3446610917372412
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.010193454159108448,
+          "coefficient_mass": 1.9413672369933497
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.014613002075169365,
+          "coefficient_mass": 2.888854955357923
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02055797731999151,
+          "coefficient_mass": 2.7910412434544343
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.027369281364302674,
+          "coefficient_mass": 3.013600774116951
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.0340031793261045,
+          "coefficient_mass": 3.0044400058956473
+        },
+        {
+          "step": 128,
+          "atoms": 34,
+          "bound": 0.04068059639659258,
+          "coefficient_mass": 2.632547934746546
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 39157,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "gated",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 34,
+      "peak": 54,
+      "mean_atoms": 31.90625,
+      "peak_coefficient_mass": 3.042123237946985,
+      "final_coefficient_mass": 2.632547934746546,
+      "generated": 39196,
+      "orth_work": 2050,
+      "orth_wins": 0,
+      "orth_fallbacks": 2,
+      "tail_bound": 0.024791972332004475,
+      "pruning_bound": 0.015888624064588103,
+      "bound": 0.04068059639659258,
+      "gram_norm": 0.9999999961284586,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 17,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 1.8410375764062648
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0030182788014301784,
+          "coefficient_mass": 2.0871345454334502
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.006403169084453124,
+          "coefficient_mass": 2.3446610917372412
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.010193454159108448,
+          "coefficient_mass": 1.9413672369933497
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.014613002075169365,
+          "coefficient_mass": 2.888854955357923
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02055797731999151,
+          "coefficient_mass": 2.7910412434544343
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.027369281364302674,
+          "coefficient_mass": 3.013600774116951
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.0340031793261045,
+          "coefficient_mass": 3.0044400058956473
+        },
+        {
+          "step": 128,
+          "atoms": 34,
+          "bound": 0.04068059639659258,
+          "coefficient_mass": 2.632547934746546
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 39157,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "freqscan",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 34,
+      "peak": 54,
+      "mean_atoms": 31.90625,
+      "peak_coefficient_mass": 3.042123237946985,
+      "final_coefficient_mass": 2.632547934746546,
+      "generated": 39196,
+      "orth_work": 2050,
+      "orth_wins": 0,
+      "orth_fallbacks": 2,
+      "tail_bound": 0.024791972332004475,
+      "pruning_bound": 0.015888624064588103,
+      "bound": 0.04068059639659258,
+      "gram_norm": 0.9999999961284586,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 17,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 1.8410375764062648
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0030182788014301784,
+          "coefficient_mass": 2.0871345454334502
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.006403169084453124,
+          "coefficient_mass": 2.3446610917372412
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.010193454159108448,
+          "coefficient_mass": 1.9413672369933497
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.014613002075169365,
+          "coefficient_mass": 2.888854955357923
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02055797731999151,
+          "coefficient_mass": 2.7910412434544343
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.027369281364302674,
+          "coefficient_mass": 3.013600774116951
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.0340031793261045,
+          "coefficient_mass": 3.0044400058956473
+        },
+        {
+          "step": 128,
+          "atoms": 34,
+          "bound": 0.04068059639659258,
+          "coefficient_mass": 2.632547934746546
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 39157,
+      "family": "alternating_depth",
+      "T": 128,
+      "K": 32,
+      "hard": 256,
+      "mode": "freqindex",
+      "completed": 128,
+      "stop": "complete",
+      "atoms": 34,
+      "peak": 54,
+      "mean_atoms": 31.90625,
+      "peak_coefficient_mass": 3.042123237946985,
+      "final_coefficient_mass": 2.632547934746546,
+      "generated": 39196,
+      "orth_work": 2050,
+      "orth_wins": 0,
+      "orth_fallbacks": 2,
+      "tail_bound": 0.024791972332004475,
+      "pruning_bound": 0.015888624064588103,
+      "bound": 0.04068059639659258,
+      "gram_norm": 0.9999999961284586,
+      "max_dense_error": null,
+      "max_dense_excess": null,
+      "checkpoints": [
+        {
+          "step": 1,
+          "atoms": 17,
+          "bound": 0.00018289894833104726,
+          "coefficient_mass": 1.8410375764062648
+        },
+        {
+          "step": 16,
+          "atoms": 32,
+          "bound": 0.0030182788014301784,
+          "coefficient_mass": 2.0871345454334502
+        },
+        {
+          "step": 32,
+          "atoms": 32,
+          "bound": 0.006403169084453124,
+          "coefficient_mass": 2.3446610917372412
+        },
+        {
+          "step": 48,
+          "atoms": 32,
+          "bound": 0.010193454159108448,
+          "coefficient_mass": 1.9413672369933497
+        },
+        {
+          "step": 64,
+          "atoms": 32,
+          "bound": 0.014613002075169365,
+          "coefficient_mass": 2.888854955357923
+        },
+        {
+          "step": 80,
+          "atoms": 32,
+          "bound": 0.02055797731999151,
+          "coefficient_mass": 2.7910412434544343
+        },
+        {
+          "step": 96,
+          "atoms": 32,
+          "bound": 0.027369281364302674,
+          "coefficient_mass": 3.013600774116951
+        },
+        {
+          "step": 112,
+          "atoms": 32,
+          "bound": 0.0340031793261045,
+          "coefficient_mass": 3.0044400058956473
+        },
+        {
+          "step": 128,
+          "atoms": 34,
+          "bound": 0.04068059639659258,
+          "coefficient_mass": 2.632547934746546
+        }
+      ]
+    }
+  ]
+}
