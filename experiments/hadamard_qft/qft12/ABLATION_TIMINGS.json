@@ -1,0 +1,325 @@
+{
+  "scope": "EXPLORATORY_ISOLATED_JS_DATE_NOW",
+  "rows": [
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123011,
+      "T": 32,
+      "family": "localized",
+      "mode": "incumbent",
+      "completed": 32,
+      "wall_ms": 71
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123011,
+      "T": 32,
+      "family": "localized",
+      "mode": "early",
+      "completed": 32,
+      "wall_ms": 52
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123011,
+      "T": 32,
+      "family": "localized",
+      "mode": "direct",
+      "completed": 32,
+      "wall_ms": 110
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123011,
+      "T": 32,
+      "family": "localized",
+      "mode": "fourier_only",
+      "completed": 32,
+      "wall_ms": 25
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123017,
+      "T": 128,
+      "family": "localized",
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 278
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123017,
+      "T": 128,
+      "family": "localized",
+      "mode": "early",
+      "completed": 128,
+      "wall_ms": 125
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123017,
+      "T": 128,
+      "family": "localized",
+      "mode": "direct",
+      "completed": 128,
+      "wall_ms": 234
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123017,
+      "T": 128,
+      "family": "localized",
+      "mode": "fourier_only",
+      "completed": 128,
+      "wall_ms": 94
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123023,
+      "T": 128,
+      "family": "mixed",
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 269
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123023,
+      "T": 128,
+      "family": "mixed",
+      "mode": "early",
+      "completed": 128,
+      "wall_ms": 99
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123023,
+      "T": 128,
+      "family": "mixed",
+      "mode": "direct",
+      "completed": 128,
+      "wall_ms": 95
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 123023,
+      "T": 128,
+      "family": "mixed",
+      "mode": "fourier_only",
+      "completed": 128,
+      "wall_ms": 99
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123031,
+      "T": 128,
+      "family": "localized",
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 631
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123031,
+      "T": 128,
+      "family": "localized",
+      "mode": "early",
+      "completed": 128,
+      "wall_ms": 357
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123031,
+      "T": 128,
+      "family": "localized",
+      "mode": "direct",
+      "completed": 128,
+      "wall_ms": 119
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123031,
+      "T": 128,
+      "family": "localized",
+      "mode": "fourier_only",
+      "completed": 128,
+      "wall_ms": 304
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123037,
+      "T": 128,
+      "family": "alternating_depth",
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 648
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123037,
+      "T": 128,
+      "family": "alternating_depth",
+      "mode": "early",
+      "completed": 128,
+      "wall_ms": 373
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123037,
+      "T": 128,
+      "family": "alternating_depth",
+      "mode": "direct",
+      "completed": 128,
+      "wall_ms": 132
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 123037,
+      "T": 128,
+      "family": "alternating_depth",
+      "mode": "fourier_only",
+      "completed": 128,
+      "wall_ms": 290
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 123041,
+      "T": 128,
+      "family": "broad",
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 264
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 123041,
+      "T": 128,
+      "family": "broad",
+      "mode": "early",
+      "completed": 128,
+      "wall_ms": 151
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 123041,
+      "T": 128,
+      "family": "broad",
+      "mode": "direct",
+      "completed": 128,
+      "wall_ms": 83
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 123041,
+      "T": 128,
+      "family": "broad",
+      "mode": "fourier_only",
+      "completed": 128,
+      "wall_ms": 79
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "seed": 123047,
+      "T": 128,
+      "family": "mixed",
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 881
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "seed": 123047,
+      "T": 128,
+      "family": "mixed",
+      "mode": "early",
+      "completed": 128,
+      "wall_ms": 492
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "seed": 123047,
+      "T": 128,
+      "family": "mixed",
+      "mode": "direct",
+      "completed": 128,
+      "wall_ms": 440
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "seed": 123047,
+      "T": 128,
+      "family": "mixed",
+      "mode": "fourier_only",
+      "completed": 128,
+      "wall_ms": 860
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "seed": 123053,
+      "T": 256,
+      "family": "alternating_depth",
+      "mode": "incumbent",
+      "completed": 256,
+      "wall_ms": 3125
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "seed": 123053,
+      "T": 256,
+      "family": "alternating_depth",
+      "mode": "early",
+      "completed": 256,
+      "wall_ms": 3328
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "seed": 123053,
+      "T": 256,
+      "family": "alternating_depth",
+      "mode": "direct",
+      "completed": 256,
+      "wall_ms": 219
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "seed": 123053,
+      "T": 256,
+      "family": "alternating_depth",
+      "mode": "fourier_only",
+      "completed": 256,
+      "wall_ms": 3013
+    }
+  ]
+}
