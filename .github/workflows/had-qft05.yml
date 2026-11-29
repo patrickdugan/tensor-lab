@@ -14,6 +14,7 @@ on:
       - 'experiments/hadamard_qft/qft14/**'
       - 'experiments/hadamard_qft/qft15/**'
       - 'experiments/hadamard_qft/qft16/**'
+      - 'experiments/hadamard_qft/qft17/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -73,4 +74,7 @@ jobs:
         run: node replay.mjs
       - name: Replay symbolic phase-prefix and localized tail certificates
         working-directory: experiments/hadamard_qft/qft16
+        run: node replay.mjs
+      - name: Replay geometric-run occupancy and compiled admissions
+        working-directory: experiments/hadamard_qft/qft17
         run: node replay.mjs
