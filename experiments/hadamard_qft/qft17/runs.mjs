@@ -59,4 +59,4 @@ covered++;collective+=Q.o.collective;individual+=Q.o.individual;}const B=baselin
 
 function campaign17(){const rows=[];for(const c of configs16())for(const mode of ["one","three"])rows.push(compare17(ctx(c.p,c.n),c,mode));return {scope:"GEOMETRIC_RUN_OCCUPANCY_LEDGER",rows};}
 
-export {initRuns,buildRuns,runOccupation,maskRunMass,runAudit17,campaign17,compare17};
+export {initRuns,buildRuns,runOccupation,maskRunMass,runAudit17,campaign17,compare17,step17};
