@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import {performance} from 'node:perf_hooks';
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {cases18,solve18,scalarReceipt18} from './runner.mjs';
+const [id,mode,batchArg='3']=process.argv.slice(2),batch=Number(batchArg);
+const c=cases18().find(x=>x.id===id);
+assert(c&&['legacy','sweep','hybrid'].includes(mode)&&Number.isInteger(batch)&&batch>=1&&batch<=20);
+const cpu0=process.cpuUsage(),start=performance.now();
+let z;
+for(let i=0;i<batch;i++)z=solve18(c,mode);
+const wall=performance.now()-start,cpu=process.cpuUsage(cpu0),rss=Number(readFileSync('/proc/self/status','utf8').match(/^VmHWM:\s*(\d+) kB/m)[1]);
+const digest=createHash('sha256');
+for(const [k,a] of [...z.M].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0))digest.update(k+':'+a.re+':'+a.im+'\n');
+console.log(JSON.stringify({id,mode,batch,wall_ms:wall/batch,user_ms:cpu.user/1000/batch,system_ms:cpu.system/1000/batch,max_rss_kib:rss,digest:digest.digest('hex'),receipt:scalarReceipt18(z)}));

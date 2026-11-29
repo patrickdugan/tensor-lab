@@ -1,0 +1,11 @@
+{
+  "scope": "GEOMETRIC_RUN_IDENTITIES",
+  "cases": 96,
+  "steps": 576,
+  "masks": 4608,
+  "dualChecks": 20736,
+  "maxMag": 3.249614797086811e-15,
+  "maxMass": 2.220446049250313e-15,
+  "maxMask": 1.7763568394002505e-15,
+  "maxDual": 4.547473508864641e-13
+}

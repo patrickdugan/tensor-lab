@@ -1,0 +1,80 @@
+name: HAD-QFT-05 offline replay
+on:
+  pull_request:
+    paths:
+      - 'experiments/hadamard_qft/qft05/**'
+      - 'experiments/hadamard_qft/qft06/**'
+      - 'experiments/hadamard_qft/qft07/**'
+      - 'experiments/hadamard_qft/qft08/**'
+      - 'experiments/hadamard_qft/qft09/**'
+      - 'experiments/hadamard_qft/qft10/**'
+      - 'experiments/hadamard_qft/qft11/**'
+      - 'experiments/hadamard_qft/qft12/**'
+      - 'experiments/hadamard_qft/qft13/**'
+      - 'experiments/hadamard_qft/qft14/**'
+      - 'experiments/hadamard_qft/qft15/**'
+      - 'experiments/hadamard_qft/qft16/**'
+      - 'experiments/hadamard_qft/qft17/**'
+      - '.github/workflows/had-qft05.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    defaults:
+      run:
+        working-directory: experiments/hadamard_qft/qft05
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Replay all frozen numerical receipts
+        run: node replay.mjs
+      - name: Regenerate and score frozen QPU04 incumbent
+        run: python score_qpu04.py --self-test
+      - name: Replay compact residue-trie campaign
+        working-directory: experiments/hadamard_qft/qft06
+        run: node replay.mjs
+      - name: Replay sparse dual-domain coset campaign
+        working-directory: experiments/hadamard_qft/qft07
+        run: node replay.mjs
+      - name: Replay long-horizon orthogonal recompression campaign
+        working-directory: experiments/hadamard_qft/qft08
+        run: node replay.mjs
+      - name: Replay frequency-aware recompression and capacity rescue
+        working-directory: experiments/hadamard_qft/qft09
+        run: node replay.mjs
+      - name: Replay reversible sibling coalescence
+        working-directory: experiments/hadamard_qft/qft10
+        run: node replay.mjs
+      - name: Replay predictive packet representation planning
+        working-directory: experiments/hadamard_qft/qft11
+        run: node replay.mjs
+      - name: Replay rollout-free structural admission
+        working-directory: experiments/hadamard_qft/qft12
+        run: node replay.mjs
+      - name: Replay restricted-class future-work certificates
+        working-directory: experiments/hadamard_qft/qft13
+        run: node replay.mjs
+      - name: Replay perturbative prefix persistence
+        working-directory: experiments/hadamard_qft/qft14
+        run: node replay.mjs
+      - name: Replay multi-source coefficient ledger
+        working-directory: experiments/hadamard_qft/qft15
+        run: node replay.mjs
+      - name: Replay symbolic phase-prefix and localized tail certificates
+        working-directory: experiments/hadamard_qft/qft16
+        run: node replay.mjs
+      - name: Replay geometric-run occupancy and compiled admissions
+        working-directory: experiments/hadamard_qft/qft17
+        run: node replay.mjs

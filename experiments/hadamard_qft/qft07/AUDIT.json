@@ -1,0 +1,1028 @@
+{
+  "scope": "WEYL_COSET_DICTIONARY_SPARSE_TWO_DOMAIN_EVOLUTION",
+  "primitive_checks": 480,
+  "overlap_checks": 6400,
+  "max_fft_error": 1.2810969205858136e-15,
+  "max_projection_error": 3.7257805894503253e-16,
+  "max_overlap_error": 7.108895957933346e-16,
+  "small": [
+    {
+      "p": 2,
+      "n": 5,
+      "N": 32,
+      "target_atoms": 8,
+      "exact_atoms": 13,
+      "exact_peak": 13,
+      "exact_error": 1.5600874662532875e-15,
+      "atoms": 11,
+      "peak": 12,
+      "pruned": 8,
+      "certificate": 0.04786189813780366,
+      "error": 0.022421571671126485,
+      "gram_norm_error": 1.1102230246251565e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 9,
+          "bound": 0.019574550351795804,
+          "pruned": 2
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "bound": 0.030208709829013813,
+          "pruned": 2
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "bound": 0.04150880941419635,
+          "pruned": 2
+        },
+        {
+          "step": 4,
+          "atoms": 10,
+          "bound": 0.045717442559639734,
+          "pruned": 1
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "bound": 0.04786189813780366,
+          "pruned": 1
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "N": 32,
+      "target_atoms": 16,
+      "exact_atoms": 13,
+      "exact_peak": 13,
+      "exact_error": 1.5600874662532875e-15,
+      "atoms": 13,
+      "peak": 13,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 1.5600874662532875e-15,
+      "gram_norm_error": 3.3306690738754696e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "N": 32,
+      "target_atoms": 32,
+      "exact_atoms": 13,
+      "exact_peak": 13,
+      "exact_error": 1.5600874662532875e-15,
+      "atoms": 13,
+      "peak": 13,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 1.5600874662532875e-15,
+      "gram_norm_error": 3.3306690738754696e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 7,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "N": 128,
+      "target_atoms": 8,
+      "exact_atoms": 15,
+      "exact_peak": 15,
+      "exact_error": 2.4989299665239792e-15,
+      "atoms": 11,
+      "peak": 13,
+      "pruned": 11,
+      "certificate": 0.04609101167250253,
+      "error": 0.022197276748226087,
+      "gram_norm_error": 1.1102230246251565e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 8,
+          "bound": 0.0201222441556954,
+          "pruned": 1
+        },
+        {
+          "step": 1,
+          "atoms": 11,
+          "bound": 0.028824993046096016,
+          "pruned": 2
+        },
+        {
+          "step": 2,
+          "atoms": 11,
+          "bound": 0.033458113704084726,
+          "pruned": 2
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "bound": 0.038128290296659054,
+          "pruned": 2
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "bound": 0.04428790231707715,
+          "pruned": 2
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "bound": 0.04609101167250253,
+          "pruned": 2
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "N": 128,
+      "target_atoms": 16,
+      "exact_atoms": 15,
+      "exact_peak": 15,
+      "exact_error": 2.4989299665239792e-15,
+      "atoms": 15,
+      "peak": 15,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 2.4989299665239792e-15,
+      "gram_norm_error": 2.220446049250313e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 9,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "N": 128,
+      "target_atoms": 32,
+      "exact_atoms": 15,
+      "exact_peak": 15,
+      "exact_error": 2.4989299665239792e-15,
+      "atoms": 15,
+      "peak": 15,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 2.4989299665239792e-15,
+      "gram_norm_error": 2.220446049250313e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 9,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "N": 27,
+      "target_atoms": 8,
+      "exact_atoms": 11,
+      "exact_peak": 11,
+      "exact_error": 1.779211587626406e-15,
+      "atoms": 9,
+      "peak": 10,
+      "pruned": 3,
+      "certificate": 0.036254352231180696,
+      "error": 0.025802680861652837,
+      "gram_norm_error": 1.1102230246251565e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 9,
+          "bound": 0.01722620166836208,
+          "pruned": 1
+        },
+        {
+          "step": 3,
+          "atoms": 9,
+          "bound": 0.02457805552442108,
+          "pruned": 1
+        },
+        {
+          "step": 4,
+          "atoms": 9,
+          "bound": 0.036254352231180696,
+          "pruned": 1
+        },
+        {
+          "step": 5,
+          "atoms": 9,
+          "bound": 0.036254352231180696,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "N": 27,
+      "target_atoms": 16,
+      "exact_atoms": 11,
+      "exact_peak": 11,
+      "exact_error": 1.779211587626406e-15,
+      "atoms": 11,
+      "peak": 11,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 1.779211587626406e-15,
+      "gram_norm_error": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "N": 27,
+      "target_atoms": 32,
+      "exact_atoms": 11,
+      "exact_peak": 11,
+      "exact_error": 1.779211587626406e-15,
+      "atoms": 11,
+      "peak": 11,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 1.779211587626406e-15,
+      "gram_norm_error": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 5,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 8,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 11,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "N": 25,
+      "target_atoms": 8,
+      "exact_atoms": 16,
+      "exact_peak": 16,
+      "exact_error": 2.536827873838967e-15,
+      "atoms": 13,
+      "peak": 14,
+      "pruned": 3,
+      "certificate": 0.04204207689717031,
+      "error": 0.024072312799890448,
+      "gram_norm_error": 0,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 8,
+          "bound": 0.03167929656474342,
+          "pruned": 2
+        },
+        {
+          "step": 3,
+          "atoms": 11,
+          "bound": 0.03167929656474342,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 13,
+          "bound": 0.03167929656474342,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 13,
+          "bound": 0.04204207689717031,
+          "pruned": 1
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "N": 25,
+      "target_atoms": 16,
+      "exact_atoms": 16,
+      "exact_peak": 16,
+      "exact_error": 2.536827873838967e-15,
+      "atoms": 16,
+      "peak": 16,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 2.536827873838967e-15,
+      "gram_norm_error": 2.220446049250313e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 16,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "N": 25,
+      "target_atoms": 32,
+      "exact_atoms": 16,
+      "exact_peak": 16,
+      "exact_error": 2.536827873838967e-15,
+      "atoms": 16,
+      "peak": 16,
+      "pruned": 0,
+      "certificate": 0,
+      "error": 2.536827873838967e-15,
+      "gram_norm_error": 2.220446049250313e-16,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 4,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 7,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 10,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 13,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 4,
+          "atoms": 15,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 5,
+          "atoms": 16,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    }
+  ],
+  "large": [
+    {
+      "p": 2,
+      "n": 31,
+      "ambient_log10": 9.331929865583417,
+      "target_atoms": 64,
+      "atoms": 39,
+      "peak": 39,
+      "generated": 1750,
+      "pruned": 0,
+      "certificate": 0,
+      "gram_norm": 1.000000000000001,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 33,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 37,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 39,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 39,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "ambient_log10": 9.331929865583417,
+      "target_atoms": 256,
+      "atoms": 39,
+      "peak": 39,
+      "generated": 1750,
+      "pruned": 0,
+      "certificate": 0,
+      "gram_norm": 1.000000000000001,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 33,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 37,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 39,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 39,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "ambient_log10": 38.23080944932561,
+      "target_atoms": 64,
+      "atoms": 64,
+      "peak": 133,
+      "generated": 18707,
+      "pruned": 272,
+      "certificate": 2.068152141563456e-9,
+      "gram_norm": 1.000000000000001,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 64,
+          "bound": 2.5593354884701534e-10,
+          "pruned": 65
+        },
+        {
+          "step": 1,
+          "atoms": 64,
+          "bound": 9.048870141110573e-10,
+          "pruned": 69
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "bound": 1.3768064225694239e-9,
+          "pruned": 69
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "bound": 2.068152141563456e-9,
+          "pruned": 69
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "ambient_log10": 38.23080944932561,
+      "target_atoms": 256,
+      "atoms": 135,
+      "peak": 135,
+      "generated": 25414,
+      "pruned": 0,
+      "certificate": 0,
+      "gram_norm": 1.000000000000001,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 129,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 133,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 135,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 135,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 511,
+      "ambient_log10": 153.8263277842944,
+      "target_atoms": 64,
+      "atoms": 64,
+      "peak": 517,
+      "generated": 91667,
+      "pruned": 1808,
+      "certificate": 2.0681521417199196e-9,
+      "gram_norm": 1.0000000000000004,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 64,
+          "bound": 2.5593354888915156e-10,
+          "pruned": 449
+        },
+        {
+          "step": 1,
+          "atoms": 64,
+          "bound": 9.048870141787643e-10,
+          "pruned": 453
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "bound": 1.3768064226725415e-9,
+          "pruned": 453
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "bound": 2.0681521417199196e-9,
+          "pruned": 453
+        }
+      ]
+    },
+    {
+      "p": 2,
+      "n": 511,
+      "ambient_log10": 153.8263277842944,
+      "target_atoms": 256,
+      "atoms": 256,
+      "peak": 517,
+      "generated": 296051,
+      "pruned": 1040,
+      "certificate": 2.9057663922579547e-38,
+      "gram_norm": 1.0000000000000004,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 256,
+          "bound": 3.230335536849893e-39,
+          "pruned": 257
+        },
+        {
+          "step": 1,
+          "atoms": 256,
+          "bound": 1.3253127238205444e-38,
+          "pruned": 261
+        },
+        {
+          "step": 2,
+          "atoms": 256,
+          "bound": 2.1508665639510644e-38,
+          "pruned": 261
+        },
+        {
+          "step": 3,
+          "atoms": 256,
+          "bound": 2.9057663922579547e-38,
+          "pruned": 261
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "ambient_log10": 60.59439934939713,
+      "target_atoms": 64,
+      "atoms": 64,
+      "peak": 135,
+      "generated": 18825,
+      "pruned": 276,
+      "certificate": 2.895903712831078e-14,
+      "gram_norm": 1.0000000000000002,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 64,
+          "bound": 7.552183570080292e-16,
+          "pruned": 65
+        },
+        {
+          "step": 1,
+          "atoms": 64,
+          "bound": 4.246031686766474e-15,
+          "pruned": 69
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "bound": 1.9448578106614216e-14,
+          "pruned": 71
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "bound": 2.895903712831078e-14,
+          "pruned": 71
+        }
+      ]
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "ambient_log10": 60.59439934939713,
+      "target_atoms": 256,
+      "atoms": 139,
+      "peak": 139,
+      "generated": 25669,
+      "pruned": 0,
+      "certificate": 0,
+      "gram_norm": 1.0000000000000002,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 129,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 133,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 137,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 139,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 127,
+      "ambient_log10": 88.7691905506744,
+      "target_atoms": 64,
+      "atoms": 64,
+      "peak": 137,
+      "generated": 18825,
+      "pruned": 278,
+      "certificate": 5.426891144360799e-20,
+      "gram_norm": 0.9999999999999996,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 64,
+          "bound": 9.888010477400659e-23,
+          "pruned": 65
+        },
+        {
+          "step": 1,
+          "atoms": 64,
+          "bound": 9.662774623782547e-22,
+          "pruned": 69
+        },
+        {
+          "step": 2,
+          "atoms": 64,
+          "bound": 7.360162419157093e-21,
+          "pruned": 71
+        },
+        {
+          "step": 3,
+          "atoms": 64,
+          "bound": 5.426891144360799e-20,
+          "pruned": 73
+        }
+      ]
+    },
+    {
+      "p": 5,
+      "n": 127,
+      "ambient_log10": 88.7691905506744,
+      "target_atoms": 256,
+      "atoms": 141,
+      "peak": 141,
+      "generated": 25669,
+      "pruned": 0,
+      "certificate": 0,
+      "gram_norm": 0.9999999999999996,
+      "history": [
+        {
+          "step": 0,
+          "atoms": 129,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 1,
+          "atoms": 133,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 2,
+          "atoms": 137,
+          "bound": 0,
+          "pruned": 0
+        },
+        {
+          "step": 3,
+          "atoms": 141,
+          "bound": 0,
+          "pruned": 0
+        }
+      ]
+    }
+  ]
+}

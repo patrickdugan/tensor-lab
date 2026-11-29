@@ -1,0 +1,52 @@
+{
+  "scope": "CPU_NATIVE_EXPORTED_QASM_EQUIVALENCE",
+  "wires": [
+    71,
+    72,
+    73,
+    58,
+    70,
+    74,
+    79
+  ],
+  "before": 199,
+  "after": 199,
+  "moves": [],
+  "error": {
+    "frobenius": 0,
+    "max_entry": 0,
+    "columns": 128
+  },
+  "controls": [
+    {
+      "before": 2,
+      "after": 0,
+      "frobenius": 0,
+      "max_entry": 0,
+      "columns": 8
+    },
+    {
+      "before": 3,
+      "after": 1,
+      "frobenius": 4.2423009548996277e-16,
+      "max_entry": 2.4492935982947064e-16,
+      "columns": 8
+    },
+    {
+      "before": 2,
+      "after": 2,
+      "frobenius": 0,
+      "max_entry": 0,
+      "columns": 8
+    },
+    {
+      "before": 2,
+      "after": 0,
+      "frobenius": 2.4492935982947064e-16,
+      "max_entry": 1.2246467991473532e-16,
+      "columns": 8
+    }
+  ],
+  "source_blob": "70e2dda9bc706a60b6fed73f6b0c1125b5f5b2c3",
+  "source_path": "../qft01/hardware_results/qpu04_b7_r0/circuits/D_edge_basis0.qasm"
+}

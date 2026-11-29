@@ -1,0 +1,15 @@
+// Fixed-resolution matched compact vs ambient O(N) tree evolution.
+import {makeLevel,hop,gains,start,phaseDescriptor,phaseMoments} from './compact.mjs';
+function requireOK(v,m='assertion'){if(!v)throw Error(m);}
+function key(j,r){return j+':'+r;}
+function diff(a,b){requireOK(a.length===b.length);let z=0;for(let i=0;i<a.length;i++)z+=(a[i]-b[i])**2;return Math.sqrt(z);}
+function fullTreeHop(n,y,g){const levels=[y],w=1/Math.sqrt(2);for(let j=n;j>0;j--){const a=levels.at(-1),b=new Float64Array(a.length/2);for(let i=0;i<b.length;i++)b[i]=w*(a[i]+a[i+b.length]);levels.push(b);}let z=Float64Array.from([g[0]-g[2],g[1]-g[3]]);const root=levels[n],u=z[0],v=z[1];z[0]=u*root[0]-v*root[1];z[1]=u*root[1]+v*root[0];for(let j=1;j<=n;j++){const a=g[2*j]-(j<n?g[2*j+2]:0),b=g[2*j+1]-(j<n?g[2*j+3]:0),x=levels[n-j],out=new Float64Array(x.length);for(let i=0;i<x.length;i+=2){let k=i%z.length;out[i]=w*z[k]+a*x[i]-b*x[i+1];out[i+1]=w*z[k+1]+b*x[i]+a*x[i+1];}z=out;}return z;}
+
+function embedBinary(L,y){const N=2**L.n,out=new Float64Array(2*N),ids=new Int32Array(N),counts=new Int32Array(L.d);for(let x=0;x<N;x++){let j=L.n,u=x;if(!u)j=0;else while(u%2===0){j--;u/=2;}let k=L.index.get(key(j,u%2**Math.min(j,L.s)));requireOK(k!==undefined);ids[x]=k;counts[k]++;}for(let x=0;x<N;x++){const k=ids[x],w=1/Math.sqrt(counts[k]);out[2*x]=w*y[2*k];out[2*x+1]=w*y[2*k+1];}return {out,ids};}
+
+function mulPhase(x,m){const y=new Float64Array(x.length);for(let i=0;i<x.length;i+=2){const a=m[i],b=m[i+1];y[i]=a*x[i]-b*x[i+1];y[i+1]=b*x[i]+a*x[i+1];}return y;}
+
+function timing(fn,iterations){const clock=typeof performance!=="undefined"?()=>performance.now():()=>Date.now();let samples=[];for(let j=0;j<5;j++){const t=clock();const y=fn(iterations);requireOK(Number.isFinite(y[0]));samples.push((clock()-t)/iterations);}samples.sort((a,b)=>a-b);return {median_ms:samples[2],min_ms:samples[0],max_ms:samples[4],iterations};}
+
+function benchmark(){const rows=[];for(const n of [10,14,18]){const L=makeLevel(2,n,3),g=gains(n,.417),initial=start(L.d,117),desc=phaseDescriptor(2,n,2,.7),m=phaseMoments(L,L,desc).z,{out,ids}=embedBinary(L,initial),fullm=new Float64Array(out.length);for(let x=0;x<ids.length;x++){fullm[2*x]=m[2*ids[x]];fullm[2*x+1]=m[2*ids[x]+1];}const small=steps=>{let y=initial;for(let i=0;i<steps;i++)y=mulPhase(hop(L,y,g),m);return y;},full=steps=>{let y=out;for(let i=0;i<steps;i++)y=mulPhase(fullTreeHop(n,y,g),fullm);return y;};const want=embedBinary(L,small(12)).out,actual=full(12),error=diff(want,actual);requireOK(error<1e-10,"linear full baseline mismatch");small(50);full(3);const c=timing(small,500),f=timing(full,n===10?200:n===14?60:12);rows.push({n,N:2**n,d:L.d,tree_nodes:L.tree.nodes.length,full_tree_nodes:2**(n+1)-1,error_after_12:error,compact:c,full:f,speedup:c.median_ms>0?f.median_ms/c.median_ms:null});}return {scope:"EXPLORATORY_FIXED_RESOLUTION_STEADY_STATE_CPU_TIMINGS",clock:typeof performance!=="undefined"?"performance.now":"Date.now",setup_excluded:true,rows};}
+console.log(JSON.stringify(benchmark(),null,2));

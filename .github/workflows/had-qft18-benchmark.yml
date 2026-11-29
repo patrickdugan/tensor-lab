@@ -1,0 +1,33 @@
+name: HAD-QFT-18 isolated CPU benchmark
+on:
+  pull_request:
+    paths:
+      - 'experiments/hadamard_qft/qft18/*.mjs'
+      - '.github/workflows/had-qft18-benchmark.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAD_BENCH_REPS: '5'
+      HAD_BENCH_BATCH: '3'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run correctness replay
+        working-directory: experiments/hadamard_qft/qft18
+        run: node replay.mjs
+      - name: Run randomized isolated process benchmark
+        working-directory: experiments/hadamard_qft/qft18
+        run: node benchmark.mjs /tmp/had-qft18-benchmark.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: had-qft18-benchmark
+          path: /tmp/had-qft18-benchmark.json

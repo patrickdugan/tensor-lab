@@ -1,0 +1,387 @@
+{
+  "scope": "DETERMINISTIC_CPU_ONLY_EXACT_MODULAR_AND_NUMERICAL",
+  "cases": 16,
+  "ntt_coefficients_checked": 1755,
+  "max_tree_error": 6.217248937900877e-15,
+  "max_radial_error": 1.3322676295501878e-15,
+  "max_q_factorization_error": 1.1102230246251565e-16,
+  "max_phase_leakage_identity_error": 4.935288289154016e-16,
+  "causal": {
+    "alternating_natural": {
+      "lower_estimate": 1.1372767562834363,
+      "certified_analytic_upper": 8.01925457053663
+    },
+    "alternating_digit_reverse": {
+      "lower_estimate": 1.419248089165803,
+      "certified_analytic_upper": 8.01925457053663
+    },
+    "monotone_natural": {
+      "lower_estimate": 0.691928678297849,
+      "certified_analytic_upper": 0.701925457053663
+    }
+  },
+  "circuit_cases": 15,
+  "circuit_columns": 186,
+  "max_circuit_frobenius_error": 1.7788544661682984e-13,
+  "negative_circuit_controls": 7,
+  "circuits": [
+    {
+      "p": 2,
+      "b": 1,
+      "columns": 2,
+      "gates": 2,
+      "two_qubit_gates": 0,
+      "depth": 2,
+      "two_qubit_depth_ignoring_single_qubit_gates": 0,
+      "max_entry_error": 1.1102230246251565e-16,
+      "frobenius_error": 1.5700924586837752e-16,
+      "accepted_exact": true
+    },
+    {
+      "p": 2,
+      "b": 2,
+      "columns": 4,
+      "gates": 15,
+      "two_qubit_gates": 8,
+      "depth": 14,
+      "two_qubit_depth_ignoring_single_qubit_gates": 8,
+      "max_entry_error": 3.3306690738754696e-16,
+      "frobenius_error": 4.933939044724272e-16,
+      "accepted_exact": true
+    },
+    {
+      "p": 2,
+      "b": 3,
+      "columns": 8,
+      "gates": 61,
+      "two_qubit_gates": 32,
+      "depth": 54,
+      "two_qubit_depth_ignoring_single_qubit_gates": 32,
+      "max_entry_error": 9.992007221626409e-16,
+      "frobenius_error": 2.764572370423011e-15,
+      "accepted_exact": true
+    },
+    {
+      "p": 2,
+      "b": 4,
+      "columns": 16,
+      "gates": 247,
+      "two_qubit_gates": 126,
+      "depth": 228,
+      "two_qubit_depth_ignoring_single_qubit_gates": 122,
+      "max_entry_error": 6.328271240363392e-15,
+      "frobenius_error": 2.910540332605032e-14,
+      "accepted_exact": true
+    },
+    {
+      "p": 2,
+      "b": 5,
+      "columns": 32,
+      "gates": 1001,
+      "two_qubit_gates": 504,
+      "depth": 961,
+      "two_qubit_depth_ignoring_single_qubit_gates": 495,
+      "max_entry_error": 1.9539925233402755e-14,
+      "frobenius_error": 7.711641340914492e-14,
+      "accepted_exact": true
+    },
+    {
+      "p": 3,
+      "b": 1,
+      "columns": 2,
+      "gates": 2,
+      "two_qubit_gates": 0,
+      "depth": 2,
+      "two_qubit_depth_ignoring_single_qubit_gates": 0,
+      "max_entry_error": 0,
+      "frobenius_error": 0,
+      "accepted_exact": true
+    },
+    {
+      "p": 3,
+      "b": 2,
+      "columns": 4,
+      "gates": 15,
+      "two_qubit_gates": 8,
+      "depth": 14,
+      "two_qubit_depth_ignoring_single_qubit_gates": 8,
+      "max_entry_error": 2.220446049250313e-16,
+      "frobenius_error": 3.6506759942727966e-16,
+      "accepted_exact": true
+    },
+    {
+      "p": 3,
+      "b": 3,
+      "columns": 8,
+      "gates": 61,
+      "two_qubit_gates": 32,
+      "depth": 54,
+      "two_qubit_depth_ignoring_single_qubit_gates": 32,
+      "max_entry_error": 7.771561172376096e-16,
+      "frobenius_error": 1.0855322364966093e-15,
+      "accepted_exact": true
+    },
+    {
+      "p": 3,
+      "b": 4,
+      "columns": 16,
+      "gates": 247,
+      "two_qubit_gates": 126,
+      "depth": 228,
+      "two_qubit_depth_ignoring_single_qubit_gates": 122,
+      "max_entry_error": 3.6637359812630166e-15,
+      "frobenius_error": 8.754410266440655e-15,
+      "accepted_exact": true
+    },
+    {
+      "p": 3,
+      "b": 5,
+      "columns": 32,
+      "gates": 1001,
+      "two_qubit_gates": 504,
+      "depth": 961,
+      "two_qubit_depth_ignoring_single_qubit_gates": 495,
+      "max_entry_error": 3.708144902248023e-14,
+      "frobenius_error": 1.7788544661682984e-13,
+      "accepted_exact": true
+    },
+    {
+      "p": 5,
+      "b": 1,
+      "columns": 2,
+      "gates": 2,
+      "two_qubit_gates": 0,
+      "depth": 2,
+      "two_qubit_depth_ignoring_single_qubit_gates": 0,
+      "max_entry_error": 0,
+      "frobenius_error": 0,
+      "accepted_exact": true
+    },
+    {
+      "p": 5,
+      "b": 2,
+      "columns": 4,
+      "gates": 15,
+      "two_qubit_gates": 8,
+      "depth": 14,
+      "two_qubit_depth_ignoring_single_qubit_gates": 8,
+      "max_entry_error": 1.1102230246251565e-16,
+      "frobenius_error": 1.722188176232883e-16,
+      "accepted_exact": true
+    },
+    {
+      "p": 5,
+      "b": 3,
+      "columns": 8,
+      "gates": 61,
+      "two_qubit_gates": 32,
+      "depth": 54,
+      "two_qubit_depth_ignoring_single_qubit_gates": 32,
+      "max_entry_error": 1.6653345369377348e-15,
+      "frobenius_error": 3.4931543327198595e-15,
+      "accepted_exact": true
+    },
+    {
+      "p": 5,
+      "b": 4,
+      "columns": 16,
+      "gates": 247,
+      "two_qubit_gates": 126,
+      "depth": 228,
+      "two_qubit_depth_ignoring_single_qubit_gates": 122,
+      "max_entry_error": 4.440892098500626e-15,
+      "frobenius_error": 1.5269788307334524e-14,
+      "accepted_exact": true
+    },
+    {
+      "p": 5,
+      "b": 5,
+      "columns": 32,
+      "gates": 1001,
+      "two_qubit_gates": 504,
+      "depth": 961,
+      "two_qubit_depth_ignoring_single_qubit_gates": 495,
+      "max_entry_error": 1.4765966227514582e-14,
+      "frobenius_error": 7.501625973563636e-14,
+      "accepted_exact": true
+    }
+  ],
+  "prime_power_cases": [
+    {
+      "p": 2,
+      "n": 1,
+      "N": 2,
+      "tree_error": 0,
+      "radial_error": 2.7755575615628914e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 2.7755575615628914e-17,
+      "leakage": 0,
+      "generator_bound": 0
+    },
+    {
+      "p": 2,
+      "n": 2,
+      "N": 4,
+      "tree_error": 4.440892098500626e-16,
+      "radial_error": 4.440892098500626e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 1.5655879370690684e-16,
+      "leakage": 0.057764180102773184,
+      "generator_bound": 0.057796352061040834
+    },
+    {
+      "p": 2,
+      "n": 3,
+      "N": 8,
+      "tree_error": 4.440892098500626e-16,
+      "radial_error": 6.661338147750939e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 1.218643241873707e-16,
+      "leakage": 0.04118351595884303,
+      "generator_bound": 0.04119810495026732
+    },
+    {
+      "p": 2,
+      "n": 4,
+      "N": 16,
+      "tree_error": 8.881784197001252e-16,
+      "radial_error": 1.1102230246251565e-15,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 2.0556473190325164e-16,
+      "leakage": 0.051119772842806596,
+      "generator_bound": 0.05114448947749427
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "N": 32,
+      "tree_error": 1.7763568394002505e-15,
+      "radial_error": 1.3322676295501878e-15,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 2.502338614096544e-16,
+      "leakage": 0.050250401003192995,
+      "generator_bound": 0.050273626882829915
+    },
+    {
+      "p": 2,
+      "n": 6,
+      "N": 64,
+      "tree_error": 4.440892098500626e-15,
+      "radial_error": 1.1102230246251565e-15,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 3.621235256101585e-16,
+      "leakage": 0.0494478066943876,
+      "generator_bound": 0.04946965559408064
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "N": 128,
+      "tree_error": 6.217248937900877e-15,
+      "radial_error": 1.3322676295501878e-15,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 3.3436794999452957e-16,
+      "leakage": 0.049539426148053775,
+      "generator_bound": 0.04956224217948305
+    },
+    {
+      "p": 3,
+      "n": 1,
+      "N": 3,
+      "tree_error": 0,
+      "radial_error": 1.1102230246251565e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 4.434386885465713e-17,
+      "leakage": 0.015681345718871992,
+      "generator_bound": 0.015681988475850506
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "N": 9,
+      "tree_error": 4.440892098500626e-16,
+      "radial_error": 1.6653345369377348e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 5.421010862427522e-17,
+      "leakage": 0.05898657252190165,
+      "generator_bound": 0.059020832659550285
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "N": 27,
+      "tree_error": 1.7763568394002505e-15,
+      "radial_error": 4.440892098500626e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 4.4289658746032856e-17,
+      "leakage": 0.04956065189205327,
+      "generator_bound": 0.049583632046366226
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "N": 81,
+      "tree_error": 3.1086244689504383e-15,
+      "radial_error": 4.440892098500626e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 3.2873009869760494e-16,
+      "leakage": 0.04951703265202252,
+      "generator_bound": 0.04953979999908722
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "N": 5,
+      "tree_error": 5.551115123125783e-17,
+      "radial_error": 2.220446049250313e-16,
+      "q_error": 0,
+      "leakage_identity_error": 1.235990476633475e-16,
+      "leakage": 0.054705591536172986,
+      "generator_bound": 0.054734192859796235
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "N": 25,
+      "tree_error": 1.3322676295501878e-15,
+      "radial_error": 2.220446049250313e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 2.0079424234431542e-16,
+      "leakage": 0.05108291706553034,
+      "generator_bound": 0.051108412122881426
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "N": 125,
+      "tree_error": 1.9984014443252818e-15,
+      "radial_error": 2.220446049250313e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 4.935288289154016e-16,
+      "leakage": 0.05223763598808803,
+      "generator_bound": 0.052264614740071415
+    },
+    {
+      "p": 7,
+      "n": 1,
+      "N": 7,
+      "tree_error": 2.220446049250313e-16,
+      "radial_error": 3.3306690738754696e-16,
+      "q_error": 0,
+      "leakage_identity_error": 8.673617379884035e-18,
+      "leakage": 0.05174112625010946,
+      "generator_bound": 0.05176718154705281
+    },
+    {
+      "p": 7,
+      "n": 2,
+      "N": 49,
+      "tree_error": 1.7763568394002505e-15,
+      "radial_error": 5.551115123125783e-16,
+      "q_error": 1.1102230246251565e-16,
+      "leakage_identity_error": 3.5388358909926865e-16,
+      "leakage": 0.05655144015045636,
+      "generator_bound": 0.056583566410757576
+    }
+  ]
+}

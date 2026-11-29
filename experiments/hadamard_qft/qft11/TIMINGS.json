@@ -1,0 +1,425 @@
+{
+  "scope": "EXPLORATORY_ISOLATED_JS_DATE_NOW",
+  "rows": [
+    {
+      "p": 2,
+      "n": 6,
+      "seed": 200017,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 592
+    },
+    {
+      "p": 2,
+      "n": 6,
+      "seed": 200017,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 894
+    },
+    {
+      "p": 2,
+      "n": 6,
+      "seed": 200017,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 626
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "seed": 200023,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 202
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "seed": 200023,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 342
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "seed": 200023,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 207
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "seed": 200029,
+      "family": "broad",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 143
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "seed": 200029,
+      "family": "broad",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 327
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "seed": 200029,
+      "family": "broad",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 188
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200037,
+      "family": "localized",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 217
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200037,
+      "family": "localized",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 417
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200037,
+      "family": "localized",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 212
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 200039,
+      "family": "localized",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 531
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 200039,
+      "family": "localized",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 940
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 200039,
+      "family": "localized",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 530
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200041,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 191
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200041,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 538
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 200041,
+      "family": "mixed",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 188
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 200047,
+      "family": "broad",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 158
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 200047,
+      "family": "broad",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 722
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 200047,
+      "family": "broad",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 217
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "seed": 39119,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 17,
+      "wall_ms": 248
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "seed": 39119,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 18,
+      "wall_ms": 315
+    },
+    {
+      "p": 2,
+      "n": 7,
+      "seed": 39119,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 18,
+      "wall_ms": 286
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 39133,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 273
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 39133,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 638
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 39133,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 334
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 39139,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 282
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 39139,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 680
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 39139,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 280
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 39157,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 119
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 39157,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 752
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 39157,
+      "family": "alternating_depth",
+      "fragment": 0,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 106
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 65011,
+      "family": "localized",
+      "fragment": 5,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 203
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 65011,
+      "family": "localized",
+      "fragment": 5,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 363
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "seed": 65011,
+      "family": "localized",
+      "fragment": 5,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 141
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 65017,
+      "family": "broad",
+      "fragment": 3,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 219
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 65017,
+      "family": "broad",
+      "fragment": 3,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 701
+    },
+    {
+      "p": 3,
+      "n": 31,
+      "seed": 65017,
+      "family": "broad",
+      "fragment": 3,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 195
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 65023,
+      "family": "alternating_depth",
+      "fragment": 5,
+      "mode": "incumbent",
+      "completed": 128,
+      "wall_ms": 332
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 65023,
+      "family": "alternating_depth",
+      "fragment": 5,
+      "mode": "lookahead",
+      "completed": 128,
+      "wall_ms": 383
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "seed": 65023,
+      "family": "alternating_depth",
+      "fragment": 5,
+      "mode": "screened",
+      "completed": 128,
+      "wall_ms": 1165
+    }
+  ]
+}
