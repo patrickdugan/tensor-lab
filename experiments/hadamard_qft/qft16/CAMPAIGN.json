@@ -16,7 +16,7 @@
       "activeActual": 192,
       "individual": 192,
       "collective": 192,
-      "ledgerWork": 1017,
+      "ledgerWork": 1261,
       "shadowTail": 0,
       "finalRadius": 0.044870364089320866,
       "pruned": 0,
@@ -30,7 +30,7 @@
       "candidateGenerated": 192,
       "candidateWork": 644,
       "candidateError": 0.009881885193390682,
-      "net": -1469,
+      "net": -1713,
       "admit": false,
       "trace": [
         {
@@ -258,7 +258,7 @@
       "activeActual": 128,
       "individual": 128,
       "collective": 128,
-      "ledgerWork": 819,
+      "ledgerWork": 993,
       "shadowTail": 0,
       "finalRadius": 0.04509111328587516,
       "pruned": 0,
@@ -272,7 +272,7 @@
       "candidateGenerated": 224,
       "candidateWork": 746,
       "candidateError": 0.010818820136168156,
-      "net": -1437,
+      "net": -1611,
       "admit": false,
       "trace": [
         {
@@ -500,7 +500,7 @@
       "activeActual": 382,
       "individual": 139,
       "collective": 139,
-      "ledgerWork": 745,
+      "ledgerWork": 914,
       "shadowTail": 0,
       "finalRadius": 0.03611975478119749,
       "pruned": 0,
@@ -514,7 +514,7 @@
       "candidateGenerated": 288,
       "candidateWork": 956,
       "candidateError": 0.010078566099786055,
-      "net": -1562,
+      "net": -1731,
       "admit": false,
       "trace": [
         {
@@ -742,7 +742,7 @@
       "activeActual": 1536,
       "individual": 1522,
       "collective": 1522,
-      "ledgerWork": 4186,
+      "ledgerWork": 5768,
       "shadowTail": 0.026673543456039762,
       "finalRadius": 0.06629869387178666,
       "pruned": 0,
@@ -756,7 +756,7 @@
       "candidateGenerated": 960,
       "candidateWork": 3060,
       "candidateError": 0.0078124999999999905,
-      "net": -5724,
+      "net": -7306,
       "admit": false,
       "trace": [
         {
@@ -1192,7 +1192,7 @@
       "activeActual": 1536,
       "individual": 1536,
       "collective": 1536,
-      "ledgerWork": 6916,
+      "ledgerWork": 8547,
       "shadowTail": 0,
       "finalRadius": 0.03511174447199864,
       "pruned": 0,
@@ -1206,7 +1206,7 @@
       "candidateGenerated": 960,
       "candidateWork": 3060,
       "candidateError": 0.0078124999999999905,
-      "net": -8440,
+      "net": -10071,
       "admit": false,
       "trace": [
         {
@@ -1642,7 +1642,7 @@
       "activeActual": 17904,
       "individual": 1752,
       "collective": 3145,
-      "ledgerWork": 7986,
+      "ledgerWork": 10071,
       "shadowTail": 0.026673543456039762,
       "finalRadius": 0.06911561808850562,
       "pruned": 714,
@@ -1656,7 +1656,7 @@
       "candidateGenerated": 960,
       "candidateWork": 3060,
       "candidateError": 0.0078124999999999905,
-      "net": -7901,
+      "net": -9986,
       "admit": false,
       "trace": [
         {
@@ -2092,7 +2092,7 @@
       "activeActual": 17904,
       "individual": 3672,
       "collective": 5447,
-      "ledgerWork": 15712,
+      "ledgerWork": 18341,
       "shadowTail": 0.00010419352912515519,
       "finalRadius": 0.03670098523573287,
       "pruned": 714,
@@ -2106,7 +2106,7 @@
       "candidateGenerated": 960,
       "candidateWork": 3060,
       "candidateError": 0.0078124999999999905,
-      "net": -13325,
+      "net": -15954,
       "admit": false,
       "trace": [
         {
@@ -2542,7 +2542,7 @@
       "activeActual": 960,
       "individual": 960,
       "collective": 960,
-      "ledgerWork": 4186,
+      "ledgerWork": 5199,
       "shadowTail": 0.0005888893926468949,
       "finalRadius": 0.034930119950297385,
       "pruned": 0,
@@ -2556,7 +2556,7 @@
       "candidateGenerated": 1280,
       "candidateWork": 4060,
       "candidateError": 0.0058198088986547184,
-      "net": -7286,
+      "net": -8299,
       "admit": false,
       "trace": [
         {
@@ -2992,7 +2992,7 @@
       "activeActual": 960,
       "individual": 960,
       "collective": 960,
-      "ledgerWork": 7306,
+      "ledgerWork": 8367,
       "shadowTail": 8.975604216535518e-8,
       "finalRadius": 0.034220206475973756,
       "pruned": 0,
@@ -3006,7 +3006,7 @@
       "candidateGenerated": 1280,
       "candidateWork": 4060,
       "candidateError": 0.0058198088986547184,
-      "net": -10406,
+      "net": -11467,
       "admit": false,
       "trace": [
         {
@@ -3442,7 +3442,7 @@
       "activeActual": 35,
       "individual": 12,
       "collective": 12,
-      "ledgerWork": 105,
+      "ledgerWork": 151,
       "shadowTail": 0,
       "finalRadius": 2.5063406407495528,
       "pruned": 12,
@@ -3456,7 +3456,7 @@
       "candidateGenerated": 96,
       "candidateWork": 392,
       "candidateError": 7.967051436642684,
-      "net": -485,
+      "net": -531,
       "admit": false,
       "trace": [
         {
@@ -3502,7 +3502,7 @@
       "activeActual": 11,
       "individual": 6,
       "collective": 6,
-      "ledgerWork": 54,
+      "ledgerWork": 79,
       "shadowTail": 0,
       "finalRadius": 4.304682163058741,
       "pruned": 0,
@@ -3516,7 +3516,7 @@
       "candidateGenerated": 64,
       "candidateWork": 259,
       "candidateError": 11.237036575892976,
-      "net": -307,
+      "net": -332,
       "admit": false,
       "trace": [
         {
@@ -3562,7 +3562,7 @@
       "activeActual": 367,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 333,
+      "ledgerWork": 448,
       "shadowTail": 0.011316626073623865,
       "finalRadius": 14.410080623405634,
       "pruned": 127,
@@ -3576,7 +3576,7 @@
       "candidateGenerated": 208,
       "candidateWork": 856,
       "candidateError": 4.102193952925327,
-      "net": -1169,
+      "net": -1284,
       "admit": false,
       "trace": [
         {
@@ -3622,7 +3622,7 @@
       "activeActual": 367,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 567,
+      "ledgerWork": 721,
       "shadowTail": 0,
       "finalRadius": 13.724521248034469,
       "pruned": 127,
@@ -3636,7 +3636,7 @@
       "candidateGenerated": 208,
       "candidateWork": 856,
       "candidateError": 4.102193952925327,
-      "net": -1403,
+      "net": -1557,
       "admit": false,
       "trace": [
         {
@@ -3682,7 +3682,7 @@
       "activeActual": 1104,
       "individual": 148,
       "collective": 253,
-      "ledgerWork": 534,
+      "ledgerWork": 728,
       "shadowTail": 0.011316626073623865,
       "finalRadius": 4.9221115134017515,
       "pruned": 346,
@@ -3696,7 +3696,7 @@
       "candidateGenerated": 208,
       "candidateWork": 856,
       "candidateError": 0.00937499999999999,
-      "net": -1137,
+      "net": -1331,
       "admit": false,
       "trace": [
         {
@@ -3755,7 +3755,7 @@
       "activeActual": 1818,
       "individual": 386,
       "collective": 613,
-      "ledgerWork": 1477,
+      "ledgerWork": 1813,
       "shadowTail": 0.00004420557060009317,
       "finalRadius": 7.304054940358876,
       "pruned": 346,
@@ -3769,7 +3769,7 @@
       "candidateGenerated": 208,
       "candidateWork": 856,
       "candidateError": 0.00937499999999999,
-      "net": -1720,
+      "net": -2056,
       "admit": false,
       "trace": [
         {
@@ -3841,7 +3841,7 @@
       "activeActual": 170,
       "individual": 13,
       "collective": 13,
-      "ledgerWork": 333,
+      "ledgerWork": 427,
       "shadowTail": 0.00024984460974566806,
       "finalRadius": 10.592677509915127,
       "pruned": 45,
@@ -3855,7 +3855,7 @@
       "candidateGenerated": 272,
       "candidateWork": 1112,
       "candidateError": 1.4836629910856227,
-      "net": -1432,
+      "net": -1526,
       "admit": false,
       "trace": [
         {
@@ -3901,7 +3901,7 @@
       "activeActual": 170,
       "individual": 13,
       "collective": 13,
-      "ledgerWork": 567,
+      "ledgerWork": 700,
       "shadowTail": 0,
       "finalRadius": 10.586770601383941,
       "pruned": 45,
@@ -3915,7 +3915,7 @@
       "candidateGenerated": 272,
       "candidateWork": 1112,
       "candidateError": 1.4836629910856227,
-      "net": -1666,
+      "net": -1799,
       "admit": false,
       "trace": [
         {
@@ -3961,7 +3961,7 @@
       "activeActual": 421,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 333,
+      "ledgerWork": 449,
       "shadowTail": 0.011316626073623865,
       "finalRadius": 14.733536953681282,
       "pruned": 362,
@@ -3975,7 +3975,7 @@
       "candidateGenerated": 208,
       "candidateWork": 856,
       "candidateError": 0.009375001566281885,
-      "net": -1169,
+      "net": -1285,
       "admit": false,
       "trace": [
         {
@@ -4021,7 +4021,7 @@
       "activeActual": 421,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 655,
+      "ledgerWork": 819,
       "shadowTail": 0.00004420557060009317,
       "finalRadius": 14.34559173974382,
       "pruned": 362,
@@ -4035,7 +4035,7 @@
       "candidateGenerated": 208,
       "candidateWork": 856,
       "candidateError": 0.009375001566281885,
-      "net": -1491,
+      "net": -1655,
       "admit": false,
       "trace": [
         {
