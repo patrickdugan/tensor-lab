@@ -12,6 +12,7 @@ on:
       - 'experiments/hadamard_qft/qft12/**'
       - 'experiments/hadamard_qft/qft13/**'
       - 'experiments/hadamard_qft/qft14/**'
+      - 'experiments/hadamard_qft/qft15/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -65,4 +66,7 @@ jobs:
         run: node replay.mjs
       - name: Replay perturbative prefix persistence
         working-directory: experiments/hadamard_qft/qft14
+        run: node replay.mjs
+      - name: Replay multi-source coefficient ledger
+        working-directory: experiments/hadamard_qft/qft15
         run: node replay.mjs
