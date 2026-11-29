@@ -44,4 +44,4 @@ function configs16(){return [{p:2,n:6,kind:"cancel",T:16,strength:.02,interval:4
 
 function campaign16(){const rows=[];for(const c of configs16())for(const D of [...new Set([Math.min(c.n,16),Math.min(c.n,32)])])rows.push(symbolicAudit(ctx(c.p,c.n),c,D));return {scope:"SYMBOLIC_PREFIX_LEDGER",rows};}
 
-export {symInit,symView,symObservation,symStep,primitive16,configs16,symbolicAudit,campaign16};
+export {symInit,symView,symRadial,symZeroMask,exactSymbolic,symObservation,symStep,primitive16,configs16,symbolicAudit,campaign16};
