@@ -20,7 +20,7 @@
       "activeActual": 192,
       "individual": 192,
       "collective": 192,
-      "ledgerWork": 1089,
+      "ledgerWork": 1365,
       "maxShadowError": 0,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -29,7 +29,7 @@
       "pruning": 0,
       "candidateError": 0.009881885193390682,
       "candidateWork": 644,
-      "net": -1541,
+      "net": -1817,
       "admit": false,
       "trace": [
         {
@@ -175,7 +175,7 @@
       "activeActual": 128,
       "individual": 128,
       "collective": 128,
-      "ledgerWork": 891,
+      "ledgerWork": 1097,
       "maxShadowError": 0,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -184,7 +184,7 @@
       "pruning": 0,
       "candidateError": 0.010818820136168156,
       "candidateWork": 746,
-      "net": -1509,
+      "net": -1715,
       "admit": false,
       "trace": [
         {
@@ -330,7 +330,7 @@
       "activeActual": 382,
       "individual": 139,
       "collective": 139,
-      "ledgerWork": 817,
+      "ledgerWork": 1018,
       "maxShadowError": 0,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -339,7 +339,7 @@
       "pruning": 0,
       "candidateError": 0.010078566099786055,
       "candidateWork": 956,
-      "net": -1634,
+      "net": -1835,
       "admit": false,
       "trace": [
         {
@@ -485,7 +485,7 @@
       "activeActual": 1536,
       "individual": 1536,
       "collective": 1536,
-      "ledgerWork": 3820,
+      "ledgerWork": 5705,
       "maxShadowError": 0.003960357703300263,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -494,7 +494,7 @@
       "pruning": 0,
       "candidateError": 0.0078124999999999905,
       "candidateWork": 3060,
-      "net": -5344,
+      "net": -7229,
       "admit": false,
       "trace": [
         {
@@ -768,7 +768,7 @@
       "activeActual": 1536,
       "individual": 1536,
       "collective": 1536,
-      "ledgerWork": 6160,
+      "ledgerWork": 8081,
       "maxShadowError": 0.00005425147538767478,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -777,7 +777,7 @@
       "pruning": 0,
       "candidateError": 0.0078124999999999905,
       "candidateWork": 3060,
-      "net": -7684,
+      "net": -9605,
       "admit": false,
       "trace": [
         {
@@ -1051,7 +1051,7 @@
       "activeActual": 17904,
       "individual": 3312,
       "collective": 5009,
-      "ledgerWork": 6298,
+      "ledgerWork": 8555,
       "maxShadowError": 0.004959491355160578,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -1060,7 +1060,7 @@
       "pruning": 0.00009608480923883874,
       "candidateError": 0.0078124999999999905,
       "candidateWork": 3060,
-      "net": -4349,
+      "net": -6606,
       "admit": false,
       "trace": [
         {
@@ -1334,7 +1334,7 @@
       "activeActual": 17904,
       "individual": 3672,
       "collective": 5469,
-      "ledgerWork": 11736,
+      "ledgerWork": 14401,
       "maxShadowError": 0.0000774920524243839,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -1343,7 +1343,7 @@
       "pruning": 0.00009608480923883874,
       "candidateError": 0.0078124999999999905,
       "candidateWork": 3060,
-      "net": -9327,
+      "net": -11992,
       "admit": false,
       "trace": [
         {
@@ -1617,7 +1617,7 @@
       "activeActual": 960,
       "individual": 960,
       "collective": 960,
-      "ledgerWork": 3820,
+      "ledgerWork": 5129,
       "maxShadowError": 0.0002463614059294633,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -1626,7 +1626,7 @@
       "pruning": 0,
       "candidateError": 0.0058198088986547184,
       "candidateWork": 4060,
-      "net": -6920,
+      "net": -8229,
       "admit": false,
       "trace": [
         {
@@ -1900,7 +1900,7 @@
       "activeActual": 960,
       "individual": 960,
       "collective": 960,
-      "ledgerWork": 6160,
+      "ledgerWork": 7505,
       "maxShadowError": 3.3794431540392826e-7,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -1909,7 +1909,7 @@
       "pruning": 0,
       "candidateError": 0.0058198088986547184,
       "candidateWork": 4060,
-      "net": -9260,
+      "net": -10605,
       "admit": false,
       "trace": [
         {
@@ -2183,7 +2183,7 @@
       "activeActual": 35,
       "individual": 12,
       "collective": 12,
-      "ledgerWork": 121,
+      "ledgerWork": 171,
       "maxShadowError": 0,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -2192,7 +2192,7 @@
       "pruning": 0.009612403657552141,
       "candidateError": 7.967051436642684,
       "candidateWork": 392,
-      "net": -501,
+      "net": -551,
       "admit": false,
       "trace": [
         {
@@ -2226,7 +2226,7 @@
       "activeActual": 11,
       "individual": 6,
       "collective": 6,
-      "ledgerWork": 70,
+      "ledgerWork": 99,
       "maxShadowError": 0,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -2235,7 +2235,7 @@
       "pruning": 0,
       "candidateError": 11.237036575892976,
       "candidateWork": 259,
-      "net": -323,
+      "net": -352,
       "admit": false,
       "trace": [
         {
@@ -2269,7 +2269,7 @@
       "activeActual": 367,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 269,
+      "ledgerWork": 378,
       "maxShadowError": 0.015666289470935006,
       "maxExcess": 0,
       "maxTailExcess": 8.673617379884035e-19,
@@ -2278,7 +2278,7 @@
       "pruning": 0.015037863141953302,
       "candidateError": 4.102193952925327,
       "candidateWork": 856,
-      "net": -1105,
+      "net": -1214,
       "admit": false,
       "trace": [
         {
@@ -2312,7 +2312,7 @@
       "activeActual": 367,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 499,
+      "ledgerWork": 644,
       "maxShadowError": 0.00020207150192228207,
       "maxExcess": 0,
       "maxTailExcess": 8.131516293641283e-20,
@@ -2321,7 +2321,7 @@
       "pruning": 0.015037863141953302,
       "candidateError": 4.102193952925327,
       "candidateWork": 856,
-      "net": -1335,
+      "net": -1480,
       "admit": false,
       "trace": [
         {
@@ -2355,7 +2355,7 @@
       "activeActual": 1818,
       "individual": 344,
       "collective": 495,
-      "ledgerWork": 577,
+      "ledgerWork": 825,
       "maxShadowError": 0.03311902306641335,
       "maxExcess": 0,
       "maxTailExcess": 1.0408340855860843e-17,
@@ -2364,7 +2364,7 @@
       "pruning": 0.00033999473266580014,
       "candidateError": 0.00937499999999999,
       "candidateWork": 856,
-      "net": -938,
+      "net": -1186,
       "admit": false,
       "trace": [
         {
@@ -2414,7 +2414,7 @@
       "activeActual": 1818,
       "individual": 386,
       "collective": 615,
-      "ledgerWork": 1099,
+      "ledgerWork": 1407,
       "maxShadowError": 0.0005174847354127076,
       "maxExcess": 0,
       "maxTailExcess": 8.673617379884035e-19,
@@ -2423,7 +2423,7 @@
       "pruning": 0.00033999473266580014,
       "candidateError": 0.00937499999999999,
       "candidateWork": 856,
-      "net": -1340,
+      "net": -1648,
       "admit": false,
       "trace": [
         {
@@ -2473,7 +2473,7 @@
       "activeActual": 170,
       "individual": 13,
       "collective": 13,
-      "ledgerWork": 271,
+      "ledgerWork": 359,
       "maxShadowError": 0.0006513474212753143,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -2482,7 +2482,7 @@
       "pruning": 9.59101321280254e-7,
       "candidateError": 1.4836629910856227,
       "candidateWork": 1112,
-      "net": -1370,
+      "net": -1458,
       "admit": false,
       "trace": [
         {
@@ -2516,7 +2516,7 @@
       "activeActual": 170,
       "individual": 13,
       "collective": 13,
-      "ledgerWork": 501,
+      "ledgerWork": 625,
       "maxShadowError": 8.362374614223481e-7,
       "maxExcess": 0,
       "maxTailExcess": 0,
@@ -2525,7 +2525,7 @@
       "pruning": 9.59101321280254e-7,
       "candidateError": 1.4836629910856227,
       "candidateWork": 1112,
-      "net": -1600,
+      "net": -1724,
       "admit": false,
       "trace": [
         {
@@ -2559,7 +2559,7 @@
       "activeActual": 421,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 270,
+      "ledgerWork": 380,
       "maxShadowError": 0.01634386894804282,
       "maxExcess": 0,
       "maxTailExcess": 1.0408340855860843e-17,
@@ -2568,7 +2568,7 @@
       "pruning": 0.0003330929909976374,
       "candidateError": 0.009375001566281885,
       "candidateWork": 856,
-      "net": -1106,
+      "net": -1216,
       "admit": false,
       "trace": [
         {
@@ -2602,7 +2602,7 @@
       "activeActual": 421,
       "individual": 20,
       "collective": 20,
-      "ledgerWork": 500,
+      "ledgerWork": 646,
       "maxShadowError": 0.00025537295231316856,
       "maxExcess": 0,
       "maxTailExcess": 8.131516293641283e-19,
@@ -2611,7 +2611,7 @@
       "pruning": 0.0003330929909976374,
       "candidateError": 0.009375001566281885,
       "candidateWork": 856,
-      "net": -1336,
+      "net": -1482,
       "admit": false,
       "trace": [
         {
