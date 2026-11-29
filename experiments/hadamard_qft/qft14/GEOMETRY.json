@@ -1,0 +1,20 @@
+{
+  "geometry": {
+    "scope": "EXHAUSTIVE_SMALL_COSET_DEFECT_GEOMETRY",
+    "checks": 28435,
+    "nonzero": 11643,
+    "disjoint": 16792,
+    "maxExcess": 0,
+    "maxExactError": 0
+  },
+  "coverage": {
+    "scope": "PRIOR_SCHEDULE_NECESSARY_CONDITION_ONLY",
+    "configurations": 30,
+    "steps": 3968,
+    "nonzeroFreq": 3376,
+    "zeroFreq": 592,
+    "positionDefect": 3968,
+    "fullWorkloadsCertified": 0,
+    "reason": "prior campaigns include pruning/repartitioning and nonsingle-root initial states; integer-angle nested-frequency premise is not guaranteed"
+  }
+}
