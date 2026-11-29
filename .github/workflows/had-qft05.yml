@@ -10,6 +10,7 @@ on:
       - 'experiments/hadamard_qft/qft10/**'
       - 'experiments/hadamard_qft/qft11/**'
       - 'experiments/hadamard_qft/qft12/**'
+      - 'experiments/hadamard_qft/qft13/**'
       - '.github/workflows/had-qft05.yml'
   workflow_dispatch:
 permissions:
@@ -57,4 +58,7 @@ jobs:
         run: node replay.mjs
       - name: Replay rollout-free structural admission
         working-directory: experiments/hadamard_qft/qft12
+        run: node replay.mjs
+      - name: Replay restricted-class future-work certificates
+        working-directory: experiments/hadamard_qft/qft13
         run: node replay.mjs
