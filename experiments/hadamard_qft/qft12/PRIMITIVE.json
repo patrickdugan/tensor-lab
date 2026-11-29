@@ -1,0 +1,1519 @@
+{
+  "scope": "NEXT_RADIAL_TERM_COUNT_IDENTITY",
+  "cases": 168,
+  "max_count_error": 0,
+  "rows": [
+    {
+      "p": 2,
+      "n": 5,
+      "i": 0,
+      "atoms": 1,
+      "predicted": 4,
+      "actual": 4,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 1,
+      "atoms": 2,
+      "predicted": 3,
+      "actual": 3,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 2,
+      "atoms": 3,
+      "predicted": 7,
+      "actual": 7,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 3,
+      "atoms": 4,
+      "predicted": 5,
+      "actual": 5,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 4,
+      "atoms": 5,
+      "predicted": 11,
+      "actual": 11,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 5,
+      "atoms": 6,
+      "predicted": 27,
+      "actual": 27,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 6,
+      "atoms": 6,
+      "predicted": 8,
+      "actual": 8,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 7,
+      "atoms": 7,
+      "predicted": 19,
+      "actual": 19,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 8,
+      "atoms": 9,
+      "predicted": 30,
+      "actual": 30,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 9,
+      "atoms": 10,
+      "predicted": 22,
+      "actual": 22,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 10,
+      "atoms": 10,
+      "predicted": 39,
+      "actual": 39,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 11,
+      "atoms": 12,
+      "predicted": 32,
+      "actual": 32,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 12,
+      "atoms": 13,
+      "predicted": 36,
+      "actual": 36,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 13,
+      "atoms": 13,
+      "predicted": 39,
+      "actual": 39,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 14,
+      "atoms": 14,
+      "predicted": 42,
+      "actual": 42,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 15,
+      "atoms": 13,
+      "predicted": 37,
+      "actual": 37,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 16,
+      "atoms": 16,
+      "predicted": 52,
+      "actual": 52,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 17,
+      "atoms": 18,
+      "predicted": 64,
+      "actual": 64,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 18,
+      "atoms": 18,
+      "predicted": 45,
+      "actual": 45,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 19,
+      "atoms": 17,
+      "predicted": 50,
+      "actual": 50,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 20,
+      "atoms": 17,
+      "predicted": 42,
+      "actual": 42,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 21,
+      "atoms": 19,
+      "predicted": 52,
+      "actual": 52,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 22,
+      "atoms": 22,
+      "predicted": 64,
+      "actual": 64,
+      "cutoff": 5
+    },
+    {
+      "p": 2,
+      "n": 5,
+      "i": 23,
+      "atoms": 21,
+      "predicted": 53,
+      "actual": 53,
+      "cutoff": 5
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 0,
+      "atoms": 1,
+      "predicted": 3,
+      "actual": 3,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 1,
+      "atoms": 2,
+      "predicted": 3,
+      "actual": 3,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 2,
+      "atoms": 3,
+      "predicted": 6,
+      "actual": 6,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 3,
+      "atoms": 4,
+      "predicted": 5,
+      "actual": 5,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 4,
+      "atoms": 5,
+      "predicted": 7,
+      "actual": 7,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 5,
+      "atoms": 6,
+      "predicted": 23,
+      "actual": 23,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 6,
+      "atoms": 6,
+      "predicted": 12,
+      "actual": 12,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 7,
+      "atoms": 8,
+      "predicted": 25,
+      "actual": 25,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 8,
+      "atoms": 9,
+      "predicted": 25,
+      "actual": 25,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 9,
+      "atoms": 10,
+      "predicted": 23,
+      "actual": 23,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 10,
+      "atoms": 11,
+      "predicted": 37,
+      "actual": 37,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 11,
+      "atoms": 12,
+      "predicted": 25,
+      "actual": 25,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 12,
+      "atoms": 13,
+      "predicted": 33,
+      "actual": 33,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 13,
+      "atoms": 14,
+      "predicted": 36,
+      "actual": 36,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 14,
+      "atoms": 14,
+      "predicted": 34,
+      "actual": 34,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 15,
+      "atoms": 14,
+      "predicted": 30,
+      "actual": 30,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 16,
+      "atoms": 15,
+      "predicted": 44,
+      "actual": 44,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 17,
+      "atoms": 18,
+      "predicted": 55,
+      "actual": 55,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 18,
+      "atoms": 18,
+      "predicted": 43,
+      "actual": 43,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 19,
+      "atoms": 18,
+      "predicted": 43,
+      "actual": 43,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 20,
+      "atoms": 20,
+      "predicted": 54,
+      "actual": 54,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 21,
+      "atoms": 20,
+      "predicted": 61,
+      "actual": 61,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 22,
+      "atoms": 23,
+      "predicted": 57,
+      "actual": 57,
+      "cutoff": 4
+    },
+    {
+      "p": 3,
+      "n": 4,
+      "i": 23,
+      "atoms": 22,
+      "predicted": 40,
+      "actual": 40,
+      "cutoff": 4
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 0,
+      "atoms": 1,
+      "predicted": 3,
+      "actual": 3,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 1,
+      "atoms": 2,
+      "predicted": 8,
+      "actual": 8,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 2,
+      "atoms": 3,
+      "predicted": 5,
+      "actual": 5,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 3,
+      "atoms": 4,
+      "predicted": 13,
+      "actual": 13,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 4,
+      "atoms": 5,
+      "predicted": 11,
+      "actual": 11,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 5,
+      "atoms": 6,
+      "predicted": 14,
+      "actual": 14,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 6,
+      "atoms": 6,
+      "predicted": 14,
+      "actual": 14,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 7,
+      "atoms": 8,
+      "predicted": 18,
+      "actual": 18,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 8,
+      "atoms": 9,
+      "predicted": 20,
+      "actual": 20,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 9,
+      "atoms": 9,
+      "predicted": 18,
+      "actual": 18,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 10,
+      "atoms": 11,
+      "predicted": 30,
+      "actual": 30,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 11,
+      "atoms": 12,
+      "predicted": 29,
+      "actual": 29,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 12,
+      "atoms": 13,
+      "predicted": 30,
+      "actual": 30,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 13,
+      "atoms": 13,
+      "predicted": 30,
+      "actual": 30,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 14,
+      "atoms": 15,
+      "predicted": 22,
+      "actual": 22,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 15,
+      "atoms": 15,
+      "predicted": 29,
+      "actual": 29,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 16,
+      "atoms": 15,
+      "predicted": 29,
+      "actual": 29,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 17,
+      "atoms": 17,
+      "predicted": 44,
+      "actual": 44,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 18,
+      "atoms": 17,
+      "predicted": 31,
+      "actual": 31,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 19,
+      "atoms": 18,
+      "predicted": 28,
+      "actual": 28,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 20,
+      "atoms": 19,
+      "predicted": 38,
+      "actual": 38,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 21,
+      "atoms": 18,
+      "predicted": 32,
+      "actual": 32,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 22,
+      "atoms": 19,
+      "predicted": 37,
+      "actual": 37,
+      "cutoff": 3
+    },
+    {
+      "p": 5,
+      "n": 3,
+      "i": 23,
+      "atoms": 22,
+      "predicted": 35,
+      "actual": 35,
+      "cutoff": 3
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 0,
+      "atoms": 1,
+      "predicted": 17,
+      "actual": 17,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 1,
+      "atoms": 2,
+      "predicted": 22,
+      "actual": 22,
+      "cutoff": 22
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 2,
+      "atoms": 3,
+      "predicted": 42,
+      "actual": 42,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 3,
+      "atoms": 4,
+      "predicted": 13,
+      "actual": 13,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 4,
+      "atoms": 5,
+      "predicted": 18,
+      "actual": 18,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 5,
+      "atoms": 6,
+      "predicted": 8,
+      "actual": 8,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 6,
+      "atoms": 7,
+      "predicted": 40,
+      "actual": 40,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 7,
+      "atoms": 8,
+      "predicted": 70,
+      "actual": 70,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 8,
+      "atoms": 9,
+      "predicted": 38,
+      "actual": 38,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 9,
+      "atoms": 10,
+      "predicted": 82,
+      "actual": 82,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 10,
+      "atoms": 11,
+      "predicted": 99,
+      "actual": 99,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 11,
+      "atoms": 12,
+      "predicted": 95,
+      "actual": 95,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 12,
+      "atoms": 13,
+      "predicted": 77,
+      "actual": 77,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 13,
+      "atoms": 14,
+      "predicted": 117,
+      "actual": 117,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 14,
+      "atoms": 15,
+      "predicted": 109,
+      "actual": 109,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 15,
+      "atoms": 16,
+      "predicted": 122,
+      "actual": 122,
+      "cutoff": 26
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 16,
+      "atoms": 16,
+      "predicted": 134,
+      "actual": 134,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 17,
+      "atoms": 18,
+      "predicted": 192,
+      "actual": 192,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 18,
+      "atoms": 18,
+      "predicted": 97,
+      "actual": 97,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 19,
+      "atoms": 20,
+      "predicted": 183,
+      "actual": 183,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 20,
+      "atoms": 21,
+      "predicted": 112,
+      "actual": 112,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 21,
+      "atoms": 21,
+      "predicted": 188,
+      "actual": 188,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 22,
+      "atoms": 23,
+      "predicted": 262,
+      "actual": 262,
+      "cutoff": 26
+    },
+    {
+      "p": 2,
+      "n": 31,
+      "i": 23,
+      "atoms": 24,
+      "predicted": 189,
+      "actual": 189,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 0,
+      "atoms": 1,
+      "predicted": 24,
+      "actual": 24,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 1,
+      "atoms": 2,
+      "predicted": 26,
+      "actual": 26,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 2,
+      "atoms": 3,
+      "predicted": 27,
+      "actual": 27,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 3,
+      "atoms": 4,
+      "predicted": 48,
+      "actual": 48,
+      "cutoff": 22
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 4,
+      "atoms": 5,
+      "predicted": 33,
+      "actual": 33,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 5,
+      "atoms": 6,
+      "predicted": 37,
+      "actual": 37,
+      "cutoff": 21
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 6,
+      "atoms": 7,
+      "predicted": 103,
+      "actual": 103,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 7,
+      "atoms": 8,
+      "predicted": 71,
+      "actual": 71,
+      "cutoff": 21
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 8,
+      "atoms": 9,
+      "predicted": 129,
+      "actual": 129,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 9,
+      "atoms": 10,
+      "predicted": 125,
+      "actual": 125,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 10,
+      "atoms": 11,
+      "predicted": 115,
+      "actual": 115,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 11,
+      "atoms": 12,
+      "predicted": 95,
+      "actual": 95,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 12,
+      "atoms": 13,
+      "predicted": 157,
+      "actual": 157,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 13,
+      "atoms": 13,
+      "predicted": 109,
+      "actual": 109,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 14,
+      "atoms": 15,
+      "predicted": 159,
+      "actual": 159,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 15,
+      "atoms": 16,
+      "predicted": 216,
+      "actual": 216,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 16,
+      "atoms": 17,
+      "predicted": 157,
+      "actual": 157,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 17,
+      "atoms": 18,
+      "predicted": 161,
+      "actual": 161,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 18,
+      "atoms": 19,
+      "predicted": 209,
+      "actual": 209,
+      "cutoff": 26
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 19,
+      "atoms": 20,
+      "predicted": 182,
+      "actual": 182,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 20,
+      "atoms": 21,
+      "predicted": 250,
+      "actual": 250,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 21,
+      "atoms": 22,
+      "predicted": 209,
+      "actual": 209,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 22,
+      "atoms": 23,
+      "predicted": 265,
+      "actual": 265,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 127,
+      "i": 23,
+      "atoms": 24,
+      "predicted": 236,
+      "actual": 236,
+      "cutoff": 24
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 0,
+      "atoms": 1,
+      "predicted": 15,
+      "actual": 15,
+      "cutoff": 14
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 1,
+      "atoms": 2,
+      "predicted": 17,
+      "actual": 17,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 2,
+      "atoms": 3,
+      "predicted": 17,
+      "actual": 17,
+      "cutoff": 14
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 3,
+      "atoms": 4,
+      "predicted": 34,
+      "actual": 34,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 4,
+      "atoms": 5,
+      "predicted": 35,
+      "actual": 35,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 5,
+      "atoms": 6,
+      "predicted": 35,
+      "actual": 35,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 6,
+      "atoms": 7,
+      "predicted": 33,
+      "actual": 33,
+      "cutoff": 13
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 7,
+      "atoms": 8,
+      "predicted": 53,
+      "actual": 53,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 8,
+      "atoms": 9,
+      "predicted": 58,
+      "actual": 58,
+      "cutoff": 16
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 9,
+      "atoms": 10,
+      "predicted": 70,
+      "actual": 70,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 10,
+      "atoms": 11,
+      "predicted": 56,
+      "actual": 56,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 11,
+      "atoms": 12,
+      "predicted": 67,
+      "actual": 67,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 12,
+      "atoms": 13,
+      "predicted": 87,
+      "actual": 87,
+      "cutoff": 16
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 13,
+      "atoms": 14,
+      "predicted": 84,
+      "actual": 84,
+      "cutoff": 14
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 14,
+      "atoms": 15,
+      "predicted": 83,
+      "actual": 83,
+      "cutoff": 16
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 15,
+      "atoms": 16,
+      "predicted": 112,
+      "actual": 112,
+      "cutoff": 16
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 16,
+      "atoms": 17,
+      "predicted": 113,
+      "actual": 113,
+      "cutoff": 16
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 17,
+      "atoms": 18,
+      "predicted": 96,
+      "actual": 96,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 18,
+      "atoms": 19,
+      "predicted": 124,
+      "actual": 124,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 19,
+      "atoms": 20,
+      "predicted": 124,
+      "actual": 124,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 20,
+      "atoms": 21,
+      "predicted": 117,
+      "actual": 117,
+      "cutoff": 16
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 21,
+      "atoms": 22,
+      "predicted": 134,
+      "actual": 134,
+      "cutoff": 14
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 22,
+      "atoms": 23,
+      "predicted": 143,
+      "actual": 143,
+      "cutoff": 15
+    },
+    {
+      "p": 3,
+      "n": 127,
+      "i": 23,
+      "atoms": 24,
+      "predicted": 134,
+      "actual": 134,
+      "cutoff": 15
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 0,
+      "atoms": 1,
+      "predicted": 23,
+      "actual": 23,
+      "cutoff": 22
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 1,
+      "atoms": 2,
+      "predicted": 25,
+      "actual": 25,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 2,
+      "atoms": 3,
+      "predicted": 47,
+      "actual": 47,
+      "cutoff": 22
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 3,
+      "atoms": 4,
+      "predicted": 50,
+      "actual": 50,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 4,
+      "atoms": 5,
+      "predicted": 51,
+      "actual": 51,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 5,
+      "atoms": 6,
+      "predicted": 52,
+      "actual": 52,
+      "cutoff": 23
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 6,
+      "atoms": 7,
+      "predicted": 79,
+      "actual": 79,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 7,
+      "atoms": 8,
+      "predicted": 80,
+      "actual": 80,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 8,
+      "atoms": 9,
+      "predicted": 77,
+      "actual": 77,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 9,
+      "atoms": 10,
+      "predicted": 106,
+      "actual": 106,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 10,
+      "atoms": 11,
+      "predicted": 91,
+      "actual": 91,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 11,
+      "atoms": 12,
+      "predicted": 114,
+      "actual": 114,
+      "cutoff": 22
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 12,
+      "atoms": 13,
+      "predicted": 157,
+      "actual": 157,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 13,
+      "atoms": 14,
+      "predicted": 189,
+      "actual": 189,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 14,
+      "atoms": 15,
+      "predicted": 165,
+      "actual": 165,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 15,
+      "atoms": 16,
+      "predicted": 166,
+      "actual": 166,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 16,
+      "atoms": 17,
+      "predicted": 161,
+      "actual": 161,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 17,
+      "atoms": 18,
+      "predicted": 218,
+      "actual": 218,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 18,
+      "atoms": 19,
+      "predicted": 242,
+      "actual": 242,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 19,
+      "atoms": 20,
+      "predicted": 220,
+      "actual": 220,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 20,
+      "atoms": 21,
+      "predicted": 178,
+      "actual": 178,
+      "cutoff": 24
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 21,
+      "atoms": 22,
+      "predicted": 272,
+      "actual": 272,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 22,
+      "atoms": 23,
+      "predicted": 214,
+      "actual": 214,
+      "cutoff": 25
+    },
+    {
+      "p": 2,
+      "n": 255,
+      "i": 23,
+      "atoms": 24,
+      "predicted": 193,
+      "actual": 193,
+      "cutoff": 23
+    }
+  ]
+}
