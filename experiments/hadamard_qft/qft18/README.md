@@ -40,3 +40,20 @@ The fresh cases use the same weak-defect family with new seed coefficients (and 
 Run `node replay.mjs` and `node benchmark.mjs /tmp/had-qft18-benchmark.json` on Linux. The separate hosted workflow runs this protocol with Node 22, five independently spawned worker processes per configuration and mode, each executing three complete independent solves. The six configurations and three modes are interleaved in deterministic randomized order within every repetition. No warmup is excluded. No affinity pinning; the host model, allowed CPUs, runtime version, OS and memory are reported. The timed region starts before context/input construction and ends after the solver returns; includes admission, failed/fallback work and all state updates. Endpoint hashing happens outside that region. Report median/min/max wall and process CPU time per solve; separate parent-observed process wall time includes Node startup, imports, hash and exit. Peak RSS is Linux process.resourceUsage().maxRSS in KiB, across the complete worker lifetime including imports and three solves, not incremental state storage. Fresh processes avoid cross-mode heap reuse; repeated solves in a process still experience JIT and GC. Endpoint digests and receipt checks guard the measured work. No timings are asserted by numerical replay.
 
 The benchmark workflow is independent of the long historical replay; it emits a JSON log record and uploads the raw JSON artifact. The workflow is configured for reproducibility, but a successful run and actual measured receipt are required before reporting performance. No benchmark result should be inferred from modeled counts. The stronger sweep is a separate comparator: the original admission certificate has not been rederived for its cost. 
+
+## Local reconstruction measurement
+
+The hosted run was queued during this investigation. A local concatenated reconstruction of the committed solver functions was executed under Linux Node 22.16.0 on an AMD EPYC 9V74, with cgroup quota four CPUs and 4 GiB memory. The reconstruction matches the 18 solver mode receipts (discrete metrics and admissions exactly, rounding differences in numerical fields). It is not byte-identical to the repository module graph; these are exploratory local measurements. The independent hosted exact-module result remains separate.
+
+Five fresh workers per case and mode, three solves per worker, 90 processes and 270 solves, with seeded random order inside each repetition. No excluded warmup or CPU affinity pinning. Endpoint digest and receipt were identical across repeated workers in each arm. The initial trial's getrusage maxRSS field had a parent-process high-water floor. Repeated the entire randomized protocol using post-exec /proc/self/status VmHWM. Report the second trial, archived with all 90 samples in LOCAL_BENCHMARK.json. Full local receipt and reconstruction hashes are included. The RSS is process-wide including Node, not incremental simulator storage.
+
+| case | legacy wall ms | sweep wall ms | hybrid wall ms | hybrid vs legacy | hybrid vs sweep | legacy / sweep / hybrid VmHWM KiB |
+|---|---:|---:|---:|---:|---:|---:|
+|admitted255|28.502|18.731|11.939|2.39x|1.57x|39772 / 40036 / 36448|
+|admitted511|32.210|19.589|10.522|3.06x|1.86x|41936 / 39912 / 36632|
+|fresh255|28.652|18.942|10.398|2.76x|1.82x|39700 / 39724 / 36392|
+|fresh511|34.120|19.385|11.739|2.91x|1.65x|40556 / 39800 / 36608|
+|ternary|13.369|9.874|16.866|0.79x|0.59x|39424 / 38432 / 40068|
+|strong|15.402|10.588|15.635|0.99x|0.68x|38840 / 37896 / 38976|
+
+All four admitted cases show median wall and CPU gains over both comparators; the two rejected controls demonstrate real fallback overhead. No speedup guarantee against sweep follows from the original certificate. The result motivates making the faster sweep the fallback and testing a separate conservative admission test for sweep work, with a frozen protocol across broader operator families. The present selector and certificate are unchanged.
