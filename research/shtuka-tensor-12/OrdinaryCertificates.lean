@@ -90,20 +90,19 @@ theorem soundFiveO (a : Fin 45 → ZMod 2)
 
 section CurveIdentities
 variable {R : Type*} [CommRing R] (x y : R)
-variable (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0)
 
 /-- Cleared-denominator equation for the first degree-two line. -/
-theorem splitP :
+theorem splitP (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x^2+y)*(y+1)+(x^2+x*y)*x = (x+1)*(x+y+1) := by
   linear_combination hc + (x^3+x^2*y-x*y-x)*h2
 
 /-- Cleared-denominator equation for the second degree-two line. -/
-theorem splitR :
+theorem splitR (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x^2+y)*y+(x^2+x*y)*(x+1) = (x+1)^2 := by
   linear_combination hc + (x^3+x^2*y-x)*h2
 
 /-- First absolute Frobenius pullback line, after clearing x. -/
-theorem frobeniusLine :
+theorem frobeniusLine (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x+y)^2*(x^3+x^2+y+1)+(x*y)^2*x =
       x^3+x+x*y+y+1 := by
   linear_combination (2*x^3+x^2+x+y+1)*hc +
@@ -111,31 +110,31 @@ theorem frobeniusLine :
 
 /-- First of three independent axis identities for the symmetric
 two-copy coefficient tensor in the nontrivial twist. -/
-theorem axis0 :
+theorem axis0 (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x+y)*(x^3+x^2+y+1)+(x*y)*(x^2+y+1) = x*y+y+1 := by
   linear_combination (x+1)*hc + (x^4+x^3*y+x^3+x)*h2
 
-theorem axis1 :
+theorem axis1 (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x+y)*(x^2+y+1)+(x*y)*x = x+y+1 := by
   linear_combination hc + (x^3+x^2*y)*h2
 
-theorem axis2 :
+theorem axis2 (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x+y)*(x*y+y+1)+(x*y)*(x+y+1) = x^3+x+x*y+y+1 := by
   linear_combination (2*x+1)*hc + (x^4+x)*h2
 
 /-- Mixed evaluation at (x,y), after clearing x. -/
-theorem mixedWeight :
+theorem mixedWeight (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x^3+x^2+y+1)+(x^2+y+1)*(x+y)+x*x*y =
       x*(x^2+x+1) := by
   linear_combination hc + (x^3+x^2*y+y+1)*h2
 
 /-- Equal-x evaluation, after clearing x. -/
-theorem equalXWeight :
+theorem equalXWeight (h2 : (2 : R) = 0) :
     (x^3+x^2+y+1)+x*x*x = x^2+y+1 := by
   linear_combination x^3*h2
 
 /-- Equal-y evaluation, after clearing x. -/
-theorem equalYWeight :
+theorem equalYWeight (hc : y^2 + x*y = x^3 + 1) (h2 : (2 : R) = 0) :
     (x^3+x^2+y+1)+x*y^2 =
       (x^3+x^2+y+1)+x*(x*y+x^3+1) := by
   linear_combination x*hc - x^2*y*h2
