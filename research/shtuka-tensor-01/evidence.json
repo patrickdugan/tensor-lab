@@ -1,0 +1,108 @@
+{
+  "upstream": "wwwourstudio/Drinfeld-Shtuka",
+  "commit": "a553d7b2a2df63d07e7cf7203872f8a6d760c01f",
+  "lines_combined": 2481,
+  "print_axioms_commands": 39,
+  "lexical_markers_sorry_admit_axiom_unsafe": 0,
+  "modular_bodies_match_combined_ignoring_blank_lines": true,
+  "ci_workflow_present": false,
+  "push_workflow_runs": 0,
+  "committed_lake_manifest": false,
+  "upstream_lean_toolchain": "leanprover/lean4:v4.36.0",
+  "upstream_mathlib_rev": "master",
+  "release_candidate": {
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "lean": "leanprover/lean4:v4.36.0"
+  },
+  "date_candidate": {
+    "mathlib": "52aa05ef6593d24ba15f7b297b0d20ca83bafcc4",
+    "lean": "leanprover/lean4:v4.37.0-rc2"
+  },
+  "lean_build": "BLOCKED: lean/lake/elan absent; git ls-remote failed: Could not resolve host: github.com",
+  "experiments": {
+    "status": "PASS",
+    "matrix_frobenius_cases": 256,
+    "twisted_gauge_cases": 46080,
+    "binary_tensors": 256,
+    "binary_rank_histogram": {
+      "0": 1,
+      "1": 27,
+      "2": 162,
+      "3": 66
+    },
+    "flattening_extension_checks": 768,
+    "multiplication_tensor": {
+      "coordinates": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "flattening_ranks": [
+        2,
+        2,
+        2
+      ],
+      "rank_F2": 3,
+      "rank_F4": 2,
+      "F4_terms": [
+        [
+          3,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          3
+        ],
+        [
+          2,
+          1,
+          1,
+          3,
+          1,
+          3,
+          3,
+          2
+        ]
+      ]
+    },
+    "minuscule_fibers": [
+      {
+        "x": 0,
+        "rank_j": 1,
+        "rank_t": 2
+      },
+      {
+        "x": 1,
+        "rank_j": 2,
+        "rank_t": 1
+      },
+      {
+        "x": 2,
+        "rank_j": 2,
+        "rank_t": 2
+      },
+      {
+        "x": 3,
+        "rank_j": 2,
+        "rank_t": 2
+      }
+    ],
+    "degree_two_leg_roots_F5": {
+      "pole": [
+        0,
+        1
+      ],
+      "zero": [
+        2,
+        3
+      ]
+    }
+  }
+}
