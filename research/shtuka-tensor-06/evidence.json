@@ -3,12 +3,13 @@
   "seed": "0xc52c891d",
   "field": "F2(x)[y]/(y^2+y+x^3)",
   "series_precision": 256,
-  "weighted_complement_certificates": 44,
-  "zero_place_coefficients_checked": 304,
-  "maximal_support_identities": 44,
+  "weighted_complement_certificates": 50,
+  "zero_place_coefficients_checked": 326,
+  "zero_place_formula_checks": 398,
+  "maximal_support_identities": 50,
   "arbitrary_permutation_gram_cases": 16,
   "gram_matrix_entries_checked": 1700,
-  "exact_witness_entries_checked": 6800,
+  "exact_witness_entries_checked": 7712,
   "three_site_factor_checks": 24,
   "monomial_valuation_checks": 759,
   "records": [
@@ -104,6 +105,11 @@
           "lower": 4
         },
         {
+          "height": 9,
+          "T_weight": 1,
+          "lower": 4
+        },
+        {
           "height": 17,
           "T_weight": 2,
           "lower": 4
@@ -174,6 +180,16 @@
           "lower": 6
         },
         {
+          "height": 11,
+          "T_weight": 1,
+          "lower": 6
+        },
+        {
+          "height": 16,
+          "T_weight": 2,
+          "lower": 6
+        },
+        {
           "height": 27,
           "T_weight": 3,
           "lower": 6
@@ -241,6 +257,21 @@
         {
           "height": 24,
           "T_weight": 4,
+          "lower": 8
+        },
+        {
+          "height": 13,
+          "T_weight": 1,
+          "lower": 8
+        },
+        {
+          "height": 18,
+          "T_weight": 2,
+          "lower": 8
+        },
+        {
+          "height": 23,
+          "T_weight": 3,
           "lower": 8
         },
         {

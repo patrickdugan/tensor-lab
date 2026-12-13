@@ -64,11 +64,19 @@ function run(){
   const rnd=()=>{seed^=seed<<13;seed^=seed>>>17;seed^=seed<<5;return seed>>>0};
   const permutation=n=>{const p=Array.from({length:n},(_,j)=>j);for(let i=n-1;i>0;i--){const j=rnd()%(i+1);[p[i],p[j]]=[p[j],p[i]]}return p};
   const weights=n=>Array.from({length:n},()=>[x,y,yp].reduce((s,a)=>mul(s,pow(a,Number(rnd()%3)-1)),one));
-  let maps=0,inductionChecks=0,maximalSupportChecks=0,gramCases=0,gramEntries=0,witnessEntries=0,unitControls=0;
+  let maps=0,inductionChecks=0,zeroPlaceFormulaChecks=0,maximalSupportChecks=0,gramCases=0,gramEntries=0,witnessEntries=0,unitControls=0;
   const records=[];
   function complementCertificate(L,N){
     const n=L.length, a=L[0],mO=content(L,"O");
     let T=-1;
+    for(let t=0;t<n;t++){
+      let s=zero;
+      for(let j=t;;j=(j-1)&t){
+        s=add(s,mul(a[j],pow(w,pop(t)-2*pop(j))));
+        if(j===0)break;
+      }
+      ck(eq(s,L[t][0]),"independent constant-coefficient formula");zeroPlaceFormulaChecks++;
+    }
     for(let j=0;j<n;j++)if(!iz(a[j])){
       ck(val(a[j],"O")-mO>=2*pop(j),"zero-place coefficient bound");
       inductionChecks++;
@@ -95,19 +103,22 @@ function run(){
     const base=complementCertificate(mn,N);
     ck(base.T_weight===0,"unweighted support");
     const weightedResults=[],paired=[];
-    // Three structured and three seeded weight sets. Every scalar is a
+    // Structured weights include partial support, plus three seeded sets. Every scalar is a
     // P,Q,O-supported unit, as are the basis determinant and its inverse.
     const all=[
       id.map(j=>pow(x,pop(j))),
       id.map(j=>pow(mul(y,inv(yp)),pop(j))),
       id.map(j=>mul(pow(y,pop(j)),pow(yp,N-pop(j)))),
+      ...Array.from({length:N-1},(_,i)=>id.map(j=>pow(x,pop(j&((1<<(i+1))-1))))),
       ...Array.from({length:3},()=>weights(n))
     ];
-    for(const lam of all){
+    for(const [index,lam] of all.entries()){
       const L=weighted(zn,zi,co,lam);
       ck(meq(mm(L,zn),permMatrix(zn,co,lam)),"weighted complement witness");
       witnessEntries+=n*n;
-      weightedResults.push(complementCertificate(L,N));
+      const cert=complementCertificate(L,N);
+      if(index>=3&&index<3+N-1)ck(cert.T_weight===index-2,"intermediate maximal-support test");
+      weightedResults.push(cert);
     }
     for(let j=0;j<4;j++){
       const p=j===0?id:j===1?co:permutation(n),pc=p.map(k=>(n-1)^k);
@@ -147,6 +158,6 @@ function run(){
     ck(h===2*N,"monomial witness height");
     return {N,content:hs,height:h};
   });
-  return {status:"PASS",seed:"0xc52c891d",field:"F2(x)[y]/(y^2+y+x^3)",series_precision:256,weighted_complement_certificates:maps,zero_place_coefficients_checked:inductionChecks,maximal_support_identities:maximalSupportChecks,arbitrary_permutation_gram_cases:gramCases,gram_matrix_entries_checked:gramEntries,exact_witness_entries_checked:witnessEntries,three_site_factor_checks:unitControls,monomial_valuation_checks:monomialChecks,records,larger};
+  return {status:"PASS",seed:"0xc52c891d",field:"F2(x)[y]/(y^2+y+x^3)",series_precision:256,weighted_complement_certificates:maps,zero_place_coefficients_checked:inductionChecks,zero_place_formula_checks:zeroPlaceFormulaChecks,maximal_support_identities:maximalSupportChecks,arbitrary_permutation_gram_cases:gramCases,gram_matrix_entries_checked:gramEntries,exact_witness_entries_checked:witnessEntries,three_site_factor_checks:unitControls,monomial_valuation_checks:monomialChecks,records,larger};
 }
 console.log(JSON.stringify(run(),null,2));
