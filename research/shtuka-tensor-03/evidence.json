@@ -1,0 +1,329 @@
+{
+  "status": "PASS",
+  "domain": {
+    "field": "F2(t)",
+    "numerator_denominator_degree_bound": 4,
+    "site_counts": [
+      3,
+      4,
+      5
+    ],
+    "rational_functions": 511,
+    "mixed_finite_zero_pole_cases": 450
+  },
+  "families": 1533,
+  "local_valuation_cases": 5397,
+  "cut_unit_minor_checks": 12775,
+  "global_optimum_equalities": 1533,
+  "scalar_shift_checks": 5397,
+  "principal_divisor_checks": 5397,
+  "max_total_cost": 20,
+  "max_cut_gap": 4,
+  "examples": [
+    {
+      "numerator_bits": 1,
+      "denominator_bits": 3,
+      "D": 1,
+      "C": 3,
+      "cut": 2,
+      "gap": 1
+    },
+    {
+      "numerator_bits": 2,
+      "denominator_bits": 1,
+      "D": 1,
+      "C": 3,
+      "cut": 2,
+      "gap": 1
+    },
+    {
+      "numerator_bits": 7,
+      "denominator_bits": 2,
+      "D": 2,
+      "C": 6,
+      "cut": 4,
+      "gap": 2
+    },
+    {
+      "numerator_bits": 16,
+      "denominator_bits": 1,
+      "D": 4,
+      "C": 12,
+      "cut": 8,
+      "gap": 4
+    }
+  ],
+  "tensor_powers": {
+    "cases": 6,
+    "coordinate_checks": 1728,
+    "local_checks": 14
+  },
+  "truncated_ring_oracle": [
+    {
+      "h": 1,
+      "rank_one_including_zero": 28,
+      "cases": [
+        {
+          "s": 1,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 1,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 2,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 2,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 2,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 3,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 3,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 4,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 3,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 4,
+          "feasible": true
+        }
+      ],
+      "false_feasible_below_true_budget": 6
+    },
+    {
+      "h": 2,
+      "rank_one_including_zero": 460,
+      "cases": [
+        {
+          "s": 1,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 1,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 2,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 2,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 2,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 3,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 3,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 4,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 3,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 4,
+          "feasible": true
+        }
+      ],
+      "false_feasible_below_true_budget": 6
+    },
+    {
+      "h": 3,
+      "rank_one_including_zero": 7372,
+      "cases": [
+        {
+          "s": 1,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 1,
+          "d": 1,
+          "feasible": true
+        },
+        {
+          "s": 2,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 2,
+          "d": 1,
+          "feasible": false
+        },
+        {
+          "s": 2,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 3,
+          "d": 1,
+          "feasible": false
+        },
+        {
+          "s": 3,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 3,
+          "d": 3,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 0,
+          "feasible": false
+        },
+        {
+          "s": 4,
+          "d": 1,
+          "feasible": false
+        },
+        {
+          "s": 4,
+          "d": 2,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 3,
+          "feasible": true
+        },
+        {
+          "s": 4,
+          "d": 4,
+          "feasible": true
+        }
+      ],
+      "false_feasible_below_true_budget": 3
+    }
+  ],
+  "constant_extension_split_by_degree": {
+    "1": {
+      "places": 2,
+      "split": 0,
+      "nonsplit": 2
+    },
+    "2": {
+      "places": 1,
+      "split": 1,
+      "nonsplit": 0
+    },
+    "3": {
+      "places": 2,
+      "split": 0,
+      "nonsplit": 2
+    },
+    "4": {
+      "places": 3,
+      "split": 3,
+      "nonsplit": 0
+    },
+    "5": {
+      "places": 6,
+      "split": 0,
+      "nonsplit": 6
+    }
+  },
+  "signed_negative_control": {
+    "local_sum": -1,
+    "global_optimum": 0
+  },
+  "frobenius_orbit": {
+    "one_step_unsigned_length": 2,
+    "two_step_unsigned_length": 0
+  }
+}
