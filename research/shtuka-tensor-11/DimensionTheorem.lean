@@ -64,7 +64,9 @@ theorem quarter_of_square_exact {K V : Type*} [Field K] [AddCommGroup V]
     map_smul' := by intro a x; apply Subtype.ext; apply Subtype.ext; rfl
   }
   have hg_rank := LinearMap.finrank_range_add_finrank_ker g
-  rw [LinearMap.range_eq_top.mpr hsurj, Submodule.finrank_top, ← e.finrank_eq] at hg_rank
+  have htop : Module.finrank K (⊤ : Submodule K T) = Module.finrank K T := finrank_top K T
+  have heq : Module.finrank K T = Module.finrank K (LinearMap.ker g) := e.finrank_eq
+  rw [LinearMap.range_eq_top.mpr hsurj, htop, ← heq] at hg_rank
   have hb_rank := LinearMap.finrank_range_add_finrank_ker (B.comp B)
   rw [hex] at hb_rank
   change Module.finrank K T + Module.finrank K T = Module.finrank K S at hg_rank
