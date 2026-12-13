@@ -14,7 +14,7 @@ def pm (a b : Nat) : Nat :=
   (List.range (b.log2 + 1)).foldl
     (fun s i => if b.testBit i then s.xor (a.shiftLeft i) else s) 0
 
-def Pair := Nat × Nat
+abbrev Pair := Nat × Nat
 
 def pa (a b : Pair) : Pair := (a.1.xor b.1, a.2.xor b.2)
 
