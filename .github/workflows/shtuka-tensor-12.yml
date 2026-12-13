@@ -16,6 +16,7 @@ jobs:
       - run: |
           node research/shtuka-tensor-12/exact.mjs > /tmp/shtuka12.json
           cmp /tmp/shtuka12.json research/shtuka-tensor-12/evidence.json
+          node research/shtuka-tensor-12/linear_replay.mjs
   lean-finite-certificates:
     runs-on: ubuntu-latest
     timeout-minutes: 20
