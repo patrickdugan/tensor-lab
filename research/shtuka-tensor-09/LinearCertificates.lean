@@ -48,7 +48,7 @@ theorem certificate_sound (n : Nat) (rows : List Nat)
     ∀ c ∈ cs, dot (row n c.1) a = 0 := by
   intro c hmem
   have hc' := (List.all_eq_true.mp hc) c hmem
-  have hb := Bool.and_eq_true.mp hc'
+  have hb := Bool.and_eq_true_iff.mp hc'
   have hs : c.2.toFinset ⊆ rows.toFinset := of_decide_eq_true hb.1
   have he : ∀ i : Fin n, combination n c.2 i = row n c.1 i :=
     of_decide_eq_true hb.2

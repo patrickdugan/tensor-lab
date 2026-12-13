@@ -16,6 +16,7 @@ jobs:
       - run: |
           node research/shtuka-tensor-09/exact.mjs > /tmp/shtuka09.json
           cmp /tmp/shtuka09.json research/shtuka-tensor-09/evidence.json
+          node research/shtuka-tensor-09/linear_replay.mjs
   lean-finite-certificates:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -35,4 +36,6 @@ jobs:
           lake --version
           lake exe cache get
           git diff --exit-code -- lake-manifest.json lean-toolchain lakefile.toml
-          lake env lean ../research/shtuka-tensor-09/LinearCertificates.lean
+          set -o pipefail
+          lake env lean ../research/shtuka-tensor-09/LinearCertificates.lean | tee /tmp/shtuka09-lean.log
+          if grep -q 'sorryAx' /tmp/shtuka09-lean.log; then exit 1; fi
