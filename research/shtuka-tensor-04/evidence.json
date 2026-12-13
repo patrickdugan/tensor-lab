@@ -1,0 +1,492 @@
+{
+  "status": "PASS",
+  "diagonal_random": {
+    "cases": 600,
+    "localChecks": 2400,
+    "globalPerms": 6400,
+    "positive": 410,
+    "maxGap": 5,
+    "seed": "0x4d595df4"
+  },
+  "persistent": [
+    {
+      "s": 1,
+      "N": 1,
+      "rank": 2,
+      "C": 1,
+      "G": 2,
+      "gap": 1,
+      "local_costs": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "permutations": 2
+    },
+    {
+      "s": 1,
+      "N": 2,
+      "rank": 4,
+      "C": 2,
+      "G": 4,
+      "gap": 2,
+      "local_costs": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "permutations": 24
+    },
+    {
+      "s": 1,
+      "N": 3,
+      "rank": 8,
+      "C": 3,
+      "G": 6,
+      "gap": 3,
+      "local_costs": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "permutations": 40320
+    },
+    {
+      "s": 2,
+      "N": 1,
+      "rank": 2,
+      "C": 2,
+      "G": 4,
+      "gap": 2,
+      "local_costs": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "permutations": 2
+    },
+    {
+      "s": 2,
+      "N": 2,
+      "rank": 4,
+      "C": 4,
+      "G": 8,
+      "gap": 4,
+      "local_costs": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "permutations": 24
+    },
+    {
+      "s": 2,
+      "N": 3,
+      "rank": 8,
+      "C": 6,
+      "G": 12,
+      "gap": 6,
+      "local_costs": [
+        0,
+        6,
+        0,
+        0
+      ],
+      "permutations": 40320
+    },
+    {
+      "s": 4,
+      "N": 1,
+      "rank": 2,
+      "C": 4,
+      "G": 8,
+      "gap": 4,
+      "local_costs": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "permutations": 2
+    },
+    {
+      "s": 4,
+      "N": 2,
+      "rank": 4,
+      "C": 8,
+      "G": 16,
+      "gap": 8,
+      "local_costs": [
+        0,
+        8,
+        0,
+        0
+      ],
+      "permutations": 24
+    },
+    {
+      "s": 4,
+      "N": 3,
+      "rank": 8,
+      "C": 12,
+      "G": 24,
+      "gap": 12,
+      "local_costs": [
+        0,
+        12,
+        0,
+        0
+      ],
+      "permutations": 40320
+    },
+    {
+      "s": 10,
+      "N": 1,
+      "rank": 2,
+      "C": 10,
+      "G": 20,
+      "gap": 10,
+      "local_costs": [
+        0,
+        10,
+        0,
+        0
+      ],
+      "permutations": 2
+    },
+    {
+      "s": 10,
+      "N": 2,
+      "rank": 4,
+      "C": 20,
+      "G": 40,
+      "gap": 20,
+      "local_costs": [
+        0,
+        20,
+        0,
+        0
+      ],
+      "permutations": 24
+    },
+    {
+      "s": 10,
+      "N": 3,
+      "rank": 8,
+      "C": 30,
+      "G": 60,
+      "gap": 30,
+      "local_costs": [
+        0,
+        30,
+        0,
+        0
+      ],
+      "permutations": 40320
+    }
+  ],
+  "orbit_solver": {
+    "cases": 8,
+    "results": [
+      {
+        "case": "diagonal",
+        "place": 2,
+        "perm": [
+          0,
+          1
+        ],
+        "cost": 0,
+        "lower": 0,
+        "upper": 0,
+        "precision": 1,
+        "residue_field_size": 2,
+        "rejected": [],
+        "scanned": 3,
+        "pairChecks": 1
+      },
+      {
+        "case": "diagonal",
+        "place": 2,
+        "perm": [
+          1,
+          0
+        ],
+        "cost": 1,
+        "lower": 1,
+        "upper": 1,
+        "precision": 1,
+        "residue_field_size": 2,
+        "rejected": [],
+        "scanned": 9,
+        "pairChecks": 1
+      },
+      {
+        "case": "diagonal",
+        "place": 3,
+        "perm": [
+          0,
+          1
+        ],
+        "cost": 2,
+        "lower": 2,
+        "upper": 2,
+        "precision": 1,
+        "residue_field_size": 2,
+        "rejected": [],
+        "scanned": 9,
+        "pairChecks": 1
+      },
+      {
+        "case": "diagonal",
+        "place": 3,
+        "perm": [
+          1,
+          0
+        ],
+        "cost": 1,
+        "lower": 1,
+        "upper": 1,
+        "precision": 1,
+        "residue_field_size": 2,
+        "rejected": [],
+        "scanned": 3,
+        "pairChecks": 1
+      },
+      {
+        "case": "diagonal",
+        "place": "infinity",
+        "perm": [
+          0,
+          1
+        ],
+        "cost": 0,
+        "lower": 0,
+        "upper": 0,
+        "precision": 1,
+        "residue_field_size": 2,
+        "rejected": [],
+        "scanned": 9,
+        "pairChecks": 1
+      },
+      {
+        "case": "diagonal",
+        "place": "infinity",
+        "perm": [
+          1,
+          0
+        ],
+        "cost": 0,
+        "lower": 0,
+        "upper": 0,
+        "precision": 1,
+        "residue_field_size": 2,
+        "rejected": [],
+        "scanned": 9,
+        "pairChecks": 1
+      },
+      {
+        "case": "unit_residue_obstruction",
+        "place": 11,
+        "perm": [
+          0,
+          1
+        ],
+        "cut_profiles": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "cost": 1,
+        "lower": 0,
+        "upper": 1,
+        "precision": 1,
+        "residue_field_size": 8,
+        "rejected": [
+          0
+        ],
+        "scanned": 735,
+        "pairChecks": 50
+      },
+      {
+        "case": "unit_residue_obstruction",
+        "place": 11,
+        "perm": [
+          1,
+          0
+        ],
+        "cut_profiles": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "cost": 1,
+        "lower": 0,
+        "upper": 1,
+        "precision": 1,
+        "residue_field_size": 8,
+        "rejected": [
+          0
+        ],
+        "scanned": 735,
+        "pairChecks": 50
+      }
+    ]
+  },
+  "elliptic": {
+    "equation": "y^2+y=x^3 over F2",
+    "rational_points": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "series_precision": 32,
+    "orders": {
+      "P": {
+        "x": 1,
+        "y": 3,
+        "y_plus_one": 0
+      },
+      "Q": {
+        "x": 1,
+        "y": 0,
+        "y_plus_one": 3
+      },
+      "O": {
+        "x": -2,
+        "y": -3,
+        "y_plus_one": -3
+      }
+    },
+    "cost_divisor": {
+      "P": 1,
+      "Q": -1,
+      "O": 0
+    },
+    "L2O_monomials": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "constant_maps": 16,
+    "nonzero_images": 15,
+    "constant_projective_solutions": 0,
+    "explicit_map_height": 2,
+    "local_sum_C": 0,
+    "proved_G": 2,
+    "min_positive_divisor_degree": 1,
+    "spectator": {
+      "shape": [
+        4,
+        2,
+        2
+      ],
+      "mode_ranks": [
+        2,
+        2,
+        2
+      ],
+      "coordinates_verified": 16,
+      "proved_C": 0,
+      "proved_G": 2
+    },
+    "F4_points": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "Frobenius_permutation": [
+      0,
+      1,
+      3,
+      2,
+      7,
+      6,
+      5,
+      4,
+      8
+    ],
+    "nonfixed_points": 6
+  }
+}
