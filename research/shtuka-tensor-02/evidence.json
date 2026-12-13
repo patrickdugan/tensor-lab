@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "field": "F4 exact polynomial arithmetic",
+  "binary_matrix_domain": 256,
+  "binary_profile_histogram": {
+    "[]": 1,
+    "[0]": 54,
+    "[1]": 9,
+    "[0,0]": 96,
+    "[0,1]": 72,
+    "[1,1]": 6,
+    "[0,2]": 18
+  },
+  "ordered_compositions": 65536,
+  "cauchy_binet_inequalities": 101160,
+  "determinant_additivity": 36864,
+  "truncation_oracle_checks": 2688,
+  "truncation_slope_checks": 2688,
+  "frobenius_checks": 512,
+  "unimodular_gauge_checks": 256,
+  "kronecker_profile_checks": 48,
+  "direct_sum_profile_checks": 48,
+  "budget_profiles": 11,
+  "budget_witnesses": 90,
+  "rank_increase_cases": 31,
+  "strictly_smaller_budgets_excluded": 74,
+  "composition_examples": {
+    "aligned": [
+      0,
+      2
+    ],
+    "crossed": [
+      1,
+      1
+    ]
+  },
+  "frobenius_leg_orbit": {
+    "alpha_encoding": 2,
+    "conjugate_encoding": 3,
+    "one_step_total_absolute_defect": 2,
+    "two_step_total_absolute_defect": 0
+  }
+}
