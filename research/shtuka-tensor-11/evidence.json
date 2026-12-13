@@ -1,0 +1,199 @@
+{
+  "status": "PASS",
+  "field": "F2",
+  "G": [
+    [
+      "0x15",
+      "0x3e"
+    ],
+    [
+      "0x1",
+      "0x3"
+    ]
+  ],
+  "Hasse_coefficients": [
+    [
+      [
+        "0x1",
+        "0x0",
+        "0x3",
+        "0x0"
+      ],
+      [
+        "0x0",
+        "0x1",
+        "0x5",
+        "0x3"
+      ]
+    ],
+    [
+      [
+        "0x0",
+        "0x0",
+        "0x1",
+        "0x0"
+      ],
+      [
+        "0x1",
+        "0x0",
+        "0x3",
+        "0x1"
+      ]
+    ]
+  ],
+  "hasse": [
+    {
+      "N": 1,
+      "entries": 4,
+      "coefficients": 16
+    },
+    {
+      "N": 2,
+      "entries": 16,
+      "coefficients": 64
+    },
+    {
+      "N": 3,
+      "entries": 64,
+      "coefficients": 256
+    },
+    {
+      "N": 4,
+      "entries": 256,
+      "coefficients": 1024
+    },
+    {
+      "N": 5,
+      "entries": 1024,
+      "coefficients": 4096
+    }
+  ],
+  "hasseChecks": 5456,
+  "direct": [
+    {
+      "N": 1,
+      "variables": 2,
+      "nonzero_rows": 5,
+      "rank": 2,
+      "dimension": 0,
+      "same_row_space_as_B": null
+    },
+    {
+      "N": 2,
+      "variables": 4,
+      "nonzero_rows": 18,
+      "rank": 3,
+      "dimension": 1,
+      "same_row_space_as_B": true
+    },
+    {
+      "N": 3,
+      "variables": 8,
+      "nonzero_rows": 59,
+      "rank": 8,
+      "dimension": 0,
+      "same_row_space_as_B": null
+    },
+    {
+      "N": 4,
+      "variables": 16,
+      "nonzero_rows": 141,
+      "rank": 12,
+      "dimension": 4,
+      "same_row_space_as_B": true
+    },
+    {
+      "N": 5,
+      "variables": 32,
+      "nonzero_rows": 368,
+      "rank": 32,
+      "dimension": 0,
+      "same_row_space_as_B": null
+    },
+    {
+      "N": 6,
+      "variables": 64,
+      "nonzero_rows": 894,
+      "rank": 48,
+      "dimension": 16,
+      "same_row_space_as_B": true
+    },
+    {
+      "N": 7,
+      "variables": 128,
+      "nonzero_rows": 2110,
+      "rank": 128,
+      "dimension": 0,
+      "same_row_space_as_B": null
+    },
+    {
+      "N": 8,
+      "variables": 256,
+      "nonzero_rows": 4597,
+      "rank": 192,
+      "dimension": 64,
+      "same_row_space_as_B": true
+    }
+  ],
+  "directRows": 8192,
+  "directReductionChecks": 510,
+  "even": [
+    {
+      "N": 2,
+      "variables": 4,
+      "rank_B": 3,
+      "rank_B2": 2,
+      "rank_B3": 1,
+      "dimension": 1,
+      "size_four_blocks": 1
+    },
+    {
+      "N": 4,
+      "variables": 16,
+      "rank_B": 12,
+      "rank_B2": 8,
+      "rank_B3": 4,
+      "dimension": 4,
+      "size_four_blocks": 4
+    },
+    {
+      "N": 6,
+      "variables": 64,
+      "rank_B": 48,
+      "rank_B2": 32,
+      "rank_B3": 16,
+      "dimension": 16,
+      "size_four_blocks": 16
+    },
+    {
+      "N": 8,
+      "variables": 256,
+      "rank_B": 192,
+      "rank_B2": 128,
+      "rank_B3": 64,
+      "dimension": 64,
+      "size_four_blocks": 64
+    },
+    {
+      "N": 10,
+      "variables": 1024,
+      "rank_B": 768,
+      "rank_B2": 512,
+      "rank_B3": 256,
+      "dimension": 256,
+      "size_four_blocks": 256
+    },
+    {
+      "N": 12,
+      "variables": 4096,
+      "rank_B": 3072,
+      "rank_B2": 2048,
+      "rank_B3": 1024,
+      "dimension": 1024,
+      "size_four_blocks": 1024
+    }
+  ],
+  "operatorChecks": 27300,
+  "coproductChecks": 5456,
+  "jordanChecks": 13
+}
