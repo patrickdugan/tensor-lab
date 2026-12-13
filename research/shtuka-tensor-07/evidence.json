@@ -1,0 +1,936 @@
+{
+  "status": "PASS",
+  "field": "F2(t)",
+  "rational_inputs": 31,
+  "unordered_pairs": 465,
+  "degree_histogram": {
+    "0,1,1": 6,
+    "0,2,2": 24,
+    "0,2,0": 9,
+    "1,2,1": 144,
+    "1,1,1": 6,
+    "0,4,0": 36,
+    "1,3,1": 126,
+    "2,2,2": 114
+  },
+  "unique_low_singular": 30,
+  "strict_improvement_over_unweighted": 360,
+  "zero_optimum": 45,
+  "relaxed_height_gap": 30,
+  "basis_checks": 478,
+  "reduction_steps": 1007,
+  "brute_pairs": 465,
+  "brute_candidates": 17412,
+  "raw_kernel_calls": 468,
+  "raw_kernel_rows": 12348,
+  "raw_kernel_unknowns": 8586,
+  "raw_kernel_basis_vectors": 476,
+  "empty_kernel_certificates": 416,
+  "forced_zero_label_certificates": 52,
+  "upper_tensor_coordinates": 2268,
+  "upper_nonzero_labels": 1222,
+  "constant_example": {
+    "u": "2/1",
+    "v": "2/3",
+    "h_w": 2,
+    "optimum": 0
+  },
+  "monomial": [
+    {
+      "a": 1,
+      "b": 2,
+      "h_w": 2,
+      "degrees": [
+        1,
+        2
+      ],
+      "optimum": 1,
+      "singular_low": false,
+      "powers": [
+        {
+          "N": 1,
+          "height": 1,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 0,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 2,
+          "height": 2,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 1,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 3,
+          "height": 3,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 2,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 3,
+      "h_w": 3,
+      "degrees": [
+        2,
+        2
+      ],
+      "optimum": 2,
+      "singular_low": false,
+      "powers": [
+        {
+          "N": 1,
+          "height": 2,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 1,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 2,
+          "height": 4,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 3,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 3,
+          "height": 6,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 5,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 4,
+      "h_w": 4,
+      "degrees": [
+        2,
+        3
+      ],
+      "optimum": 3,
+      "singular_low": true,
+      "powers": [
+        {
+          "N": 1,
+          "height": 3,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 2,
+            "dimension": 1,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 2,
+          "height": 6,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 5,
+            "dimension": 4,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 3,
+          "height": 9,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 8,
+            "dimension": 12,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 7,
+      "h_w": 7,
+      "degrees": [
+        2,
+        6
+      ],
+      "optimum": 6,
+      "singular_low": true,
+      "powers": [
+        {
+          "N": 1,
+          "height": 6,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 5,
+            "dimension": 4,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 2,
+          "height": 12,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 11,
+            "dimension": 16,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 3,
+          "height": 18,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 17,
+            "dimension": 48,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        }
+      ]
+    },
+    {
+      "a": 1,
+      "b": 12,
+      "h_w": 12,
+      "degrees": [
+        2,
+        11
+      ],
+      "optimum": 11,
+      "singular_low": true,
+      "powers": [
+        {
+          "N": 1,
+          "height": 11,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 10,
+            "dimension": 9,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 2,
+          "height": 22,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 21,
+            "dimension": 36,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 3,
+          "height": 33,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 32,
+            "dimension": 108,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 4,
+      "h_w": 4,
+      "degrees": [
+        2,
+        4
+      ],
+      "optimum": 2,
+      "singular_low": false,
+      "powers": [
+        {
+          "N": 1,
+          "height": 2,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 1,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 2,
+          "height": 4,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 3,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 3,
+          "height": 6,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 5,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 5,
+      "h_w": 5,
+      "degrees": [
+        3,
+        4
+      ],
+      "optimum": 3,
+      "singular_low": false,
+      "powers": [
+        {
+          "N": 1,
+          "height": 3,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 2,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 2,
+          "height": 6,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 5,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 3,
+          "height": 9,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 8,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 6,
+      "h_w": 6,
+      "degrees": [
+        4,
+        4
+      ],
+      "optimum": 4,
+      "singular_low": false,
+      "powers": [
+        {
+          "N": 1,
+          "height": 4,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 3,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 2,
+          "height": 8,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 7,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 3,
+          "height": 12,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 11,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 7,
+      "h_w": 7,
+      "degrees": [
+        4,
+        5
+      ],
+      "optimum": 5,
+      "singular_low": true,
+      "powers": [
+        {
+          "N": 1,
+          "height": 5,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 4,
+            "dimension": 1,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 2,
+          "height": 10,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 9,
+            "dimension": 4,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 3,
+          "height": 15,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 14,
+            "dimension": 12,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        }
+      ]
+    },
+    {
+      "a": 2,
+      "b": 10,
+      "h_w": 10,
+      "degrees": [
+        4,
+        8
+      ],
+      "optimum": 8,
+      "singular_low": true,
+      "powers": [
+        {
+          "N": 1,
+          "height": 8,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 7,
+            "dimension": 4,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 2,
+          "height": 16,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 15,
+            "dimension": 16,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 3,
+          "height": 24,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 23,
+            "dimension": 48,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 9,
+      "h_w": 9,
+      "degrees": [
+        6,
+        6
+      ],
+      "optimum": 6,
+      "singular_low": false,
+      "powers": [
+        {
+          "N": 1,
+          "height": 6,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 5,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 2,
+          "height": 12,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 11,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        },
+        {
+          "N": 3,
+          "height": 18,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 17,
+            "dimension": 0,
+            "reason": "empty polynomial kernel"
+          }
+        }
+      ]
+    },
+    {
+      "a": 3,
+      "b": 12,
+      "h_w": 12,
+      "degrees": [
+        6,
+        9
+      ],
+      "optimum": 9,
+      "singular_low": true,
+      "powers": [
+        {
+          "N": 1,
+          "height": 9,
+          "coordinates": 3,
+          "nonzero_weights": 2,
+          "lower": {
+            "below": 8,
+            "dimension": 3,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 2,
+          "height": 18,
+          "coordinates": 9,
+          "nonzero_weights": 4,
+          "lower": {
+            "below": 17,
+            "dimension": 12,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        },
+        {
+          "N": 3,
+          "height": 27,
+          "coordinates": 27,
+          "nonzero_weights": 8,
+          "lower": {
+            "below": 26,
+            "dimension": 36,
+            "reason": "forced zero diagonal weight",
+            "label": 0
+          }
+        }
+      ]
+    }
+  ],
+  "powerCases": [
+    {
+      "u": "1/1",
+      "v": "1/2",
+      "degrees": [
+        0,
+        1
+      ],
+      "optimum": 1,
+      "N": 2,
+      "lower": {
+        "below": 1,
+        "dimension": 4,
+        "reason": "forced zero diagonal weight",
+        "label": 0
+      },
+      "upper": {
+        "height": 2,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/1",
+      "v": "1/2",
+      "degrees": [
+        0,
+        1
+      ],
+      "optimum": 1,
+      "N": 3,
+      "lower": {
+        "below": 2,
+        "dimension": 12,
+        "reason": "forced zero diagonal weight",
+        "label": 0
+      },
+      "upper": {
+        "height": 3,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    },
+    {
+      "u": "1/1",
+      "v": "1/4",
+      "degrees": [
+        0,
+        2
+      ],
+      "optimum": 2,
+      "N": 2,
+      "lower": {
+        "below": 3,
+        "dimension": 8,
+        "reason": "forced zero diagonal weight",
+        "label": 0
+      },
+      "upper": {
+        "height": 4,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/1",
+      "v": "1/4",
+      "degrees": [
+        0,
+        2
+      ],
+      "optimum": 2,
+      "N": 3,
+      "lower": {
+        "below": 5,
+        "dimension": 24,
+        "reason": "forced zero diagonal weight",
+        "label": 0
+      },
+      "upper": {
+        "height": 6,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    },
+    {
+      "u": "1/2",
+      "v": "1/3",
+      "degrees": [
+        0,
+        2
+      ],
+      "optimum": 0,
+      "N": 2,
+      "lower": {
+        "below": -1,
+        "dimension": 0,
+        "reason": "nonnegative height"
+      },
+      "upper": {
+        "height": 0,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/2",
+      "v": "1/3",
+      "degrees": [
+        0,
+        2
+      ],
+      "optimum": 0,
+      "N": 3,
+      "lower": {
+        "below": -1,
+        "dimension": 0,
+        "reason": "nonnegative height"
+      },
+      "upper": {
+        "height": 0,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    },
+    {
+      "u": "1/2",
+      "v": "1/4",
+      "degrees": [
+        1,
+        2
+      ],
+      "optimum": 1,
+      "N": 2,
+      "lower": {
+        "below": 1,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 2,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/2",
+      "v": "1/4",
+      "degrees": [
+        1,
+        2
+      ],
+      "optimum": 1,
+      "N": 3,
+      "lower": {
+        "below": 2,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 3,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    },
+    {
+      "u": "1/2",
+      "v": "2/3",
+      "degrees": [
+        1,
+        1
+      ],
+      "optimum": 1,
+      "N": 2,
+      "lower": {
+        "below": 1,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 2,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/2",
+      "v": "2/3",
+      "degrees": [
+        1,
+        1
+      ],
+      "optimum": 1,
+      "N": 3,
+      "lower": {
+        "below": 2,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 3,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    },
+    {
+      "u": "1/4",
+      "v": "1/5",
+      "degrees": [
+        0,
+        4
+      ],
+      "optimum": 0,
+      "N": 2,
+      "lower": {
+        "below": -1,
+        "dimension": 0,
+        "reason": "nonnegative height"
+      },
+      "upper": {
+        "height": 0,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/4",
+      "v": "1/5",
+      "degrees": [
+        0,
+        4
+      ],
+      "optimum": 0,
+      "N": 3,
+      "lower": {
+        "below": -1,
+        "dimension": 0,
+        "reason": "nonnegative height"
+      },
+      "upper": {
+        "height": 0,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    },
+    {
+      "u": "1/4",
+      "v": "1/6",
+      "degrees": [
+        1,
+        3
+      ],
+      "optimum": 1,
+      "N": 2,
+      "lower": {
+        "below": 1,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 2,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/4",
+      "v": "1/6",
+      "degrees": [
+        1,
+        3
+      ],
+      "optimum": 1,
+      "N": 3,
+      "lower": {
+        "below": 2,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 3,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    },
+    {
+      "u": "1/4",
+      "v": "2/5",
+      "degrees": [
+        2,
+        2
+      ],
+      "optimum": 2,
+      "N": 2,
+      "lower": {
+        "below": 3,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 4,
+        "coordinates": 9,
+        "nonzero_weights": 4
+      }
+    },
+    {
+      "u": "1/4",
+      "v": "2/5",
+      "degrees": [
+        2,
+        2
+      ],
+      "optimum": 2,
+      "N": 3,
+      "lower": {
+        "below": 5,
+        "dimension": 0,
+        "reason": "empty polynomial kernel"
+      },
+      "upper": {
+        "height": 6,
+        "coordinates": 27,
+        "nonzero_weights": 8
+      }
+    }
+  ]
+}
