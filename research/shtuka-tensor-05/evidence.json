@@ -1,0 +1,316 @@
+{
+  "status": "PASS",
+  "regularization": {
+    "N_values": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      48,
+      64
+    ],
+    "matrices": 34,
+    "rows": 674,
+    "coefficient_slots": 19154,
+    "independent_x_y_rows": 250,
+    "independent_x_y_coefficient_slots": 7098,
+    "nonconstant_matrices": 34,
+    "examples": [
+      {
+        "N": 1,
+        "k": 0,
+        "residual": [
+          1,
+          -1,
+          0
+        ],
+        "positive_divisor_degree": 1,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          2,
+          2
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 2,
+        "k": 1,
+        "residual": [
+          -1,
+          1,
+          0
+        ],
+        "positive_divisor_degree": 1,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          3,
+          3
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 3,
+        "k": 1,
+        "residual": [
+          0,
+          0,
+          0
+        ],
+        "positive_divisor_degree": 0,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          4,
+          4
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 4,
+        "k": 1,
+        "residual": [
+          1,
+          -1,
+          0
+        ],
+        "positive_divisor_degree": 1,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          5,
+          5
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 6,
+        "k": 2,
+        "residual": [
+          0,
+          0,
+          0
+        ],
+        "positive_divisor_degree": 0,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          7,
+          7
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 12,
+        "k": 4,
+        "residual": [
+          0,
+          0,
+          0
+        ],
+        "positive_divisor_degree": 0,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          13,
+          13
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 24,
+        "k": 8,
+        "residual": [
+          0,
+          0,
+          0
+        ],
+        "positive_divisor_degree": 0,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          25,
+          25
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 32,
+        "k": 11,
+        "residual": [
+          -1,
+          1,
+          0
+        ],
+        "positive_divisor_degree": 1,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          33,
+          33
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 48,
+        "k": 16,
+        "residual": [
+          0,
+          0,
+          0
+        ],
+        "positive_divisor_degree": 0,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          49,
+          49
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      },
+      {
+        "N": 64,
+        "k": 21,
+        "residual": [
+          1,
+          -1,
+          0
+        ],
+        "positive_divisor_degree": 1,
+        "local_sum": 0,
+        "global_height": 2,
+        "matrix_shape": [
+          65,
+          65
+        ],
+        "nonzero_entry_types": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "square_orbit": {
+    "shape": [
+      2,
+      2,
+      2
+    ],
+    "local_maps": [
+      {
+        "place": "P",
+        "map_contents": [
+          0,
+          0,
+          0
+        ],
+        "det_orders": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "place": "Q",
+        "map_contents": [
+          0,
+          0,
+          0
+        ],
+        "det_orders": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "place": "O",
+        "map_contents": [
+          0,
+          0,
+          0
+        ],
+        "det_orders": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "tensor_coordinates": 40,
+    "term_factor_checks": 60,
+    "constant_maps_checked": 16,
+    "constant_swap_solutions": 0,
+    "proved_C": 0,
+    "proved_G_fixed_identity": 4,
+    "proved_G_fixed_swap": 2,
+    "proved_G": 2
+  },
+  "elliptic_group": {
+    "F2_points": 3,
+    "F4_points": 9,
+    "associativity_checks": 729,
+    "coefficient_Frobenius_checks": 81,
+    "P_minus_Q": [
+      0,
+      1
+    ],
+    "class_order": 3
+  }
+}
