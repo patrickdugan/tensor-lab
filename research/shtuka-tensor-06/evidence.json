@@ -1,0 +1,343 @@
+{
+  "status": "PASS",
+  "seed": "0xc52c891d",
+  "field": "F2(x)[y]/(y^2+y+x^3)",
+  "series_precision": 256,
+  "weighted_complement_certificates": 44,
+  "zero_place_coefficients_checked": 304,
+  "maximal_support_identities": 44,
+  "arbitrary_permutation_gram_cases": 16,
+  "gram_matrix_entries_checked": 1700,
+  "exact_witness_entries_checked": 6800,
+  "three_site_factor_checks": 24,
+  "monomial_valuation_checks": 759,
+  "records": [
+    {
+      "N": 1,
+      "dimension": 2,
+      "proved_lower": 2,
+      "unweighted_height": 2,
+      "weighted": [
+        {
+          "height": 7,
+          "T_weight": 1,
+          "lower": 2
+        },
+        {
+          "height": 6,
+          "T_weight": 1,
+          "lower": 2
+        },
+        {
+          "height": 6,
+          "T_weight": 1,
+          "lower": 2
+        },
+        {
+          "height": 5,
+          "T_weight": 1,
+          "lower": 2
+        },
+        {
+          "height": 9,
+          "T_weight": 1,
+          "lower": 2
+        },
+        {
+          "height": 10,
+          "T_weight": 1,
+          "lower": 2
+        }
+      ],
+      "arbitrary_permutation": [
+        {
+          "kind": "identity",
+          "h1": 2,
+          "h3": 7,
+          "combined": 9,
+          "lower": 2
+        },
+        {
+          "kind": "complement",
+          "h1": 4,
+          "h3": 2,
+          "combined": 6,
+          "lower": 2
+        },
+        {
+          "kind": "seeded",
+          "h1": 9,
+          "h3": 9,
+          "combined": 7,
+          "lower": 2
+        },
+        {
+          "kind": "seeded",
+          "h1": 11,
+          "h3": 12,
+          "combined": 11,
+          "lower": 2
+        }
+      ],
+      "attained_G": 2,
+      "attained_G_fixed_id": 4
+    },
+    {
+      "N": 2,
+      "dimension": 4,
+      "proved_lower": 4,
+      "unweighted_height": 4,
+      "weighted": [
+        {
+          "height": 14,
+          "T_weight": 2,
+          "lower": 4
+        },
+        {
+          "height": 12,
+          "T_weight": 2,
+          "lower": 4
+        },
+        {
+          "height": 12,
+          "T_weight": 2,
+          "lower": 4
+        },
+        {
+          "height": 17,
+          "T_weight": 2,
+          "lower": 4
+        },
+        {
+          "height": 22,
+          "T_weight": 2,
+          "lower": 4
+        },
+        {
+          "height": 18,
+          "T_weight": 2,
+          "lower": 4
+        }
+      ],
+      "arbitrary_permutation": [
+        {
+          "kind": "identity",
+          "h1": 4,
+          "h3": 14,
+          "combined": 14,
+          "lower": 4
+        },
+        {
+          "kind": "complement",
+          "h1": 14,
+          "h3": 4,
+          "combined": 14,
+          "lower": 4
+        },
+        {
+          "kind": "seeded",
+          "h1": 14,
+          "h3": 20,
+          "combined": 17,
+          "lower": 4
+        },
+        {
+          "kind": "seeded",
+          "h1": 21,
+          "h3": 18,
+          "combined": 18,
+          "lower": 4
+        }
+      ],
+      "attained_G": 4,
+      "attained_G_fixed_id": 8
+    },
+    {
+      "N": 3,
+      "dimension": 8,
+      "proved_lower": 6,
+      "unweighted_height": 6,
+      "weighted": [
+        {
+          "height": 21,
+          "T_weight": 3,
+          "lower": 6
+        },
+        {
+          "height": 18,
+          "T_weight": 3,
+          "lower": 6
+        },
+        {
+          "height": 18,
+          "T_weight": 3,
+          "lower": 6
+        },
+        {
+          "height": 27,
+          "T_weight": 3,
+          "lower": 6
+        },
+        {
+          "height": 21,
+          "T_weight": 3,
+          "lower": 6
+        },
+        {
+          "height": 25,
+          "T_weight": 3,
+          "lower": 6
+        }
+      ],
+      "arbitrary_permutation": [
+        {
+          "kind": "identity",
+          "h1": 6,
+          "h3": 23,
+          "combined": 25,
+          "lower": 6
+        },
+        {
+          "kind": "complement",
+          "h1": 20,
+          "h3": 6,
+          "combined": 23,
+          "lower": 6
+        },
+        {
+          "kind": "seeded",
+          "h1": 23,
+          "h3": 20,
+          "combined": 27,
+          "lower": 6
+        },
+        {
+          "kind": "seeded",
+          "h1": 25,
+          "h3": 23,
+          "combined": 25,
+          "lower": 6
+        }
+      ],
+      "attained_G": 6,
+      "attained_G_fixed_id": 12
+    },
+    {
+      "N": 4,
+      "dimension": 16,
+      "proved_lower": 8,
+      "unweighted_height": 8,
+      "weighted": [
+        {
+          "height": 28,
+          "T_weight": 4,
+          "lower": 8
+        },
+        {
+          "height": 24,
+          "T_weight": 4,
+          "lower": 8
+        },
+        {
+          "height": 24,
+          "T_weight": 4,
+          "lower": 8
+        },
+        {
+          "height": 30,
+          "T_weight": 4,
+          "lower": 8
+        },
+        {
+          "height": 32,
+          "T_weight": 4,
+          "lower": 8
+        },
+        {
+          "height": 34,
+          "T_weight": 4,
+          "lower": 8
+        }
+      ],
+      "arbitrary_permutation": [
+        {
+          "kind": "identity",
+          "h1": 8,
+          "h3": 29,
+          "combined": 34,
+          "lower": 8
+        },
+        {
+          "kind": "complement",
+          "h1": 30,
+          "h3": 8,
+          "combined": 34,
+          "lower": 8
+        },
+        {
+          "kind": "seeded",
+          "h1": 33,
+          "h3": 32,
+          "combined": 34,
+          "lower": 8
+        },
+        {
+          "kind": "seeded",
+          "h1": 34,
+          "h3": 34,
+          "combined": 48,
+          "lower": 8
+        }
+      ],
+      "attained_G": 8,
+      "attained_G_fixed_id": 16
+    }
+  ],
+  "larger": [
+    {
+      "N": 8,
+      "content": [
+        -8,
+        -8,
+        0
+      ],
+      "height": 16
+    },
+    {
+      "N": 16,
+      "content": [
+        -16,
+        -16,
+        0
+      ],
+      "height": 32
+    },
+    {
+      "N": 32,
+      "content": [
+        -32,
+        -32,
+        0
+      ],
+      "height": 64
+    },
+    {
+      "N": 64,
+      "content": [
+        -64,
+        -64,
+        0
+      ],
+      "height": 128
+    },
+    {
+      "N": 128,
+      "content": [
+        -128,
+        -128,
+        0
+      ],
+      "height": 256
+    }
+  ]
+}
