@@ -59,10 +59,11 @@ theorem surjective_of_no_dot_relation {K V ι : Type*} [Field K]
     have hv : g (f v) ∈ f.range.map g :=
       Submodule.mem_map.mpr ⟨f v, LinearMap.mem_range.mpr ⟨v, rfl⟩, rfl⟩
     rw [hgm] at hv
-    exact Submodule.mem_bot.mp hv
+    simpa using hv
   have ha : a = 0 := h a (fun v => (hrepr (f v)).symm.trans (hzero v))
   apply hg
-  ext w
+  apply LinearMap.ext
+  intro w
   rw [hrepr, ha]
   simp
 
@@ -80,7 +81,7 @@ theorem altSucc (n j : ℕ) :
         alt (n+1) j + (-1 : ℤ)^(j+1) * ((n+1).choose (j+1) : ℤ) := by
       unfold alt
       rw [Finset.sum_range_succ]
-    rw [Nat.succ_eq_add_one, he, ih, Nat.choose_succ_succ', Nat.cast_add, pow_succ]
+    rw [he, ih, Nat.choose_succ_succ', Nat.cast_add, pow_succ]
     ring
 
 def bonf (k j : ℕ) : ℤ := 1 - alt k j
@@ -95,7 +96,6 @@ theorem bonf14_15 (k : ℕ) :
     unfold bonf hit
     rw [altSucc, altSucc]
     norm_num
-    omega
 
 theorem bonfWidth (k : ℕ) :
     bonf k 15 - bonf k 14 = (k.choose 15 : ℤ) := by
@@ -105,7 +105,6 @@ theorem bonfWidth (k : ℕ) :
   unfold bonf
   rw [h]
   norm_num
-  ring
 
 /-- Single-site Fourier identity for excluding the binary pair (0,0).
 The character product is taken over the finite output positions. -/
