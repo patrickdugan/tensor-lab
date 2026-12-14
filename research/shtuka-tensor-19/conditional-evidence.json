@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "scope": "Exact moment evaluator and local dual-code character sum; no global enumeration",
+  "targetMask": "0xc30ab8",
+  "keptMask": "0x3bf7fff",
+  "evaluations": [
+    {
+      "name": "zero",
+      "sectionSupport": 0,
+      "diag": 0,
+      "targetDiag": 28,
+      "candidates": [],
+      "additionalBad": [],
+      "fullWeight": false,
+      "conditionalGood": null,
+      "momentDigest": "bde820e5"
+    },
+    {
+      "name": "parent relation",
+      "sectionSupport": 12,
+      "diag": 28,
+      "targetDiag": 28,
+      "candidates": [
+        "0xfc000"
+      ],
+      "additionalBad": [
+        "0xfc000"
+      ],
+      "fullWeight": false,
+      "conditionalGood": {
+        "num": "3",
+        "denPower": 2
+      },
+      "momentDigest": "b27e3845"
+    },
+    {
+      "name": "sparse perturbed",
+      "sectionSupport": 12,
+      "diag": 28,
+      "targetDiag": 28,
+      "candidates": [
+        "0xfc000"
+      ],
+      "additionalBad": [
+        "0xfc000"
+      ],
+      "fullWeight": false,
+      "conditionalGood": {
+        "num": "3",
+        "denPower": 2
+      },
+      "momentDigest": "4eacc5a5"
+    },
+    {
+      "name": "seeded dense target-diagonal",
+      "sectionSupport": 130997,
+      "diag": 28,
+      "targetDiag": 28,
+      "candidates": [],
+      "additionalBad": [],
+      "fullWeight": true,
+      "conditionalGood": {
+        "num": "1",
+        "denPower": 0
+      },
+      "momentDigest": "54756d55"
+    }
+  ],
+  "zetaTransforms": 24,
+  "directChecks": 116288,
+  "fourierTests": 96,
+  "brutePairs": 44958,
+  "star": [
+    {
+      "sigma": 0,
+      "num": "1797010299914431210413179829509605039731475627537851106402",
+      "denPower": 240
+    },
+    {
+      "sigma": 1,
+      "num": "1797010299914431210413179829509605039731475627537851106400",
+      "denPower": 240
+    }
+  ]
+}
