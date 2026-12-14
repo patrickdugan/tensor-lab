@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "orbitCertificates": 3022,
+  "independentColumns": 266956,
+  "independentUpperConstraints": 45044,
+  "orders": [
+    1,
+    6,
+    73,
+    2942
+  ],
+  "fullLower": "599272991867395688686944256",
+  "fullUpper": "599272991961433236560494936"
+}
