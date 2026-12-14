@@ -50,8 +50,9 @@ function run(){
  const target=Object.fromEntries(ks.map(k=>[k,Array(degrees(k).length).fill(0)]));
  for(let [i,j] of source){
    if(i+j>10){i=14-i;j=6-j;}
-   if(i+j===10&&j>3)j=6-j;
-   const k=i+j;for(const [l,b] of moments(k,j).entries())target[k][l]^=b;
+   const k=i+j;
+   if(k===10&&j>3)j=6-j;
+   for(const [l,b] of moments(k,j).entries())target[k][l]^=b;
  }
  const blocks=ks.map(k=>{
    const raw=k===10?all(19,9).map(a=>a|(1<<19)):all(20,k);

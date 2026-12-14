@@ -36,6 +36,17 @@ function verify(e,packed,certs,parent){
    ck(j<width(k),"target count pair");
    target[k]^=1n<<BigInt(j);
  }
+ // Bind the generator's transformed target to the independently
+ // recovered original count coordinates, including the folded center.
+ const chooseParity=(j,l)=>Number(l<=j&&(j&l)===l);
+ for(const k of ks){
+   const ds=k===10?[1,3,5]:Array.from({length:width(k)},(_,i)=>i);
+   const m=ds.map((l,i)=>{let a=0;for(let j=0;j<width(k);j++)if((target[k]>>BigInt(j))&1n){
+     const v=k===10?[[1,0,1],[0,1,0],[0,0,1]][i][j]:chooseParity(j,l);
+     a^=v;
+   }return a;});
+   ck(JSON.stringify(m)===JSON.stringify(e.target[k]),"target basis crosscheck "+k);
+ }
  // Original one-hot count coordinates, not the generator's moment basis.
  function col(t,k,pm,c){
    const q=1<<t,w=width(k);let a=0n;
