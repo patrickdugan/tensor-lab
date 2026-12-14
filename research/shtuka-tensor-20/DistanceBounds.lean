@@ -88,8 +88,9 @@ theorem onlyDualProfile (w : ℕ) (ds : List ℕ)
   have hmul := Nat.mul_le_mul_right 2162160 hm
   have he : 91*avoidNumerator ds = (29-ds.sum)*2162160 := by omega
   have hd := h.2 he
-  subst ds
-  exact ⟨by norm_num [avoidNumerator] at hnecessary; omega, rfl⟩
+  have hsum : ds.sum = 24 := by rw [hd]; decide
+  have hw' : w = 30 := by omega
+  exact ⟨hw', hd⟩
 
 /-- The equality profile has three rows of degree greater than two;
 a distance-two replacement removes only two rows. -/
