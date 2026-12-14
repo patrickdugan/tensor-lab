@@ -1,0 +1,287 @@
+{
+  "status": "PASS",
+  "N": 20,
+  "twist": "O",
+  "labelCount": "38760",
+  "sectionDimension": 262144,
+  "countPairDimension": 26,
+  "diagonalRank": 5,
+  "target": "0x343c5a2",
+  "coordinates": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      6
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "diagonalRows": [
+    "0x1",
+    "0x92",
+    "0x4924",
+    "0x249248",
+    "0x3492400"
+  ],
+  "parityRows": [
+    "0x10",
+    "0x820",
+    "0x41040",
+    "0x2082000",
+    "0x820000"
+  ],
+  "targetDiagonal": [
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "targetParity": [
+    0,
+    1,
+    0,
+    1,
+    1
+  ],
+  "orderSummaries": [
+    {
+      "order": 1,
+      "orbits": 1,
+      "families": "38760",
+      "consistentFamilies": "38760",
+      "histogram": [
+        {
+          "orbits": 1,
+          "families": "38760",
+          "rank": 26,
+          "consistent": true,
+          "kind": "generic"
+        }
+      ],
+      "totalEvenProfiles": 53,
+      "examinedProfiles": 26,
+      "independentColumns": 26,
+      "momentNumeratorOver2pow89": "357497900148491110318080"
+    },
+    {
+      "order": 2,
+      "orbits": 6,
+      "families": "751149420",
+      "consistentFamilies": "751149420",
+      "histogram": [
+        {
+          "orbits": 6,
+          "families": "751149420",
+          "rank": 47,
+          "consistent": true,
+          "kind": "generic"
+        }
+      ],
+      "totalEvenProfiles": 1839,
+      "examinedProfiles": 631,
+      "independentColumns": 282,
+      "momentNumeratorOver2pow89": "3303590085948793159680"
+    },
+    {
+      "order": 3,
+      "orbits": 73,
+      "families": "9704349740120",
+      "consistentFamilies": "9704302711320",
+      "histogram": [
+        {
+          "orbits": 72,
+          "families": "9704302711320",
+          "rank": 68,
+          "consistent": true,
+          "kind": "generic"
+        },
+        {
+          "orbits": 1,
+          "families": "47028800",
+          "rank": 64,
+          "consistent": false,
+          "kind": "triangle"
+        }
+      ],
+      "totalEvenProfiles": 121018,
+      "examinedProfiles": 47260,
+      "independentColumns": 4960,
+      "momentNumeratorOver2pow89": "20351397839650160640"
+    },
+    {
+      "order": 4,
+      "orbits": 2942,
+      "families": "94027870719457710",
+      "consistentFamilies": "94026048024256110",
+      "histogram": [
+        {
+          "orbits": 2909,
+          "families": "94025677061375640",
+          "rank": 89,
+          "consistent": true,
+          "kind": "generic"
+        },
+        {
+          "orbits": 15,
+          "families": "1822695201600",
+          "rank": 85,
+          "consistent": false,
+          "kind": "triangle"
+        },
+        {
+          "orbits": 2,
+          "families": "93699005400",
+          "rank": 84,
+          "consistent": true,
+          "kind": "xor_all"
+        },
+        {
+          "orbits": 16,
+          "families": "277263875070",
+          "rank": 84,
+          "consistent": true,
+          "kind": "xor_empty"
+        }
+      ],
+      "totalEvenProfiles": 21932356,
+      "examinedProfiles": 8854089,
+      "independentColumns": 261688,
+      "momentNumeratorOver2pow89": "94037547873550680"
+    }
+  ],
+  "exceptionalCounts": {
+    "triangle": "47028800",
+    "quadContainsTriangle": "1822695201600",
+    "quadXorEmpty": "277263875070",
+    "quadXorAll": "93699005400"
+  },
+  "totalOrbitTypes": 3022,
+  "totalEvenProfiles": 22055266,
+  "examinedProfiles": 8902006,
+  "independentColumns": 266956,
+  "bonferroni": {
+    "denominatorPower": 89,
+    "denominator": "618970019642690137449562112",
+    "moments": [
+      "357497900148491110318080",
+      "3303590085948793159680",
+      "20351397839650160640",
+      "94037547873550680"
+    ],
+    "epsilonLower": "354214567422834093768360",
+    "epsilonUpper": "354214661460381967319040",
+    "fullLower": "599272991867395688686944256",
+    "fullUpper": "599272991961433236560494936",
+    "intervalWidth": "94037547873550680",
+    "countMultiplierPower": 262055,
+    "decimalFloors": {
+      "epsilonLower": "0.000572264497765675052900",
+      "epsilonUpper": "0.000572264649691527500221",
+      "fullLower": "0.968177735350308472499778",
+      "fullUpper": "0.968177735502234324947099",
+      "fullLowerPercent": "96.817773535030847249977827",
+      "fullUpperPercent": "96.817773550223432494709920",
+      "intervalWidth": "0.000000000151925852447320",
+      "conditionalEpsilonLower": "0.018312463928501601692825",
+      "conditionalEpsilonUpper": "0.018312468790128880007095"
+    }
+  }
+}
