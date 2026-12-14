@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "independentCoefficientEntries": 662,
+  "residualLower": 4467,
+  "residualUpper": 188,
+  "actualOrthogonalityChecks": 839796,
+  "middleLower": 11628,
+  "blockRanks": [
+    1,
+    190,
+    4657,
+    38760,
+    38572,
+    11628
+  ],
+  "globalRank": 93808,
+  "kernelDimension": 168336
+}
