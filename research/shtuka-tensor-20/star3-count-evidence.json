@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "scope": "Shortened high dual on arbitrary subfamilies of a fixed 680-label three-core star",
+  "cases": [
+    {
+      "name": "empty",
+      "candidates": 0,
+      "D6": 0,
+      "D8": 0,
+      "coefficientBasis": [],
+      "zeroOffset": {
+        "numerator": "1",
+        "denominatorPower": 0
+      },
+      "oneOffset": {
+        "numerator": "1",
+        "denominatorPower": 0
+      }
+    },
+    {
+      "name": "one",
+      "candidates": 1,
+      "D6": 0,
+      "D8": 0,
+      "coefficientBasis": [],
+      "zeroOffset": {
+        "numerator": "3",
+        "denominatorPower": 2
+      },
+      "oneOffset": {
+        "numerator": "3",
+        "denominatorPower": 2
+      }
+    },
+    {
+      "name": "four-star",
+      "candidates": 120,
+      "D6": 0,
+      "D8": 1,
+      "coefficientBasis": [
+        2
+      ],
+      "zeroOffset": {
+        "numerator": "1797010299914431210413179829509605039731475627537851106402",
+        "denominatorPower": 240
+      },
+      "oneOffset": {
+        "numerator": "1797010299914431210413179829509605039731475627537851106400",
+        "denominatorPower": 240
+      }
+    },
+    {
+      "name": "four-star missing one",
+      "candidates": 119,
+      "D6": 0,
+      "D8": 0,
+      "coefficientBasis": [],
+      "zeroOffset": {
+        "numerator": "599003433304810403471059943169868346577158542512617035467",
+        "denominatorPower": 238
+      },
+      "oneOffset": {
+        "numerator": "599003433304810403471059943169868346577158542512617035467",
+        "denominatorPower": 238
+      }
+    },
+    {
+      "name": "two four-star union",
+      "candidates": 225,
+      "D6": 0,
+      "D8": 2,
+      "coefficientBasis": [
+        2,
+        4
+      ],
+      "zeroOffset": {
+        "numerator": "225051707283248404043264398919956893908530667320312401148257953889956363095411176496318625468920883031142836",
+        "denominatorPower": 450
+      },
+      "oneOffset": {
+        "numerator": "225051707283248404043264398919956893908530667320312401147757006939804848081643736278186441591854434519757864",
+        "denominatorPower": 450
+      }
+    },
+    {
+      "name": "parity cut",
+      "candidates": 210,
+      "D6": 0,
+      "D8": 1,
+      "coefficientBasis": [
+        6
+      ],
+      "zeroOffset": {
+        "numerator": "15684240429131529254685698284890751184639406145730291592802676915731672495230992603635422093849215050",
+        "denominatorPower": 420
+      },
+      "oneOffset": {
+        "numerator": "15684240429131529254685698284890751184639406145730291592802676915731672495230992603635422093849215048",
+        "denominatorPower": 420
+      }
+    },
+    {
+      "name": "five-star",
+      "candidates": 15,
+      "D6": 0,
+      "D8": 0,
+      "coefficientBasis": [],
+      "zeroOffset": {
+        "numerator": "14348907",
+        "denominatorPower": 30
+      },
+      "oneOffset": {
+        "numerator": "14348907",
+        "denominatorPower": 30
+      }
+    },
+    {
+      "name": "full minus one",
+      "candidates": 679,
+      "D6": 0,
+      "D8": 16,
+      "coefficientBasis": [
+        5,
+        6,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768,
+        65536
+      ]
+    },
+    {
+      "name": "full",
+      "candidates": 680,
+      "D6": 0,
+      "D8": 17,
+      "coefficientBasis": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048,
+        4096,
+        8192,
+        16384,
+        32768,
+        65536
+      ]
+    }
+  ],
+  "coefficientTests": 1179648,
+  "countTests": 14,
+  "solverLimit": 17
+}
