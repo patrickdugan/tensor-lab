@@ -7,7 +7,7 @@ permissions:
 jobs:
   exact-replay:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -17,6 +17,8 @@ jobs:
           node research/shtuka-tensor-14/exact.mjs > /tmp/shtuka14.json
           cmp /tmp/shtuka14.json research/shtuka-tensor-14/evidence.json
           node research/shtuka-tensor-14/row_replay.mjs
+          node research/shtuka-tensor-14/pairing_control.mjs > /tmp/shtuka14-pairing.json
+          cmp /tmp/shtuka14-pairing.json research/shtuka-tensor-14/pairing_evidence.json
   lean-finite-certificates:
     runs-on: ubuntu-latest
     timeout-minutes: 20
