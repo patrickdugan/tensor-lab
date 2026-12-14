@@ -28,8 +28,8 @@ theorem bonferroni_pointwise (k : ℕ) :
       Nat.choose_succ_succ' n 2
     have h4 : (n+1).choose 4 = n.choose 3 + n.choose 4 :=
       Nat.choose_succ_succ' n 3
-    simp only [lower, upper, hit, Nat.succ_ne_zero, if_false]
-    rw [Nat.succ_eq_add_one, h2, h3, h4]
+    simp only [lower, upper, hit, Nat.succ_ne_zero, ite_false]
+    rw [h2, h3, h4]
     omega
 
 /-- Summing the pointwise inequalities over a finite sample space. -/
@@ -78,7 +78,7 @@ theorem binaryCard (V : Type*) [AddCommGroup V] [Module (ZMod 2) V]
   calc
     Fintype.card V = Fintype.card (Fin (Module.finrank (ZMod 2) V) → ZMod 2) :=
       Fintype.card_congr (Module.finBasis (ZMod 2) V).equivFun.toEquiv
-    _ = 2 ^ Module.finrank (ZMod 2) V := by simp [Fintype.card_fun]
+    _ = 2 ^ Module.finrank (ZMod 2) V := by simp
 
 /-- An attainable fiber of a linear map is a translate of its kernel.
 This justifies all nonempty affine intersection cardinalities. -/
