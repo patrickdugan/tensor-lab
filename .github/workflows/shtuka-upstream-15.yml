@@ -1,0 +1,35 @@
+name: SHTUKA-TENSOR-15 upstream pinned build audit
+on:
+  push:
+    branches: [research/shtuka-tensor-15]
+    paths: ['.github/workflows/shtuka-upstream-15.yml', 'research/shtuka-tensor-01/reproduce_lean.sh']
+permissions:
+  contents: read
+jobs:
+  pinned-upstream:
+    strategy:
+      fail-fast: false
+      matrix:
+        candidate: [release, date]
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install pinned elan bootstrap
+        run: |
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/a39a93da45933cf1244b1cda1a300b5804366a15/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Execute the original pinned recipe
+        run: bash research/shtuka-tensor-01/reproduce_lean.sh "${{ matrix.candidate }}" "$RUNNER_TEMP/shtuka-upstream-${{ matrix.candidate }}"
+      - name: Preserve available audit receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: upstream-${{ matrix.candidate }}-audit
+          path: |
+            ${{ runner.temp }}/shtuka-upstream-${{ matrix.candidate }}/audit.log
+            ${{ runner.temp }}/shtuka-upstream-${{ matrix.candidate }}/resolved-lake-manifest.json
+            ${{ runner.temp }}/shtuka-upstream-${{ matrix.candidate }}/explicit-axioms.log
+          if-no-files-found: warn
