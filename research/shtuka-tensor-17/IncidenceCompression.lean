@@ -83,6 +83,7 @@ theorem uniformPullback {V U : Type*}
       · apply Subtype.ext
         change (a.2 : V) + s a.1.1 - s (q ((a.2 : V) + s a.1.1)) = (a.2 : V)
         rw [he, add_sub_cancel_right]
+  }
   rw [Nat.card_congr e, Nat.card_prod]
   have hkcard : Nat.card q.ker = 2 ^ Module.finrank (ZMod 2) q.ker := by
     rw [Nat.card_eq_fintype_card, binaryCard]
@@ -95,8 +96,8 @@ theorem uniformPullback {V U : Type*}
 
 /-- Exact size of the universal sample in the N=20 calculation. -/
 theorem sampleArithmetic :
-    (20 : ℕ).choose 0 + 20.choose 2 + 20.choose 4 + 20.choose 6 +
-      20.choose 6 + 19.choose 5 = 94184 ∧
+    (20 : ℕ).choose 0 + (20 : ℕ).choose 2 + (20 : ℕ).choose 4 + (20 : ℕ).choose 6 +
+      (20 : ℕ).choose 6 + (19 : ℕ).choose 5 = 94184 ∧
     262144 - (94184 : ℕ) = 167960 := by decide
 
 /-- Dimension of the binary degree-at-most-l polynomial code on t bits. -/

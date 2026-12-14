@@ -182,4 +182,6 @@ function run(){
  }
  return {summary:{status:"PASS",field:"F2",scope:"N20,O; all-order universal sample compression; complete cube-subfamily rank theorem with full cube t<=6 certificates",blockSizes:blocks.map(b=>({k:b.k,raw:b.raw.length,compressed:b.samples.length})),rawDimension:total,compressedVariables:compressed,uniformCountFactorPower:total-compressed,momentDegrees:ks.map(k=>({k,degrees:degrees(k)})),target,smallSystems,smallEntries,smallRankRows,transformChecks,irregular,familyBlocks,familyRowChecks,cube,profileChecks,polyCoefficientChecks,cubeIndependentColumns,cubeSampleChecks,union,cubeSubsetCount},packedSamples,cubeCertificates};
 }
-const r=run(); console.log(JSON.stringify(r.summary,null,2));
+const r=run(),mode=process.argv[2]??"--summary";
+if(!["--summary","--samples","--witnesses"].includes(mode))throw Error("expected --summary, --samples, or --witnesses");
+console.log(JSON.stringify(mode==="--samples"?r.packedSamples:mode==="--witnesses"?r.cubeCertificates:r.summary,null,2));
