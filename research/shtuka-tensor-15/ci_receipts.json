@@ -1,0 +1,1973 @@
+{
+  "status": "PASS",
+  "code_checkpoint": "cb9f8693d6b9ac22c0d85a687cba49f4b59a9686",
+  "upstream": "a553d7b2a2df63d07e7cf7203872f8a6d760c01f",
+  "scope": "Filtered public CI log receipts and GitHub-reported artifact digests; ZIP bytes not independently downloaded or hashed.",
+  "audits": [
+    {
+      "name": "15-certificate",
+      "run": 49191997392,
+      "job": 151329150381,
+      "conclusion": "success",
+      "reported_axiom_lines": 11,
+      "distinct_declarations": 11,
+      "axiom_reports": [
+        {
+          "name": "ShtukaTensor15.normA",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.normB",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.normC",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.normD",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.relationParity",
+          "axioms": []
+        },
+        {
+          "name": "ShtukaTensor15.relationMixedZero",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.relationDiagonalMask",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.relationEqualValue",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.relationEqualNonzero",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.complementaryParity",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "ShtukaTensor15.interiorRankBound",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "selected_build_log_lines": [
+        "2026-12-14T01:29:24.8519648Z Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+        "2026-12-14T01:29:24.8980009Z Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)"
+      ],
+      "warning_count": 0
+    },
+    {
+      "name": "upstream-release",
+      "run": 49191997369,
+      "job": 151329151450,
+      "conclusion": "success",
+      "reported_axiom_lines": 114,
+      "distinct_declarations": 38,
+      "axiom_reports": [
+        {
+          "name": "Shtuka.EffAMotive.det_mul_det",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.isUnit_det_of_isUnit_leg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.det_compat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.gaugeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegIso.trans",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.toTwoLeg_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.rank1_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.companion2_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.tau_leg_F2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.drinfeldF2_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Hom.comp",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Iso.trans",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_j_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.twistFwd_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.linOfMatrix_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_t_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLineOn_coker_of_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.chart0_comm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.j_bijective_chart0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.tLin_bijective_chartInf",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.zero_legs_overlap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_C",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_T",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.IsQFrobenius.map_algebraMap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ShtukaData.isShtuka_iff_isShtukaAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.det_mul_det",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.isUnit_det_of_isUnit_leg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.det_compat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.gaugeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegIso.trans",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.toTwoLeg_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.rank1_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.companion2_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.tau_leg_F2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.drinfeldF2_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Hom.comp",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Iso.trans",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_j_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.twistFwd_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.linOfMatrix_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_t_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLineOn_coker_of_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.chart0_comm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.j_bijective_chart0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.tLin_bijective_chartInf",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.zero_legs_overlap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_C",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_T",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.IsQFrobenius.map_algebraMap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ShtukaData.isShtuka_iff_isShtukaAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.extendScalarsFreeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_tLin_range",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isoOfMatrix",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compS0_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compSInf_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_j",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.extendScalarsFreeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_tLin_range",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isoOfMatrix",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compS0_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compSInf_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_j",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.det_mul_det",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.isUnit_det_of_isUnit_leg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.det_compat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.gaugeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegIso.trans",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.toTwoLeg_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.rank1_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.companion2_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.tau_leg_F2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.drinfeldF2_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Hom.comp",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Iso.trans",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_j_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.twistFwd_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.linOfMatrix_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_t_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLineOn_coker_of_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.chart0_comm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.j_bijective_chart0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.tLin_bijective_chartInf",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.zero_legs_overlap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_C",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_T",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.IsQFrobenius.map_algebraMap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ShtukaData.isShtuka_iff_isShtukaAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.extendScalarsFreeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_tLin_range",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isoOfMatrix",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compS0_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compSInf_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_j",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "selected_build_log_lines": [
+        "2026-12-14T01:29:17.9735174Z Static audit: all six bodies match; lexical scan passed; no kernel claim.",
+        "2026-12-14T01:29:32.6623255Z Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "2026-12-14T01:29:32.7075565Z Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+        "2026-12-14T01:30:33.0568296Z mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "2026-12-14T01:30:33.0568705Z plausible 054b228ce0ac61d767c6e71ba73a24728f191b72",
+        "2026-12-14T01:30:33.0569255Z LeanSearchClient 4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+        "2026-12-14T01:30:33.0569680Z importGraph 8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+        "2026-12-14T01:30:33.0570007Z proofwidgets 2f0f3520daeac2d9310ff25b7a877a0e5cdaa203",
+        "2026-12-14T01:30:33.0570346Z aesop 66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+        "2026-12-14T01:30:33.0570654Z Qq ff055a2fcc835935e0ae607339b455a5f5896b4b",
+        "2026-12-14T01:30:33.0571178Z batteries b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "2026-12-14T01:30:33.0571475Z Cli 50810f72af7618bee62fe9800dc26e806c188703",
+        "2026-12-14T01:31:10.0700853Z Build completed successfully (18267 jobs).",
+        "2026-12-14T01:31:21.7879134Z Build commands passed. Review warnings and complete axiom closure audit before qualification."
+      ],
+      "warning_count": 4
+    },
+    {
+      "name": "upstream-date",
+      "run": 49191997369,
+      "job": 151329151086,
+      "conclusion": "success",
+      "reported_axiom_lines": 114,
+      "distinct_declarations": 38,
+      "axiom_reports": [
+        {
+          "name": "Shtuka.EffAMotive.det_mul_det",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.isUnit_det_of_isUnit_leg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.det_compat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.gaugeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegIso.trans",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.toTwoLeg_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.rank1_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.companion2_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.tau_leg_F2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.drinfeldF2_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Hom.comp",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Iso.trans",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_j_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.twistFwd_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.linOfMatrix_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_t_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLineOn_coker_of_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.chart0_comm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.j_bijective_chart0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.tLin_bijective_chartInf",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.zero_legs_overlap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_C",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_T",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.IsQFrobenius.map_algebraMap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ShtukaData.isShtuka_iff_isShtukaAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.det_mul_det",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.isUnit_det_of_isUnit_leg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.det_compat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.gaugeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegIso.trans",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.toTwoLeg_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.rank1_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.companion2_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.tau_leg_F2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.drinfeldF2_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Hom.comp",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Iso.trans",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_j_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.twistFwd_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.linOfMatrix_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_t_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLineOn_coker_of_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.chart0_comm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.j_bijective_chart0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.tLin_bijective_chartInf",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.zero_legs_overlap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_C",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_T",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.IsQFrobenius.map_algebraMap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ShtukaData.isShtuka_iff_isShtukaAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.extendScalarsFreeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_tLin_range",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isoOfMatrix",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compS0_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compSInf_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_j",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.extendScalarsFreeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_tLin_range",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isoOfMatrix",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compS0_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compSInf_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_j",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.det_mul_det",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.isUnit_det_of_isUnit_leg",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.AMotiveHom.det_compat",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.gaugeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.comp",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegIso.trans",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.TwoLegHom.baseChange",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.EffAMotive.toTwoLeg_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.rank1_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.companion2_isMinuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.tau_leg_F2",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.drinfeldF2_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Hom.comp",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.Iso.trans",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_j_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.twistFwd_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.linOfMatrix_eq",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_t_injective",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isLineOn_coker_of_minuscule",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.chart0_comm",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.j_bijective_chart0",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.P1ShtukaData.IsShtuka.tLin_bijective_chartInf",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.zero_legs_overlap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_C",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.frobL_T",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.IsQFrobenius.map_algebraMap",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ShtukaData.isShtuka_iff_isShtukaAt",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.extendScalarsFreeIso",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.ofMatrices_tLin_range",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.isoOfMatrix",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compS0_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.compSInf_isShtuka",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_j",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.comp_gluing_t",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "selected_build_log_lines": [
+        "2026-12-14T01:29:17.9751155Z Static audit: all six bodies match; lexical scan passed; no kernel claim.",
+        "2026-12-14T01:29:33.6005398Z Lean (version 4.37.0-rc2, x86_64-unknown-linux-gnu, commit 97c12b4b3a30da846df0acb6ea9bedffa21428ea, Release)",
+        "2026-12-14T01:29:33.6372281Z Lake version 5.0.0-src+97c12b4 (Lean version 4.37.0-rc2)",
+        "2026-12-14T01:30:38.8595649Z mathlib 52aa05ef6593d24ba15f7b297b0d20ca83bafcc4",
+        "2026-12-14T01:30:38.8596561Z plausible 10a034bc597af9a00d9a375e525ec4a2cc927a07",
+        "2026-12-14T01:30:38.8597071Z LeanSearchClient ea7f49dfb79d83c4be55752d361cac9a90586fb4",
+        "2026-12-14T01:30:38.8597954Z importGraph 8ed31b1765ebc5b43f2076e6c166c578db04cc12",
+        "2026-12-14T01:30:38.8598526Z proofwidgets 5ba14dbfd751c6cabd0e00ec7e483dbb058a4d1a",
+        "2026-12-14T01:30:38.8598979Z aesop b6c08e4ab3d2e53692e6ff1d59c05756b30633a7",
+        "2026-12-14T01:30:38.8599433Z Qq 7a1919c71246628c549c802b971212a21af77eb3",
+        "2026-12-14T01:30:38.8599842Z batteries 7ff8340f517efe4a0ffb8c43926d8e464bfe982b",
+        "2026-12-14T01:30:38.8600264Z Cli ede83ee5d3be8ccd213d851768a67f53536c52b1",
+        "2026-12-14T01:31:07.0431195Z Build completed successfully (18441 jobs).",
+        "2026-12-14T01:31:16.1833124Z Build commands passed. Review warnings and complete axiom closure audit before qualification."
+      ],
+      "warning_count": 432
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16709355254,
+      "name": "upstream-release-audit",
+      "size_in_bytes": 5571,
+      "digest": "sha256:7ee2aef7dd20b9f44d53def186110f1c05a6ad382313b1f3139f78ae632dcae9",
+      "expires_at": "2027-03-14T01:29:07Z",
+      "head_sha": "cb9f8693d6b9ac22c0d85a687cba49f4b59a9686"
+    },
+    {
+      "id": 16708626760,
+      "name": "upstream-date-audit",
+      "size_in_bytes": 6438,
+      "digest": "sha256:fa432ed1f33ee465b2fcd38ef038521443d8dad8be9a7e509b5300f2abf8ce97",
+      "expires_at": "2027-03-14T01:29:07Z",
+      "head_sha": "cb9f8693d6b9ac22c0d85a687cba49f4b59a9686"
+    }
+  ]
+}

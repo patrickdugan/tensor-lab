@@ -149,7 +149,8 @@ function run(){
       }
       const pred=predicted(a,b,p);
       ck(cs.length===pred.dim&&dependencies===pred.rel&&P.size===pred.rank,"exact rank law N="+N+" b="+b+" t="+t);
-      if(a<14||b<6)ck(!fail,"dominance outside relation rectangle");
+      const predFailure=a>=14&&b>=6&&(N>=24||N===20&&t===0||N===22&&(t===1||b%2===0));
+      ck(fail===predFailure,"complete dominance failure classification");
       if(fail){failed.push(b);dominanceFailures++;}
       countSystems++;columns+=cs.length;ranks.push(P.size);
     }
