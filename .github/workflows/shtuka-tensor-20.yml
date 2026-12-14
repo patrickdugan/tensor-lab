@@ -18,6 +18,8 @@ jobs:
           cmp /tmp/shtuka20.json research/shtuka-tensor-20/evidence.json
           node research/shtuka-tensor-20/replay.mjs > /tmp/shtuka20-replay.json
           cmp /tmp/shtuka20-replay.json research/shtuka-tensor-20/replay-evidence.json
+          node research/shtuka-tensor-20/star3_count.mjs > /tmp/shtuka20-star.json
+          cmp /tmp/shtuka20-star.json research/shtuka-tensor-20/star3-count-evidence.json
   lean-finite-certificates:
     runs-on: ubuntu-latest
     timeout-minutes: 20
