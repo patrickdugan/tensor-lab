@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "scope": "All perfect matchings and parity-compatible products of the two certified two-copy sections; common denominator x^(N/2). Weight table is injective over K.",
+  "cases": [
+    {
+      "N": 2,
+      "twist": "O",
+      "matchings": 1,
+      "generators": 1,
+      "span_rank": 1,
+      "full_dimension": 1
+    },
+    {
+      "N": 2,
+      "twist": "P",
+      "matchings": 1,
+      "generators": 1,
+      "span_rank": 1,
+      "full_dimension": 1
+    },
+    {
+      "N": 4,
+      "twist": "O",
+      "matchings": 3,
+      "generators": 6,
+      "span_rank": 3,
+      "full_dimension": 4
+    },
+    {
+      "N": 4,
+      "twist": "P",
+      "matchings": 3,
+      "generators": 6,
+      "span_rank": 3,
+      "full_dimension": 4
+    },
+    {
+      "N": 6,
+      "twist": "O",
+      "matchings": 15,
+      "generators": 60,
+      "span_rank": 10,
+      "full_dimension": 16
+    },
+    {
+      "N": 6,
+      "twist": "P",
+      "matchings": 15,
+      "generators": 60,
+      "span_rank": 10,
+      "full_dimension": 16
+    },
+    {
+      "N": 8,
+      "twist": "O",
+      "matchings": 105,
+      "generators": 840,
+      "span_rank": 35,
+      "full_dimension": 64
+    },
+    {
+      "N": 8,
+      "twist": "P",
+      "matchings": 105,
+      "generators": 840,
+      "span_rank": 35,
+      "full_dimension": 64
+    }
+  ]
+}
