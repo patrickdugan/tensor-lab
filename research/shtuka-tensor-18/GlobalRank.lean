@@ -82,4 +82,36 @@ theorem globalArithmetic :
 #print axioms residualDimensions
 #print axioms globalArithmetic
 
+/-- The actual weight evaluations have the same joint kernel as the
+count maps when the sole nonzero relation has nonzero common diagonal
+and the repeated relation target is impossible. -/
+theorem jointKernel_eq {K V W D U ι : Type*}
+    [Field K] [AddCommGroup V] [Module K V]
+    [AddCommGroup W] [Module K W] [AddCommGroup D] [Module K D]
+    [AddCommGroup U] [Module K U]
+    (c : ι → V →ₗ[K] W) (π : W →ₗ[K] U) (δ : W →ₗ[K] D) (R : W)
+    (hker : ∀ w, π w = 0 ↔ w = 0 ∨ w = R)
+    (hdiag : δ R ≠ 0)
+    (hcommon : ∀ i j v, δ (c i v) = δ (c j v))
+    (hnot : ∀ v, ¬ (∀ i, c i v = R)) (v : V) :
+    (∀ i, π (c i v) = 0) ↔ ∀ i, c i v = 0 := by
+  constructor
+  · intro h i
+    rcases (hker (c i v)).mp (h i) with hi | hi
+    · exact hi
+    · exfalso
+      apply hnot v
+      intro j
+      rcases (hker (c j v)).mp (h j) with hj | hj
+      · exfalso
+        apply hdiag
+        have he := hcommon i j v
+        rw [hi, hj, map_zero] at he
+        exact he
+      · exact hj
+  · intro h i
+    rw [h i, map_zero]
+
+#print axioms jointKernel_eq
+
 end ShtukaTensor18
