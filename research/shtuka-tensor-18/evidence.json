@@ -1,0 +1,508 @@
+{
+  "status": "PASS",
+  "scope": "N=20,O global joint exceptional count map; exact rank in arbitrary-field Bier bases",
+  "n": 20,
+  "b": 6,
+  "standardCounts": [
+    1,
+    19,
+    170,
+    950,
+    3705,
+    10659,
+    23256
+  ],
+  "coefficientMasks": {
+    "0": [
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "2": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7
+      ],
+      [
+        0,
+        2,
+        5
+      ],
+      [
+        1,
+        0,
+        6
+      ],
+      [
+        1,
+        2,
+        4
+      ]
+    ],
+    "4": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        5
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        6
+      ],
+      [
+        0,
+        2,
+        4,
+        2,
+        4
+      ],
+      [
+        1,
+        0,
+        6,
+        0,
+        24
+      ],
+      [
+        1,
+        2,
+        4,
+        8,
+        16
+      ]
+    ],
+    "6": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        4
+      ],
+      [
+        0,
+        0,
+        7,
+        0,
+        0,
+        0,
+        8
+      ],
+      [
+        0,
+        2,
+        5,
+        0,
+        0,
+        8,
+        16
+      ],
+      [
+        1,
+        0,
+        6,
+        0,
+        24,
+        0,
+        32
+      ],
+      [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ]
+    ],
+    "8": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        4,
+        2,
+        4
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        4,
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        6,
+        0,
+        24,
+        0,
+        32
+      ],
+      [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64
+      ]
+    ],
+    "10": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        7
+      ],
+      [
+        2,
+        2,
+        13
+      ],
+      [
+        1,
+        0,
+        30
+      ],
+      [
+        3,
+        10,
+        60
+      ]
+    ]
+  },
+  "coefficientChecks": 662,
+  "directAggregateTerms": 426343,
+  "residual": {
+    "dimension": 4655,
+    "rank": 4467,
+    "nullity": 188,
+    "byKind": [
+      {
+        "kind": 1,
+        "generators": 23256,
+        "added": 780
+      },
+      {
+        "kind": 2,
+        "generators": 23256,
+        "added": 3536
+      },
+      {
+        "kind": 0,
+        "generators": 10659,
+        "added": 151
+      }
+    ],
+    "nullByKind": [
+      {
+        "kind": 0,
+        "candidates": 170,
+        "added": 170
+      },
+      {
+        "kind": 1,
+        "candidates": 19,
+        "added": 18
+      },
+      {
+        "kind": 2,
+        "candidates": 19,
+        "added": 0
+      }
+    ],
+    "nullConstraintChecks": 11891568,
+    "lowerNullDotChecks": 839796
+  },
+  "middle": {
+    "fullDegreeDimension": 15504,
+    "rank": 11628,
+    "upper": 11628,
+    "columns": 116280,
+    "nonzero": 103151,
+    "rankIncrements": [
+      0,
+      0,
+      0,
+      170,
+      799,
+      2907,
+      7752
+    ]
+  },
+  "fullRanks": [
+    {
+      "k": 0,
+      "raw": 1,
+      "sample": 1,
+      "bierRows": 1,
+      "rank": 1,
+      "defect": 0,
+      "degreePivots": [
+        1
+      ],
+      "rankIncrements": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "k": 2,
+      "raw": 190,
+      "sample": 190,
+      "bierRows": 190,
+      "rank": 190,
+      "defect": 0,
+      "degreePivots": [
+        1,
+        19,
+        170
+      ],
+      "rankIncrements": [
+        0,
+        0,
+        0,
+        170,
+        19,
+        1,
+        0
+      ]
+    },
+    {
+      "k": 4,
+      "raw": 4845,
+      "sample": 4845,
+      "bierRows": 4845,
+      "rank": 4657,
+      "defect": 188,
+      "degreePivots": [
+        1,
+        19,
+        170,
+        780,
+        3687
+      ],
+      "rankIncrements": [
+        0,
+        19,
+        170,
+        0,
+        0,
+        3688,
+        780
+      ]
+    },
+    {
+      "k": 6,
+      "raw": 38760,
+      "sample": 38760,
+      "bierRows": 38760,
+      "rank": 38760,
+      "defect": 0,
+      "degreePivots": [
+        1,
+        19,
+        170,
+        950,
+        3705,
+        10659,
+        23256
+      ],
+      "rankIncrements": [
+        1,
+        19,
+        170,
+        950,
+        3705,
+        10659,
+        23256
+      ]
+    },
+    {
+      "k": 8,
+      "raw": 125970,
+      "sample": 38760,
+      "bierRows": 38760,
+      "rank": 38572,
+      "defect": 188,
+      "degreePivots": [
+        1,
+        19,
+        170,
+        780,
+        3687,
+        10659,
+        23256
+      ],
+      "rankIncrements": [
+        0,
+        19,
+        170,
+        0,
+        0,
+        14347,
+        24036
+      ]
+    },
+    {
+      "k": 10,
+      "raw": 92378,
+      "sample": 11628,
+      "bierRows": 15504,
+      "rank": 11628,
+      "defect": 0,
+      "degreePivots": [
+        1,
+        18,
+        152,
+        798,
+        2907,
+        7752
+      ],
+      "rankIncrements": [
+        0,
+        0,
+        0,
+        170,
+        799,
+        2907,
+        7752
+      ]
+    }
+  ],
+  "allColumns": 1007760,
+  "rawDimension": 262144,
+  "previousSample": 94184,
+  "exactGlobalRank": 93808,
+  "additionalReduction": 376,
+  "kernelDimension": 168336,
+  "diagonalFiberEffectiveDimension": 93803,
+  "oldFactorPower": 167960,
+  "newFactorPower": 168336
+}
