@@ -90,8 +90,8 @@
       "run": 49191997369,
       "job": 151329151450,
       "conclusion": "success",
-      "reported_axiom_lines": 114,
-      "distinct_declarations": 38,
+      "reported_axiom_lines": 117,
+      "distinct_declarations": 39,
       "axiom_reports": [
         {
           "name": "Shtuka.EffAMotive.det_mul_det",
@@ -236,6 +236,14 @@
           ]
         },
         {
+          "name": "Shtuka.Mod.toLin'_injective_of_mul_eq_smul",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
           "name": "Shtuka.Mod.ofMatrices_j_injective",
           "axioms": [
             "propext",
@@ -475,6 +483,14 @@
         },
         {
           "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.toLin'_injective_of_mul_eq_smul",
           "axioms": [
             "propext",
             "Classical.choice",
@@ -833,6 +849,14 @@
         },
         {
           "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.toLin'_injective_of_mul_eq_smul",
           "axioms": [
             "propext",
             "Classical.choice",
@@ -1023,8 +1047,8 @@
       "run": 49191997369,
       "job": 151329151086,
       "conclusion": "success",
-      "reported_axiom_lines": 114,
-      "distinct_declarations": 38,
+      "reported_axiom_lines": 117,
+      "distinct_declarations": 39,
       "axiom_reports": [
         {
           "name": "Shtuka.EffAMotive.det_mul_det",
@@ -1169,6 +1193,14 @@
           ]
         },
         {
+          "name": "Shtuka.Mod.toLin'_injective_of_mul_eq_smul",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
           "name": "Shtuka.Mod.ofMatrices_j_injective",
           "axioms": [
             "propext",
@@ -1408,6 +1440,14 @@
         },
         {
           "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.toLin'_injective_of_mul_eq_smul",
           "axioms": [
             "propext",
             "Classical.choice",
@@ -1766,6 +1806,14 @@
         },
         {
           "name": "Shtuka.Mod.isLocallyFreeOfRank_pi",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "Shtuka.Mod.toLin'_injective_of_mul_eq_smul",
           "axioms": [
             "propext",
             "Classical.choice",
