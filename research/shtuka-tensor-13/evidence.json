@@ -1,0 +1,1362 @@
+{
+  "status": "PASS",
+  "field": "F2(E), E:y^2+xy=x^3+1",
+  "encoding": "two bits per GF4 coefficient, low degree first, rational A(x)+B(x)y as hexadecimal numerator/denominator pairs",
+  "theorem": "all integral slope dimensions 2^(N-2) in O,P for even N, 0 in Q,R; N2 O singular; all N>=4 even full in O,P",
+  "cases": [
+    {
+      "N": 1,
+      "h": 2,
+      "systems": [
+        {
+          "divisor": "2O",
+          "rank": 6,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "1O+P",
+          "rank": 6,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "1O+Q",
+          "rank": 6,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "1O+R",
+          "rank": 6,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        }
+      ]
+    },
+    {
+      "N": 1,
+      "h": 3,
+      "systems": [
+        {
+          "divisor": "3O",
+          "rank": 8,
+          "nullity": 1,
+          "full_weight_solutions": 1,
+          "witness": "181",
+          "coordinate_masks": [
+            1,
+            0,
+            6
+          ],
+          "zero_labels": [
+            []
+          ]
+        },
+        {
+          "divisor": "2O+P",
+          "rank": 8,
+          "nullity": 1,
+          "full_weight_solutions": 1,
+          "witness": "14e",
+          "coordinate_masks": [
+            6,
+            1,
+            5
+          ],
+          "zero_labels": [
+            []
+          ]
+        },
+        {
+          "divisor": "2O+Q",
+          "rank": 8,
+          "nullity": 1,
+          "full_weight_solutions": 1,
+          "witness": "18e",
+          "coordinate_masks": [
+            6,
+            1,
+            6
+          ],
+          "zero_labels": [
+            []
+          ]
+        },
+        {
+          "divisor": "2O+R",
+          "rank": 8,
+          "nullity": 1,
+          "full_weight_solutions": 1,
+          "witness": "ce",
+          "coordinate_masks": [
+            6,
+            1,
+            3
+          ],
+          "zero_labels": [
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "N": 1,
+      "h": 4,
+      "systems": [
+        {
+          "divisor": "4O",
+          "rank": 9,
+          "nullity": 3,
+          "full_weight_solutions": 6,
+          "witness": "a01",
+          "coordinate_masks": [
+            1,
+            0,
+            10
+          ],
+          "zero_labels": [
+            [],
+            [
+              0
+            ],
+            []
+          ]
+        },
+        {
+          "divisor": "3O+P",
+          "rank": 9,
+          "nullity": 3,
+          "full_weight_solutions": 7,
+          "witness": "601",
+          "coordinate_masks": [
+            1,
+            0,
+            6
+          ],
+          "zero_labels": [
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "divisor": "3O+Q",
+          "rank": 9,
+          "nullity": 3,
+          "full_weight_solutions": 7,
+          "witness": "601",
+          "coordinate_masks": [
+            1,
+            0,
+            6
+          ],
+          "zero_labels": [
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "divisor": "3O+R",
+          "rank": 9,
+          "nullity": 3,
+          "full_weight_solutions": 7,
+          "witness": "601",
+          "coordinate_masks": [
+            1,
+            0,
+            6
+          ],
+          "zero_labels": [
+            [],
+            [],
+            []
+          ]
+        }
+      ]
+    },
+    {
+      "N": 2,
+      "h": 4,
+      "systems": [
+        {
+          "divisor": "4O",
+          "rank": 36,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "3O+P",
+          "rank": 36,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "3O+Q",
+          "rank": 36,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "3O+R",
+          "rank": 36,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        }
+      ]
+    },
+    {
+      "N": 2,
+      "h": 5,
+      "systems": [
+        {
+          "divisor": "5O",
+          "rank": 44,
+          "nullity": 1,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": [
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "divisor": "4O+P",
+          "rank": 44,
+          "nullity": 1,
+          "full_weight_solutions": 1,
+          "witness": "1d8e22196256",
+          "coordinate_masks": [
+            22,
+            18,
+            24,
+            18,
+            1,
+            17,
+            24,
+            17,
+            29
+          ],
+          "zero_labels": [
+            []
+          ]
+        },
+        {
+          "divisor": "4O+Q",
+          "rank": 45,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "4O+R",
+          "rank": 45,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        }
+      ]
+    },
+    {
+      "N": 2,
+      "h": 6,
+      "systems": [
+        {
+          "divisor": "6O",
+          "rank": 50,
+          "nullity": 4,
+          "full_weight_solutions": 14,
+          "witness": "2d012000012001",
+          "coordinate_masks": [
+            1,
+            0,
+            18,
+            0,
+            0,
+            0,
+            18,
+            0,
+            45
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [],
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "divisor": "5O+P",
+          "rank": 50,
+          "nullity": 4,
+          "full_weight_solutions": 14,
+          "witness": "32a77a60ab7ab9",
+          "coordinate_masks": [
+            57,
+            42,
+            55,
+            42,
+            32,
+            41,
+            55,
+            41,
+            50
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [],
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "divisor": "5O+Q",
+          "rank": 50,
+          "nullity": 4,
+          "full_weight_solutions": 14,
+          "witness": "370ec0e02ac2b1",
+          "coordinate_masks": [
+            49,
+            10,
+            44,
+            10,
+            32,
+            3,
+            44,
+            3,
+            55
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [],
+            [
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "divisor": "5O+R",
+          "rank": 50,
+          "nullity": 4,
+          "full_weight_solutions": 14,
+          "witness": "3bada8602ca291",
+          "coordinate_masks": [
+            17,
+            10,
+            10,
+            11,
+            32,
+            33,
+            26,
+            43,
+            59
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [],
+            [
+              0,
+              3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "N": 3,
+      "h": 7,
+      "systems": [
+        {
+          "divisor": "7O",
+          "rank": 189,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "6O+P",
+          "rank": 189,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "6O+Q",
+          "rank": 189,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "6O+R",
+          "rank": 189,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        }
+      ]
+    },
+    {
+      "N": 3,
+      "h": 8,
+      "systems": [
+        {
+          "divisor": "8O",
+          "rank": 212,
+          "nullity": 4,
+          "full_weight_solutions": 12,
+          "witness": "4400020022400240c84d2262220001620101104088400100880004",
+          "coordinate_masks": [
+            4,
+            0,
+            136,
+            0,
+            1,
+            64,
+            136,
+            64,
+            16,
+            1,
+            1,
+            98,
+            1,
+            0,
+            34,
+            98,
+            34,
+            77,
+            200,
+            64,
+            2,
+            64,
+            34,
+            0,
+            2,
+            0,
+            68
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [
+              0,
+              2,
+              5,
+              7
+            ],
+            [
+              0,
+              1,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "divisor": "7O+P",
+          "rank": 212,
+          "nullity": 4,
+          "full_weight_solutions": 12,
+          "witness": "13021502933115315f9581908101829082860c112611830426042a",
+          "coordinate_masks": [
+            42,
+            4,
+            38,
+            4,
+            131,
+            17,
+            38,
+            17,
+            12,
+            134,
+            130,
+            144,
+            130,
+            1,
+            129,
+            144,
+            129,
+            149,
+            95,
+            49,
+            21,
+            49,
+            147,
+            2,
+            21,
+            2,
+            19
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [
+              0,
+              2,
+              5,
+              7
+            ],
+            [
+              0,
+              1,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "divisor": "7O+Q",
+          "rank": 212,
+          "nullity": 4,
+          "full_weight_solutions": 12,
+          "witness": "9502950290269526d5a08284820182848286fb06bb068304bb04bb",
+          "coordinate_masks": [
+            187,
+            4,
+            187,
+            4,
+            131,
+            6,
+            187,
+            6,
+            251,
+            134,
+            130,
+            132,
+            130,
+            1,
+            130,
+            132,
+            130,
+            160,
+            213,
+            38,
+            149,
+            38,
+            144,
+            2,
+            149,
+            2,
+            149
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [
+              0,
+              2,
+              5,
+              7
+            ],
+            [
+              0,
+              1,
+              6,
+              7
+            ]
+          ]
+        },
+        {
+          "divisor": "7O+R",
+          "rank": 212,
+          "nullity": 4,
+          "full_weight_solutions": 12,
+          "witness": "c9b1c9b190a4c9a457b190a4908190a49025c9a457a49025572557",
+          "coordinate_masks": [
+            87,
+            37,
+            87,
+            37,
+            144,
+            164,
+            87,
+            164,
+            201,
+            37,
+            144,
+            164,
+            144,
+            129,
+            144,
+            164,
+            144,
+            177,
+            87,
+            164,
+            201,
+            164,
+            144,
+            177,
+            201,
+            177,
+            201
+          ],
+          "zero_labels": [
+            [],
+            [],
+            [
+              0,
+              2,
+              5,
+              7
+            ],
+            [
+              0,
+              1,
+              6,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "N": 4,
+      "h": 10,
+      "systems": [
+        {
+          "divisor": "10O",
+          "rank": 806,
+          "nullity": 4,
+          "full_weight_solutions": 8,
+          "witness": "17440e9340c46132931315640c46130cb10cc11788343e93131561788343f7263e0b40ccb1784610c83130c143c4610c8310c02114831144c130c143c831144c63c4d5629317b721308363d5643e0b1308363cc11144d43c4c5615643e0b43c4c5620b5606c",
+          "coordinate_masks": [
+            108,
+            344,
+            523,
+            344,
+            76,
+            271,
+            523,
+            271,
+            342,
+            344,
+            76,
+            271,
+            77,
+            69,
+            193,
+            399,
+            131,
+            76,
+            523,
+            271,
+            342,
+            399,
+            131,
+            76,
+            882,
+            94,
+            659,
+            344,
+            77,
+            399,
+            76,
+            69,
+            131,
+            271,
+            193,
+            76,
+            76,
+            69,
+            131,
+            69,
+            2,
+            67,
+            131,
+            67,
+            70,
+            271,
+            193,
+            76,
+            131,
+            67,
+            70,
+            94,
+            203,
+            259,
+            523,
+            399,
+            882,
+            271,
+            131,
+            94,
+            342,
+            76,
+            659,
+            271,
+            131,
+            94,
+            193,
+            67,
+            203,
+            76,
+            70,
+            259,
+            342,
+            76,
+            659,
+            76,
+            70,
+            259,
+            659,
+            259,
+            372
+          ],
+          "zero_labels": [
+            [],
+            [
+              0,
+              3,
+              5,
+              10,
+              12,
+              15
+            ],
+            [
+              0,
+              1,
+              2,
+              4,
+              5,
+              7,
+              8,
+              10,
+              11,
+              13,
+              14,
+              15
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              7,
+              8,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          ]
+        },
+        {
+          "divisor": "9O+P",
+          "rank": 806,
+          "nullity": 4,
+          "full_weight_solutions": 8,
+          "witness": "6ba15daa1402801da8002da1402800028042180021999da8002d800219982d998c208e250322588e60032602be2588e6088c0180e6080e06032602be6080e062be06128618a4d68a461a3cd6a3d2b8a461a3c6180804a3c04930d6a3d2ba3c049312b9305a",
+          "coordinate_masks": [
+            90,
+            588,
+            299,
+            588,
+            4,
+            655,
+            299,
+            655,
+            214,
+            588,
+            4,
+            655,
+            4,
+            514,
+            97,
+            655,
+            97,
+            553,
+            299,
+            655,
+            214,
+            655,
+            97,
+            553,
+            214,
+            553,
+            97,
+            74,
+            518,
+            175,
+            518,
+            515,
+            608,
+            175,
+            608,
+            12,
+            518,
+            515,
+            608,
+            515,
+            1,
+            547,
+            608,
+            547,
+            549,
+            175,
+            608,
+            12,
+            608,
+            547,
+            549,
+            12,
+            549,
+            35,
+            194,
+            614,
+            45,
+            614,
+            33,
+            512,
+            45,
+            512,
+            474,
+            614,
+            33,
+            512,
+            33,
+            513,
+            2,
+            512,
+            2,
+            645,
+            45,
+            512,
+            474,
+            512,
+            2,
+            645,
+            474,
+            645,
+            107
+          ],
+          "zero_labels": [
+            [],
+            [
+              0,
+              2,
+              4,
+              6,
+              9,
+              11,
+              13,
+              15
+            ],
+            [
+              0,
+              1,
+              4,
+              5,
+              10,
+              11,
+              14,
+              15
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              12,
+              13,
+              14,
+              15
+            ]
+          ]
+        },
+        {
+          "divisor": "9O+Q",
+          "rank": 810,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        },
+        {
+          "divisor": "9O+R",
+          "rank": 810,
+          "nullity": 0,
+          "full_weight_solutions": 0,
+          "witness": null,
+          "coordinate_masks": null,
+          "zero_labels": []
+        }
+      ]
+    }
+  ],
+  "compact_four_copy": [
+    {
+      "divisor": "10O",
+      "first_row": [
+        108,
+        344,
+        344,
+        76,
+        344,
+        76,
+        77,
+        69,
+        344,
+        77,
+        76,
+        69,
+        76,
+        69,
+        69,
+        2
+      ],
+      "basis": [
+        "1/1,0/1",
+        "4/1,0/1",
+        "10/1,0/1",
+        "40/1,0/1",
+        "100/1,0/1",
+        "400/1,0/1",
+        "0/1,1/1",
+        "0/1,4/1",
+        "0/1,10/1",
+        "0/1,40/1"
+      ],
+      "weights": [
+        "50/1,1/1",
+        "145/1,15/1",
+        "145/1,15/1",
+        "444/1,0/1",
+        "145/1,15/1",
+        "444/1,0/1",
+        "415/1,4/1",
+        "1151/1,145/1",
+        "145/1,15/1",
+        "415/1,4/1",
+        "444/1,0/1",
+        "1151/1,145/1",
+        "444/1,0/1",
+        "1151/1,145/1",
+        "1151/1,145/1",
+        "5414/1,101/1"
+      ]
+    },
+    {
+      "divisor": "9O+P",
+      "first_row": [
+        90,
+        588,
+        588,
+        4,
+        588,
+        4,
+        4,
+        514,
+        74,
+        518,
+        518,
+        515,
+        518,
+        515,
+        515,
+        1
+      ],
+      "basis": [
+        "1/1,0/1",
+        "4/1,0/1",
+        "10/1,0/1",
+        "40/1,0/1",
+        "100/1,0/1",
+        "0/1,1/1",
+        "0/1,4/1",
+        "0/1,10/1",
+        "0/1,40/1",
+        "1/4,1/4"
+      ],
+      "weights": [
+        "11/1,1/1",
+        "155/4,11/4",
+        "155/4,11/4",
+        "155/1,11/1",
+        "155/4,11/4",
+        "155/1,11/1",
+        "155/1,11/1",
+        "405/1,41/1",
+        "54/1,0/1",
+        "101/1,4/1",
+        "101/1,4/1",
+        "1111/4,51/4",
+        "101/1,4/1",
+        "1111/4,51/4",
+        "1111/4,51/4",
+        "1514/1,5/1"
+      ]
+    }
+  ],
+  "independent_reconstructed_coordinates": 81,
+  "twisted_endomorphism_square": "1/x",
+  "blockChecks": [
+    {
+      "name": "N2P",
+      "N": 2,
+      "twist": 1,
+      "nonzero": 4,
+      "weights": [
+        "11/4,1/4",
+        "15/1,0/1",
+        "15/1,0/1",
+        "155/4,11/4"
+      ]
+    },
+    {
+      "name": "N4O",
+      "N": 4,
+      "twist": 0,
+      "nonzero": 16,
+      "weights": [
+        "50/1,1/1",
+        "145/1,15/1",
+        "145/1,15/1",
+        "415/1,4/1",
+        "145/1,15/1",
+        "444/1,0/1",
+        "444/1,0/1",
+        "1151/1,145/1",
+        "145/1,15/1",
+        "444/1,0/1",
+        "444/1,0/1",
+        "1151/1,145/1",
+        "415/1,4/1",
+        "1151/1,145/1",
+        "1151/1,145/1",
+        "5414/1,101/1"
+      ]
+    },
+    {
+      "name": "N4P",
+      "N": 4,
+      "twist": 1,
+      "nonzero": 16,
+      "weights": [
+        "11/1,1/1",
+        "155/4,11/4",
+        "155/4,11/4",
+        "155/1,11/1",
+        "155/4,11/4",
+        "155/1,11/1",
+        "155/1,11/1",
+        "405/1,41/1",
+        "54/1,0/1",
+        "101/1,4/1",
+        "101/1,4/1",
+        "1111/4,51/4",
+        "101/1,4/1",
+        "1111/4,51/4",
+        "1111/4,51/4",
+        "1514/1,5/1"
+      ]
+    },
+    {
+      "name": "N6O",
+      "N": 6,
+      "twist": 0,
+      "nonzero": 64,
+      "weights": [
+        "140/1,4/1",
+        "415/1,4/1",
+        "415/1,4/1",
+        "1054/1,10/1",
+        "415/1,4/1",
+        "1054/1,10/1",
+        "1054/1,10/1",
+        "5454/1,150/1",
+        "514/1,54/1",
+        "1015/1,155/1",
+        "1015/1,155/1",
+        "4504/1,545/1",
+        "1015/1,155/1",
+        "4504/1,545/1",
+        "4504/1,545/1",
+        "14511/1,1555/1",
+        "514/1,54/1",
+        "1151/1,145/1",
+        "1151/1,145/1",
+        "4544/1,514/1",
+        "1151/1,145/1",
+        "4544/1,514/1",
+        "4544/1,514/1",
+        "15104/1,1554/1",
+        "1110/1,0/1",
+        "5454/1,150/1",
+        "5454/1,150/1",
+        "14445/1,405/1",
+        "5454/1,150/1",
+        "14445/1,405/1",
+        "14445/1,405/1",
+        "44010/1,104/1",
+        "514/1,54/1",
+        "1151/1,145/1",
+        "1151/1,145/1",
+        "4544/1,514/1",
+        "1151/1,145/1",
+        "4544/1,514/1",
+        "4544/1,514/1",
+        "15104/1,1554/1",
+        "1110/1,0/1",
+        "5454/1,150/1",
+        "5454/1,150/1",
+        "14445/1,405/1",
+        "5454/1,150/1",
+        "14445/1,405/1",
+        "14445/1,405/1",
+        "44010/1,104/1",
+        "1054/1,10/1",
+        "5414/1,101/1",
+        "5414/1,101/1",
+        "15050/1,404/1",
+        "5414/1,101/1",
+        "15050/1,404/1",
+        "15050/1,404/1",
+        "44010/1,104/1",
+        "4544/1,514/1",
+        "14511/1,1555/1",
+        "14511/1,1555/1",
+        "55101/1,5510/1",
+        "14511/1,1555/1",
+        "55101/1,5510/1",
+        "55101/1,5510/1",
+        "115411/1,14101/1"
+      ]
+    },
+    {
+      "name": "N6P",
+      "N": 6,
+      "twist": 1,
+      "nonzero": 64,
+      "weights": [
+        "511/4,45/4",
+        "410/1,15/1",
+        "410/1,15/1",
+        "4441/4,441/4",
+        "410/1,15/1",
+        "1001/1,111/1",
+        "1001/1,111/1",
+        "5511/1,54/1",
+        "410/1,15/1",
+        "1001/1,111/1",
+        "1001/1,111/1",
+        "5511/1,54/1",
+        "4441/4,441/4",
+        "5511/1,54/1",
+        "5511/1,54/1",
+        "55415/4,4101/4",
+        "410/1,15/1",
+        "1001/1,111/1",
+        "1001/1,111/1",
+        "5511/1,54/1",
+        "1001/1,111/1",
+        "5114/1,0/1",
+        "5114/1,0/1",
+        "14105/1,1001/1",
+        "1001/1,111/1",
+        "5114/1,0/1",
+        "5114/1,0/1",
+        "14105/1,1001/1",
+        "5511/1,54/1",
+        "14105/1,1001/1",
+        "14105/1,1001/1",
+        "44504/1,1515/1",
+        "410/1,15/1",
+        "1001/1,111/1",
+        "1001/1,111/1",
+        "5511/1,54/1",
+        "1001/1,111/1",
+        "5114/1,0/1",
+        "5114/1,0/1",
+        "14105/1,1001/1",
+        "1001/1,111/1",
+        "5114/1,0/1",
+        "5114/1,0/1",
+        "14105/1,1001/1",
+        "5511/1,54/1",
+        "14105/1,1001/1",
+        "14105/1,1001/1",
+        "44504/1,1515/1",
+        "4441/4,441/4",
+        "5511/1,54/1",
+        "5511/1,54/1",
+        "55415/4,4101/4",
+        "5511/1,54/1",
+        "14105/1,1001/1",
+        "14105/1,1001/1",
+        "44504/1,1515/1",
+        "5511/1,54/1",
+        "14105/1,1001/1",
+        "14105/1,1001/1",
+        "44504/1,1515/1",
+        "55415/4,4101/4",
+        "44504/1,1515/1",
+        "44504/1,1515/1",
+        "410155/4,40545/4"
+      ]
+    }
+  ],
+  "blockWeights": 164,
+  "moduleChecks": [
+    {
+      "N": 2,
+      "rank": 4,
+      "unipotent_regular_copies": 1,
+      "twist_multiplicities": [
+        1,
+        1
+      ],
+      "dimension_per_candidate_twist": 1
+    },
+    {
+      "N": 4,
+      "rank": 16,
+      "unipotent_regular_copies": 2,
+      "twist_multiplicities": [
+        2,
+        2
+      ],
+      "dimension_per_candidate_twist": 4
+    },
+    {
+      "N": 6,
+      "rank": 64,
+      "unipotent_regular_copies": 4,
+      "twist_multiplicities": [
+        4,
+        4
+      ],
+      "dimension_per_candidate_twist": 16
+    },
+    {
+      "N": 8,
+      "rank": 256,
+      "unipotent_regular_copies": 8,
+      "twist_multiplicities": [
+        8,
+        8
+      ],
+      "dimension_per_candidate_twist": 64
+    },
+    {
+      "N": 10,
+      "rank": 1024,
+      "unipotent_regular_copies": 16,
+      "twist_multiplicities": [
+        16,
+        16
+      ],
+      "dimension_per_candidate_twist": 256
+    },
+    {
+      "N": 12,
+      "rank": 4096,
+      "unipotent_regular_copies": 32,
+      "twist_multiplicities": [
+        32,
+        32
+      ],
+      "dimension_per_candidate_twist": 1024
+    },
+    {
+      "N": 14,
+      "rank": 16384,
+      "unipotent_regular_copies": 64,
+      "twist_multiplicities": [
+        64,
+        64
+      ],
+      "dimension_per_candidate_twist": 4096
+    },
+    {
+      "N": 16,
+      "rank": 65536,
+      "unipotent_regular_copies": 128,
+      "twist_multiplicities": [
+        128,
+        128
+      ],
+      "dimension_per_candidate_twist": 16384
+    },
+    {
+      "N": 18,
+      "rank": 262144,
+      "unipotent_regular_copies": 256,
+      "twist_multiplicities": [
+        256,
+        256
+      ],
+      "dimension_per_candidate_twist": 65536
+    },
+    {
+      "N": 20,
+      "rank": 1048576,
+      "unipotent_regular_copies": 512,
+      "twist_multiplicities": [
+        512,
+        512
+      ],
+      "dimension_per_candidate_twist": 262144
+    }
+  ],
+  "orbitChecks": 2046,
+  "systems": 36,
+  "rows": 10361,
+  "unknowns": 5508,
+  "nullspace_equations_verified": 20602,
+  "weight_combinations_enumerated": 184,
+  "attaining_weight_checks": 100,
+  "attaining_axis_checks": 362
+}

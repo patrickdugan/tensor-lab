@@ -1,0 +1,40 @@
+name: SHTUKA-TENSOR-13 certificate qualification
+on:
+  push:
+    branches: [research/shtuka-tensor-13]
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node research/shtuka-tensor-13/exact.mjs > /tmp/shtuka13.json
+          cmp /tmp/shtuka13.json research/shtuka-tensor-13/evidence.json
+  lean-finite-certificates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean from the project's pinned toolchain
+        run: |
+          curl --proto '=https' --tlsv1.2 -fsSL https://raw.githubusercontent.com/leanprover/elan/a39a93da45933cf1244b1cda1a300b5804366a15/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check pinned environment and finite certificate
+        run: |
+          elan toolchain install "$(cat lean-toolchain)"
+          lean --version
+          lake --version
+          lake exe cache get
+          git diff --exit-code -- lake-manifest.json lean-toolchain lakefile.toml
+          set -o pipefail
+          lake env lean ../research/shtuka-tensor-13/PicardParity.lean | tee /tmp/shtuka13-lean.log
+          if grep -q 'sorryAx' /tmp/shtuka13-lean.log; then exit 1; fi
