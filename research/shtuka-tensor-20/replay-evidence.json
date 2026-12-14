@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "independentMatchingProfiles": 4768,
+  "starDimensions": 5,
+  "signedPolynomialCoefficients": 2584,
+  "exactSyndromes": 34,
+  "minimumDistanceLower": 32,
+  "independence": 31,
+  "approximationBound": "<5.397e-14"
+}

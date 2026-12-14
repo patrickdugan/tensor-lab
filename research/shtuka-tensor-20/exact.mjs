@@ -106,7 +106,7 @@ function run(parent,bonf){
      }
      ck(sum===direct&&sum>0n&&sum<=1n<<1360n,"exact character sum");
      const dev=sum>=pow3[680]?sum-pow3[680]:pow3[680]-sum;
-     ck(dev*pow3[120]<=(1n<<17n)-1n ? true : dev<=((1n<<17n)-1n)*pow3[560],"relative correction bound");
+     ck(dev<=((1n<<17n)-1n)*pow3[560],"relative correction bound");
      starSyndromes.push({h,sigma,numerator:sum.toString()});syndromeChecks++;
    }
  }
